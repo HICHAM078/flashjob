@@ -1,5 +1,329 @@
 [
   {
+    "id": "jf-692b6f2663",
+    "titre": "Principal AI translation architect 200 languages Rust",
+    "entreprise": "Travoom",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Principal AI translation architect 200 languages Rust chez Travoom, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-692b6f2663"
+  },
+  {
+    "id": "jf-cb31a2b0cf",
+    "titre": "Virtual Sales Representative - Dermatology - Remote",
+    "entreprise": "EVERSANA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Virtual Sales Representative - Dermatology - Remote chez EVERSANA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-cb31a2b0cf"
+  },
+  {
+    "id": "jf-f06cb0d73b",
+    "titre": "Pricing & Monetization Strategist / Manager",
+    "entreprise": "The Nielsen Company",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Pricing & Monetization Strategist / Manager chez The Nielsen Company, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-f06cb0d73b"
+  },
+  {
+    "id": "jf-07e6b41e35",
+    "titre": "Commercial Business Development Manager - Syringes",
+    "entreprise": "Gerresheimer",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Commercial Business Development Manager - Syringes chez Gerresheimer, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-07e6b41e35"
+  },
+  {
+    "id": "jf-4906a76dc1",
+    "titre": "Senior Research Director, Customer Success",
+    "entreprise": "NielsenIQ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior Research Director, Customer Success chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-4906a76dc1"
+  },
+  {
+    "id": "jf-65bc6829df",
+    "titre": "Senior Solution Engineer",
+    "entreprise": "Snowflake",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Solution Engineer chez Snowflake, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-65bc6829df"
+  },
+  {
+    "id": "jf-7e21908ee0",
+    "titre": "Commercial Counsel - Germany",
+    "entreprise": "ElevenLabs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Commercial Counsel - Germany chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-7e21908ee0"
+  },
+  {
+    "id": "jf-f8fb24a032",
+    "titre": "Talent Operations Specialist",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Talent Operations Specialist chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-f8fb24a032"
+  },
+  {
+    "id": "jf-97442b314a",
+    "titre": "Senior Product Manager, Custody",
+    "entreprise": "Paxos",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Custody chez Paxos, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-97442b314a"
+  },
+  {
+    "id": "jf-d3cda8a5dc",
+    "titre": "Logistics Analyst",
+    "entreprise": "Vultr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Logistics Analyst chez Vultr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-d3cda8a5dc"
+  },
+  {
+    "id": "jf-b06cf4d0c4",
+    "titre": "Senior Software Engineer, Cloud Networking",
+    "entreprise": "Vultr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Software Engineer, Cloud Networking chez Vultr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-b06cf4d0c4"
+  },
+  {
+    "id": "jf-99cb0a70f0",
+    "titre": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+    "entreprise": "Truelogic Software",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote chez Truelogic Software, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-99cb0a70f0"
+  },
+  {
+    "id": "jf-5c2d609f54",
+    "titre": "Senior Data Engineer - Real Estate",
+    "entreprise": "Truelogic Software",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Senior Data Engineer - Real Estate chez Truelogic Software, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-5c2d609f54"
+  },
+  {
+    "id": "jf-78e4274862",
+    "titre": "Senior Data Engineer - Real Estate - Brazil",
+    "entreprise": "Truelogic Software",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Senior Data Engineer - Real Estate - Brazil chez Truelogic Software, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-78e4274862"
+  },
+  {
+    "id": "jf-3092d3077d",
+    "titre": "Lead Product Manager, Financial Institutions",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Lead Product Manager, Financial Institutions chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-3092d3077d"
+  },
+  {
+    "id": "jf-4ddeaa614b",
+    "titre": "Senior Product Manager, Offers & Loyalty Partnerships",
+    "entreprise": "Hopper",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Offers & Loyalty Partnerships chez Hopper, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-4ddeaa614b"
+  },
+  {
+    "id": "jf-4642baf02c",
+    "titre": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-4642baf02c"
+  },
+  {
+    "id": "jf-3a8fda6cf2",
+    "titre": "Data Scientist, Enterprise Analytics",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Data Scientist, Enterprise Analytics chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-3a8fda6cf2"
+  },
+  {
     "id": "ma-61804dc8ed",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5094,329 +5418,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-11-25",
     "ref_unique": "jf-88ebf45391"
-  },
-  {
-    "id": "jf-84587da105",
-    "titre": "Revenue Operations Manager",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Revenue Operations Manager chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-revenue-operations-manager-gitlab-1138076",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-84587da105"
-  },
-  {
-    "id": "jf-6975812379",
-    "titre": "Senior CX Platform Engineer",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior CX Platform Engineer chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-cx-platform-engineer-gitlab-1138075",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-6975812379"
-  },
-  {
-    "id": "ma-c9e59ffcf9",
-    "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
-    "entreprise": "Landing Pro Site",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi Téléconseiller(ère) / Commercial(e) chez Landing Pro Site, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8804717877234554006?ckey=emploi&rgn=0&pos=1&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=73&relb=140&brelb=100&bscr=2061.7483&scr=2886.4476200000004",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-c9e59ffcf9"
-  },
-  {
-    "id": "ma-e17d4cbba6",
-    "titre": "Offre d'emploi - comptable cdi",
-    "entreprise": "EIDS Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - comptable cdi chez EIDS Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6034468852964358448?ckey=emploi&rgn=0&pos=2&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=334&relb=110&brelb=110&bscr=2627.2388&scr=2627.2387999999996",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-e17d4cbba6"
-  },
-  {
-    "id": "ma-4d85a91d46",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=3&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=46&relb=110&brelb=110&bscr=2536.7507&scr=2536.7507",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-4d85a91d46"
-  },
-  {
-    "id": "ma-d6cc67983b",
-    "titre": "Offre d’emploi - service recouvrement",
-    "entreprise": "Great Call",
-    "ville": "Fès Prefecture",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - service recouvrement chez Great Call, a Fès Prefecture. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5703003589433956817?ckey=emploi&rgn=0&pos=4&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=718&relb=110&brelb=110&bscr=2426.6062&scr=2426.6062",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-d6cc67983b"
-  },
-  {
-    "id": "ma-901957d613",
-    "titre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous !",
-    "entreprise": "SM Call",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous ! chez SM Call, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7679521825581648728?ckey=emploi&rgn=0&pos=5&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=46&relb=110&brelb=110&bscr=2389.1216&scr=2389.1216",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-901957d613"
-  },
-  {
-    "id": "ma-6249af0f5d",
-    "titre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE",
-    "entreprise": "CMS",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE chez CMS, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9091617022641861651?ckey=emploi&rgn=0&pos=6&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=334&relb=110&brelb=110&bscr=2335.3235&scr=2335.3235",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-6249af0f5d"
-  },
-  {
-    "id": "ma-7f4189f74b",
-    "titre": "Offre d’emploi - agents de sécurité (h/f)",
-    "entreprise": "RH",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - agents de sécurité (h/f) chez RH, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8219309359824569764?ckey=emploi&rgn=0&pos=7&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=766&relb=100&brelb=100&bscr=2235.519&scr=2235.519",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-7f4189f74b"
-  },
-  {
-    "id": "ma-82903c150d",
-    "titre": "Offre d’emploi : Responsable d’équipe en assurance (courtier français)",
-    "entreprise": "PS Courtage",
-    "ville": "Kenitra",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi : Responsable d’équipe en assurance (courtier français) chez PS Courtage, a Kenitra. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1136341725077786892?ckey=emploi&rgn=0&pos=8&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=550&relb=110&brelb=110&bscr=2157.725&scr=2157.725",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-82903c150d"
-  },
-  {
-    "id": "ma-0310b4e7af",
-    "titre": "#TELUS Digital /Offre d’emploi : Télévendeurs bilingue (FR/EN)",
-    "entreprise": "TELUS Digital",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "#TELUS Digital /Offre d’emploi : Télévendeurs bilingue (FR/EN) chez TELUS Digital, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8717689617624345809?ckey=emploi&rgn=0&pos=9&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=502&relb=110&brelb=110&bscr=2109.8428&scr=2109.8428",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-0310b4e7af"
-  },
-  {
-    "id": "ma-65214e8a4c",
-    "titre": "Vous Cherchez un Emploi ? Notre Équipe Vous Attend !",
-    "entreprise": "Call Center Group",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Vous Cherchez un Emploi ? Notre Équipe Vous Attend ! chez Call Center Group, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7568148466676897559?ckey=emploi&rgn=0&pos=10&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=502&relb=110&brelb=110&bscr=2102.6255&scr=2102.6255",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-65214e8a4c"
-  },
-  {
-    "id": "ma-6266a24894",
-    "titre": "Offre d’emploi - restaurant à rabat",
-    "entreprise": "Restaurant a Rabat",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - restaurant à rabat chez Restaurant a Rabat, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1503091938728509917?ckey=emploi&rgn=0&pos=11&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=886&relb=100&brelb=100&bscr=2092.849&scr=2092.849",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-6266a24894"
-  },
-  {
-    "id": "ma-1e0f8faf19",
-    "titre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000)",
-    "entreprise": "Offshore Valley",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000) chez Offshore Valley, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1214338516639147469?ckey=emploi&rgn=0&pos=12&elckey=-8263042619101846092&p=1&aq=-5223077605554677494&cid=20&jobAge=46&relb=110&brelb=110&bscr=2090.7366&scr=2090.7366",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-1e0f8faf19"
-  },
-  {
-    "id": "ma-f27a40cdbf",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "Groupe Le Piston Français",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez Groupe Le Piston Français, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6370110397973881566?ckey=comptable&rgn=946&pos=1&elckey=-267055786086880673&p=1&aq=4374496825126439055&cid=20&jobAge=190&relb=100&brelb=100&bscr=2590.3901&scr=2590.3901",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-f27a40cdbf"
-  },
-  {
-    "id": "ma-e979ce3c4d",
-    "titre": "Stagiaire Comptabilité",
-    "entreprise": "Inetum Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire Comptabilité chez Inetum Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6877700106949633160?ckey=comptable&rgn=946&pos=2&elckey=-267055786086880673&p=1&aq=4374496825126439055&cid=20&jobAge=286&relb=100&brelb=100&bscr=2507.994&scr=2507.994",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-e979ce3c4d"
-  },
-  {
-    "id": "ma-5d62971abb",
-    "titre": "Aide Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=3&elckey=-267055786086880673&p=1&aq=4374496825126439055&cid=20&jobAge=310&relb=100&brelb=100&bscr=2460.9934&scr=2460.9934",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-5d62971abb"
-  },
-  {
-    "id": "ma-0362d87bd1",
-    "titre": "Responsable Comptabilité Exploitation",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité Exploitation chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8785180095507682406?ckey=comptable&rgn=946&pos=4&elckey=-267055786086880673&p=1&aq=4374496825126439055&cid=20&jobAge=214&relb=100&brelb=100&bscr=2446.284&scr=2446.284",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-24",
-    "ref_unique": "ma-0362d87bd1"
   }
 ]
