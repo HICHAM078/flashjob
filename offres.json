@@ -1,5 +1,153 @@
 [
   {
+    "id": "jf-aa64b34469",
+    "titre": "Appointment Setter",
+    "entreprise": "Convertros",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Education",
+    "remote": true,
+    "competences": [
+      "education",
+      "marketing",
+      "sales",
+      "full time",
+      "non tech"
+    ],
+    "resume_neutre": "Appointment Setter chez Convertros, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-aa64b34469"
+  },
+  {
+    "id": "jf-9c2d75f3f0",
+    "titre": "Senior Account Manager â Environmental Analytical Services",
+    "entreprise": "SGS",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Account Manager â Environmental Analytical Services chez SGS, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-9c2d75f3f0"
+  },
+  {
+    "id": "jf-37a0108b7c",
+    "titre": "Clinical Account Executive, Oncology - Charlotte, NC",
+    "entreprise": "AbbVie",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Clinical Account Executive, Oncology - Charlotte, NC chez AbbVie, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-37a0108b7c"
+  },
+  {
+    "id": "jf-d49c907333",
+    "titre": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",
+    "entreprise": "AbbVie",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska) chez AbbVie, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-d49c907333"
+  },
+  {
+    "id": "jf-6870ad766d",
+    "titre": "Account Manager",
+    "entreprise": "Veremark",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Manager chez Veremark, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-6870ad766d"
+  },
+  {
+    "id": "jf-44077aa728",
+    "titre": "Clinical Sales Representative",
+    "entreprise": "Intuitive",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Clinical Sales Representative chez Intuitive, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-44077aa728"
+  },
+  {
+    "id": "jf-9a1335fecf",
+    "titre": "Endoluminal Sales Representative",
+    "entreprise": "Intuitive",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Endoluminal Sales Representative chez Intuitive, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-9a1335fecf"
+  },
+  {
+    "id": "jf-fade0829c5",
+    "titre": "Clinical Account Executive, Oncology - New Jersey",
+    "entreprise": "AbbVie",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Clinical Account Executive, Oncology - New Jersey chez AbbVie, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-11-29",
+    "ref_unique": "jf-fade0829c5"
+  },
+  {
     "id": "jf-692b6f2663",
     "titre": "Principal AI translation architect 200 languages Rust",
     "entreprise": "Travoom",
@@ -5262,161 +5410,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-11-25",
     "ref_unique": "jf-b05ae8549d"
-  },
-  {
-    "id": "jf-13d1269dad",
-    "titre": "Sr. Account Executive, AI & HPC",
-    "entreprise": "Everpure",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Sr. Account Executive, AI & HPC chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-account-executive-ai-hpc-everpure-1138086",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-13d1269dad"
-  },
-  {
-    "id": "jf-729dd64b7e",
-    "titre": "Director, Product Marketing (Contractor)",
-    "entreprise": "Glossier",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Director, Product Marketing (Contractor) chez Glossier, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-director-product-marketing-contractor-glossier-1138085",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-729dd64b7e"
-  },
-  {
-    "id": "jf-a1f14c863d",
-    "titre": "Portfolio Customer Success Manager",
-    "entreprise": "LastPass",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Portfolio Customer Success Manager chez LastPass, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-portfolio-customer-success-manager-lastpass-1138083",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-a1f14c863d"
-  },
-  {
-    "id": "jf-befda02e7d",
-    "titre": "Region Head, Asia",
-    "entreprise": "Dropbox",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Region Head, Asia chez Dropbox, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-region-head-asia-dropbox-1138082",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-befda02e7d"
-  },
-  {
-    "id": "jf-383e45bf87",
-    "titre": "Revenue Operations Analyst",
-    "entreprise": "Augment",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Analyst",
-    "remote": true,
-    "competences": [
-      "analyst",
-      "saas",
-      "recruiter",
-      "customer support",
-      "marketing"
-    ],
-    "resume_neutre": "Revenue Operations Analyst chez Augment, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-augment-1138081",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-383e45bf87"
-  },
-  {
-    "id": "jf-772e4770b2",
-    "titre": "Senior Manager, Enterprise Application Development Engineering",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Manager, Enterprise Application Development Engineering chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-enterprise-application-development-engineering-gitlab-1138079",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-772e4770b2"
-  },
-  {
-    "id": "jf-e21c240425",
-    "titre": "Real Estate Executive Assistant 21370",
-    "entreprise": "Wing Assistant",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Virtual Assistant",
-    "remote": true,
-    "competences": [
-      "virtual assistant",
-      "sys admin",
-      "infosec",
-      "education",
-      "technical"
-    ],
-    "resume_neutre": "Real Estate Executive Assistant 21370 chez Wing Assistant, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-real-estate-executive-assistant-21370-wing-assistant-1138078",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-e21c240425"
-  },
-  {
-    "id": "jf-88ebf45391",
-    "titre": "Senior Tax Associate",
-    "entreprise": "Real REMAX Group",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Design",
-    "remote": true,
-    "competences": [
-      "design",
-      "technical",
-      "customer support",
-      "accounting",
-      "education"
-    ],
-    "resume_neutre": "Senior Tax Associate chez Real REMAX Group, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-tax-associate-real-remax-group-1138077",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-11-25",
-    "ref_unique": "jf-88ebf45391"
   }
 ]
