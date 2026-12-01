@@ -1,5 +1,23 @@
 [
   {
+    "id": "jf-c9eecc0126",
+    "titre": "Leadership Recruiter, R&D",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Leadership Recruiter, R&D chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-leadership-recruiter-rd-trm-labs-1138347",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-01",
+    "ref_unique": "jf-c9eecc0126"
+  },
+  {
     "id": "ma-e0cd4474e7",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5392,23 +5410,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-11-26",
     "ref_unique": "ma-3d9cecc680"
-  },
-  {
-    "id": "ma-7d73d0f412",
-    "titre": "Comptable Financier",
-    "entreprise": "Dama",
-    "ville": "Nouaceur",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Financier chez Dama, a Nouaceur. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1982706601483956363?ckey=comptable&rgn=946&pos=9&elckey=-8369298613499603025&p=1&aq=6810465036304054182&cid=20&jobAge=1101&relb=100&brelb=100&bscr=2256.9182&scr=2256.9182",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-26",
-    "ref_unique": "ma-7d73d0f412"
   }
 ]
