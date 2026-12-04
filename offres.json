@@ -1,5 +1,257 @@
 [
   {
+    "id": "jf-82672ffe3a",
+    "titre": "Senior Civil/Structural Forensic Engineer",
+    "entreprise": "J.S. Held LLC",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Civil/Structural Forensic Engineer chez J.S. Held LLC, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-82672ffe3a"
+  },
+  {
+    "id": "jf-5978746f81",
+    "titre": "Technical Project Manager, Commercial Integrations",
+    "entreprise": "QIMA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Technical Project Manager, Commercial Integrations chez QIMA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-5978746f81"
+  },
+  {
+    "id": "jf-a81e1da706",
+    "titre": "Underground Transmission Engineer - U.S. Remote",
+    "entreprise": "AECOM",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Underground Transmission Engineer - U.S. Remote chez AECOM, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-a81e1da706"
+  },
+  {
+    "id": "jf-2cdc10ace5",
+    "titre": "Director, Sales - Retail Analytics/Retail Media",
+    "entreprise": "NielsenIQ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Director, Sales - Retail Analytics/Retail Media chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-2cdc10ace5"
+  },
+  {
+    "id": "jf-072070f65d",
+    "titre": "Applied Scientist",
+    "entreprise": "ONE",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Applied Scientist chez ONE, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-072070f65d"
+  },
+  {
+    "id": "jf-64d60a9283",
+    "titre": "Product Partnerships Manager",
+    "entreprise": "ONE",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Product Partnerships Manager chez ONE, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-64d60a9283"
+  },
+  {
+    "id": "jf-439560427c",
+    "titre": "Commercial Account Executive - France",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Commercial Account Executive - France chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-439560427c"
+  },
+  {
+    "id": "jf-c04a935f18",
+    "titre": "Marketing Manager, Startup and Ecosystem",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Marketing Manager, Startup and Ecosystem chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-c04a935f18"
+  },
+  {
+    "id": "jf-a7f4297341",
+    "titre": "Capture Manager, US Law Enforcement",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Capture Manager, US Law Enforcement chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-capture-manager-us-law-enforcement-trm-labs-1138509",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-a7f4297341"
+  },
+  {
+    "id": "jf-6e91d29138",
+    "titre": "Head of Integrated Marketing",
+    "entreprise": "ONE",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Head of Integrated Marketing chez ONE, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-6e91d29138"
+  },
+  {
+    "id": "jf-f0942200ea",
+    "titre": "Strategic Account Executive (Central)",
+    "entreprise": "Oscilar",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Strategic Account Executive (Central) chez Oscilar, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-central-oscilar-1138506",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-f0942200ea"
+  },
+  {
+    "id": "jf-25d47101aa",
+    "titre": "Partnerships Operations Associate",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Partnerships Operations Associate chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-25d47101aa"
+  },
+  {
+    "id": "jf-f534011097",
+    "titre": "Engagement Manager - AMER",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Engagement Manager - AMER chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-engagement-manager-amer-clickhouse-1138503",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-f534011097"
+  },
+  {
+    "id": "jf-f26a859a6a",
+    "titre": "Strategic Compensation & Total Rewards Analyst",
+    "entreprise": "Tailscale",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Strategic Compensation & Total Rewards Analyst chez Tailscale, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-compensation-total-rewards-analyst-tailscale-1138502",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-04",
+    "ref_unique": "jf-f26a859a6a"
+  },
+  {
     "id": "ma-b9f668ec53",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5162,257 +5414,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-11-29",
     "ref_unique": "ma-88a30fb7bc"
-  },
-  {
-    "id": "ma-8b9fe246af",
-    "titre": "Consultant Comptable Junior (H/F)",
-    "entreprise": "Baker Tilly",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Consultant Comptable Junior (H/F) chez Baker Tilly, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5274901956918600803?ckey=comptable&rgn=946&pos=7&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=500&relb=100&brelb=100&bscr=2291.2654&scr=2291.2654",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-8b9fe246af"
-  },
-  {
-    "id": "ma-e1bf65ac81",
-    "titre": "Stagiaire en Expertise Comptable",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Expertise Comptable chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6117698938339977073?ckey=comptable&rgn=946&pos=8&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=500&relb=100&brelb=100&bscr=2291.2654&scr=2291.2654",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-e1bf65ac81"
-  },
-  {
-    "id": "ma-02687afb99",
-    "titre": "Comptable Financier",
-    "entreprise": "Dama",
-    "ville": "Nouaceur",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Financier chez Dama, a Nouaceur. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1982706601483956363?ckey=comptable&rgn=946&pos=9&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=1172&relb=100&brelb=100&bscr=2278.5125&scr=2278.5125",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-02687afb99"
-  },
-  {
-    "id": "ma-eadfeb3c61",
-    "titre": "Comptable Immobilisation - Mohammedia",
-    "entreprise": "BRIQUETERIE JBEL ANNOUR",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Immobilisation - Mohammedia chez BRIQUETERIE JBEL ANNOUR, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6209413958709230170?ckey=comptable&rgn=946&pos=10&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=452&relb=100&brelb=100&bscr=2261.1868&scr=2261.1868",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-eadfeb3c61"
-  },
-  {
-    "id": "ma-42bc261480",
-    "titre": "Comptable Général Expérimenté F/H",
-    "entreprise": "Deloitte Afrique Support Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Général Expérimenté F/H chez Deloitte Afrique Support Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-208731113997077810?ckey=comptable&rgn=946&pos=11&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=500&relb=100&brelb=100&bscr=2240.1313&scr=2240.1313",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-42bc261480"
-  },
-  {
-    "id": "ma-8ae23c37a0",
-    "titre": "Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=12&elckey=-976608982370196646&p=1&aq=-6373491007751862876&cid=20&jobAge=428&relb=100&brelb=100&bscr=2238.1548&scr=2238.1548",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-8ae23c37a0"
-  },
-  {
-    "id": "ma-473e739816",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1362822598869419901?ckey=commercial&rgn=938&pos=1&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=428&relb=110&brelb=110&bscr=1797.6893&scr=1797.6893",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-473e739816"
-  },
-  {
-    "id": "ma-19ad02968b",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=2&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=68&relb=110&brelb=110&bscr=1740.1117&scr=1740.1117",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-19ad02968b"
-  },
-  {
-    "id": "ma-b32fff42f2",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1942957084589507302?ckey=commercial&rgn=938&pos=3&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=404&relb=110&brelb=110&bscr=1698.4902&scr=1698.4902",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-b32fff42f2"
-  },
-  {
-    "id": "ma-c2a82936c0",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=4&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=284&relb=110&brelb=110&bscr=1673.0525&scr=1673.0525",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-c2a82936c0"
-  },
-  {
-    "id": "ma-1f848e5659",
-    "titre": "CONSEILLERS COMMERCIAUX EN MUTUELLE SANTÉ",
-    "entreprise": "Zenith Assurance",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLERS COMMERCIAUX EN MUTUELLE SANTÉ chez Zenith Assurance, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2458803087257747764?ckey=commercial&rgn=938&pos=5&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=44&relb=110&brelb=110&bscr=1650.6411&scr=1650.6411",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-1f848e5659"
-  },
-  {
-    "id": "ma-fad4a25ed1",
-    "titre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE",
-    "entreprise": "Méléine Succursale",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE chez Méléine Succursale, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1017572454462944339?ckey=commercial&rgn=938&pos=6&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=116&relb=110&brelb=110&bscr=1641.1608&scr=1641.1608",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-fad4a25ed1"
-  },
-  {
-    "id": "ma-fd391a154a",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3732852699002729817?ckey=commercial&rgn=938&pos=7&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=116&relb=110&brelb=110&bscr=1630.023&scr=1630.023",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-fd391a154a"
-  },
-  {
-    "id": "ma-e3eb28f819",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=8&elckey=-4647552625679777463&p=1&aq=-2033185914203198204&cid=20&jobAge=284&relb=110&brelb=110&bscr=1630.001&scr=1630.001",
-    "source_nom": "Jooble",
-    "date_pub": "2026-11-29",
-    "ref_unique": "ma-e3eb28f819"
   }
 ]
