@@ -1,5 +1,23 @@
 [
   {
+    "id": "jf-57034e4e28",
+    "titre": "Membership Content Producer",
+    "entreprise": "Healthy Gamer",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Membership Content Producer chez Healthy Gamer, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-05",
+    "ref_unique": "jf-57034e4e28"
+  },
+  {
     "id": "ma-faedeb4fcc",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5408,23 +5426,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-02",
     "ref_unique": "jf-5588dc2b9c"
-  },
-  {
-    "id": "jf-b312821619",
-    "titre": "Regional Director of Clinical Operations (West Coast) - Remote",
-    "entreprise": "M3USA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Regional Director of Clinical Operations (West Coast) - Remote chez M3USA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-b312821619"
   }
 ]
