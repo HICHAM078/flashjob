@@ -1,5 +1,351 @@
 [
   {
+    "id": "jf-7b8b414da9",
+    "titre": "Principal Product Manager - ClickStack",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Principal Product Manager - ClickStack chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-7b8b414da9"
+  },
+  {
+    "id": "jf-44af5c272b",
+    "titre": "Account Executive - Brazil - Mid Market",
+    "entreprise": "ElevenLabs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive - Brazil - Mid Market chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-brazil-mid-market-elevenlabs-1138598",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-44af5c272b"
+  },
+  {
+    "id": "jf-2faf8aaaf2",
+    "titre": "Account Executive, Expansion Brazil",
+    "entreprise": "Snowflake",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, Expansion Brazil chez Snowflake, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-2faf8aaaf2"
+  },
+  {
+    "id": "jf-73ce8fe62f",
+    "titre": "Threat Intelligence Analyst, All Source",
+    "entreprise": "TRM Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Threat Intelligence Analyst, All Source chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-73ce8fe62f"
+  },
+  {
+    "id": "jf-6f4fbd3e74",
+    "titre": "Senior GRC & Customer Trust Engineer",
+    "entreprise": "Lattice",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior GRC & Customer Trust Engineer chez Lattice, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-6f4fbd3e74"
+  },
+  {
+    "id": "jf-db223cc357",
+    "titre": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+    "entreprise": "ÅURA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Member Experience, Senior Operations Specialist (12-month Fixed-Term) chez ÅURA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-db223cc357"
+  },
+  {
+    "id": "jf-9eeb0a6bcb",
+    "titre": "Account Executive, China",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, China chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-china-everpure-1138593",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-9eeb0a6bcb"
+  },
+  {
+    "id": "jf-962f3c3fe1",
+    "titre": "Senior Solutions Architect",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Solutions Architect chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-962f3c3fe1"
+  },
+  {
+    "id": "jf-eacdcaa0b4",
+    "titre": "Regional Sales Director, Growth (Germany)",
+    "entreprise": "Grafana Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Regional Sales Director, Growth (Germany) chez Grafana Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-eacdcaa0b4"
+  },
+  {
+    "id": "jf-7b68d4dabe",
+    "titre": "Strategic Account Executive, Financial Services - US West",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Strategic Account Executive, Financial Services - US West chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-7b68d4dabe"
+  },
+  {
+    "id": "jf-58b50c5c62",
+    "titre": "Senior Client Partner App Dev, APAC",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Client Partner App Dev, APAC chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-client-partner-app-dev-apac-reddit-1138589",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-58b50c5c62"
+  },
+  {
+    "id": "jf-4f9967297a",
+    "titre": "Senior Client Account Manager App Dev, APAC",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Client Account Manager App Dev, APAC chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-client-account-manager-app-dev-apac-reddit-1138588",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-4f9967297a"
+  },
+  {
+    "id": "jf-0fae2b479c",
+    "titre": "Consultant AE",
+    "entreprise": "Talkspace",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Consultant AE chez Talkspace, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-consultant-ae-talkspace-1138587",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-0fae2b479c"
+  },
+  {
+    "id": "jf-4e131092d0",
+    "titre": "Consultant Engagement Manager",
+    "entreprise": "Talkspace",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Consultant Engagement Manager chez Talkspace, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-consultant-engagement-manager-talkspace-1138586",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-4e131092d0"
+  },
+  {
+    "id": "jf-3f33800858",
+    "titre": "Senior Account Executive App Dev, APAC",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Account Executive App Dev, APAC chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-3f33800858"
+  },
+  {
+    "id": "jf-3bc2132b5d",
+    "titre": "Head of Global Campaigns",
+    "entreprise": "Asana",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Head of Global Campaigns chez Asana, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-3bc2132b5d"
+  },
+  {
+    "id": "jf-e748348788",
+    "titre": "Internal Events Manager",
+    "entreprise": "BPM",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Internal Events Manager chez BPM, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-e748348788"
+  },
+  {
+    "id": "jf-1885355a7e",
+    "titre": "Senior Recruiter, Revenue & Growth",
+    "entreprise": "Included Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Senior Recruiter, Revenue & Growth chez Included Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-1885355a7e"
+  },
+  {
+    "id": "jf-6b132c84bd",
+    "titre": "Collaborative Physician Mississippi",
+    "entreprise": "Advantmed",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Infosec",
+    "remote": true,
+    "competences": [
+      "infosec",
+      "consulting",
+      "c",
+      "mobile",
+      "medical"
+    ],
+    "resume_neutre": "Collaborative Physician Mississippi chez Advantmed, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-6b132c84bd"
+  },
+  {
     "id": "jf-57034e4e28",
     "titre": "Membership Content Producer",
     "entreprise": "Healthy Gamer",
@@ -5084,347 +5430,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-02",
     "ref_unique": "ma-2bb9187334"
-  },
-  {
-    "id": "ma-5caf77c616",
-    "titre": "Technicien helpdesk (h/f) - Tanger",
-    "entreprise": "Akkodis Maroc",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk (h/f) - Tanger chez Akkodis Maroc, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9138240919377732806?ckey=informatique&rgn=0&pos=11&elckey=8946638627161311015&p=1&aq=-7900540574199083392&cid=20&jobAge=320&relb=110&brelb=110&bscr=286.76044&scr=286.76044",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-02",
-    "ref_unique": "ma-5caf77c616"
-  },
-  {
-    "id": "ma-770e2f91fc",
-    "titre": "Spécialiste recouvrement amiable",
-    "entreprise": "Unifitel",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Spécialiste recouvrement amiable chez Unifitel, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3793890788574403888?ckey=informatique&rgn=0&pos=12&elckey=8946638627161311015&p=1&aq=-7900540574199083392&cid=20&jobAge=32&relb=110&brelb=110&bscr=285.26483&scr=285.26483",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-02",
-    "ref_unique": "ma-770e2f91fc"
-  },
-  {
-    "id": "jf-3c342a7739",
-    "titre": "Public Sector Partnerships - Australia",
-    "entreprise": "ElevenLabs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Public Sector Partnerships - Australia chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-australia-elevenlabs-1138376",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-3c342a7739"
-  },
-  {
-    "id": "jf-9884202e47",
-    "titre": "Senior Customer Success Manager",
-    "entreprise": "Ping Identity",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Senior Customer Success Manager chez Ping Identity, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-ping-identity-1138375",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-9884202e47"
-  },
-  {
-    "id": "jf-8165c2cb25",
-    "titre": "Software Engineer in Test",
-    "entreprise": "Veeva Systems",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Software Engineer in Test chez Veeva Systems, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-8165c2cb25"
-  },
-  {
-    "id": "jf-283f73837a",
-    "titre": "Underwriting Consultant",
-    "entreprise": "Protective Life",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Underwriting Consultant chez Protective Life, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-283f73837a"
-  },
-  {
-    "id": "jf-3d8dd5e5d9",
-    "titre": "Senior Underwriting Consultant",
-    "entreprise": "Protective Life",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Senior Underwriting Consultant chez Protective Life, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-underwriting-consultant-protective-life-1138371",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-3d8dd5e5d9"
-  },
-  {
-    "id": "jf-5178cd293c",
-    "titre": "Senior BI Specialist (Sigma Computing) - R01574344",
-    "entreprise": "Brillio",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Senior BI Specialist (Sigma Computing) - R01574344 chez Brillio, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-bi-specialist-sigma-computing-r01574344-brillio-1138370",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-5178cd293c"
-  },
-  {
-    "id": "jf-354ba268e4",
-    "titre": "Senior Accountant (R14389)",
-    "entreprise": "Oportun",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Finance",
-    "remote": true,
-    "competences": [
-      "finance"
-    ],
-    "resume_neutre": "Senior Accountant (R14389) chez Oportun, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-354ba268e4"
-  },
-  {
-    "id": "jf-229539eae6",
-    "titre": "Manager, SMB Regional Sales",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Manager, SMB Regional Sales chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-smb-regional-sales-gitlab-1138368",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-229539eae6"
-  },
-  {
-    "id": "jf-dd590dee27",
-    "titre": "Intermediate Backend Engineer",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Intermediate Backend Engineer chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-dd590dee27"
-  },
-  {
-    "id": "jf-2df59f9ffd",
-    "titre": "Senior District Manager",
-    "entreprise": "Snowflake",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Senior District Manager chez Snowflake, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-district-manager-snowflake-1138366",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-2df59f9ffd"
-  },
-  {
-    "id": "jf-c731213399",
-    "titre": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
-    "entreprise": "Welo Data",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Japanese Multimedia Content Reviewer (Apps/Gaming) chez Welo Data, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-japanese-multimedia-content-reviewer-apps-gaming-welo-data-1138365",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-c731213399"
-  },
-  {
-    "id": "jf-9059a36e62",
-    "titre": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
-    "entreprise": "LSAWeb",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "International Audio/Video Remote Mandarin/Cantonese Interpreter chez LSAWeb, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-international-audio-video-remote-mandarin-cantonese-interpreter-lsaweb-1138363",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-9059a36e62"
-  },
-  {
-    "id": "jf-53f364e18a",
-    "titre": "Mid-Market Account Manager (German Speaking)",
-    "entreprise": "Vonage",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Mid-Market Account Manager (German Speaking) chez Vonage, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-mid-market-account-manager-german-speaking-vonage-1138361",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-53f364e18a"
-  },
-  {
-    "id": "jf-62935b0255",
-    "titre": "GTM Lead - Outbound & Prospecting",
-    "entreprise": "ElevenLabs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "GTM Lead - Outbound & Prospecting chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-gtm-lead-outbound-prospecting-elevenlabs-1138360",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-62935b0255"
-  },
-  {
-    "id": "jf-9c0f588682",
-    "titre": "Vice President, Technology and Product (Remote)",
-    "entreprise": "M3USA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Vice President, Technology and Product (Remote) chez M3USA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-9c0f588682"
-  },
-  {
-    "id": "jf-e266a0c96d",
-    "titre": "Cyber Security Manager (Governance, Risk and Compliance)",
-    "entreprise": "Fortune Brands",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Cyber Security Manager (Governance, Risk and Compliance) chez Fortune Brands, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-cyber-security-manager-governance-risk-and-compliance-fortune-brands-1138358",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-e266a0c96d"
-  },
-  {
-    "id": "jf-5588dc2b9c",
-    "titre": "Architectural Design Coordinator - EV Construction",
-    "entreprise": "Turner & Townsend",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Architectural Design Coordinator - EV Construction chez Turner & Townsend, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-architectural-design-coordinator-ev-construction-turner-townsend-1138357",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-02",
-    "ref_unique": "jf-5588dc2b9c"
   }
 ]
