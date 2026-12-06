@@ -1,5 +1,41 @@
 [
   {
+    "id": "jf-bcc53e4fa6",
+    "titre": "QA Lead, AI Quality Engineering",
+    "entreprise": "Urrly",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "QA Lead, AI Quality Engineering chez Urrly, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-bcc53e4fa6"
+  },
+  {
+    "id": "jf-ca613e2a53",
+    "titre": "Director, Strategy & Operations",
+    "entreprise": "Urrly",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Director, Strategy & Operations chez Urrly, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-06",
+    "ref_unique": "jf-ca613e2a53"
+  },
+  {
     "id": "ma-b95cc76a30",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5382,41 +5418,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-03",
     "ref_unique": "ma-ed9d6bbf8c"
-  },
-  {
-    "id": "ma-892f4db273",
-    "titre": "Technicien helpdesk (h/f) - Tanger",
-    "entreprise": "Akkodis Maroc",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk (h/f) - Tanger chez Akkodis Maroc, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9138240919377732806?ckey=informatique&rgn=0&pos=10&elckey=-9117033440964003921&p=1&aq=-3165606676374090683&cid=20&jobAge=348&relb=110&brelb=110&bscr=288.7436&scr=288.7436",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-03",
-    "ref_unique": "ma-892f4db273"
-  },
-  {
-    "id": "ma-a4dd91674d",
-    "titre": "Télévendeurs en FAI - H/F",
-    "entreprise": "Tersea",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Télévendeurs en FAI - H/F chez Tersea, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-903059172308584689?ckey=informatique&rgn=0&pos=11&elckey=-9117033440964003921&p=1&aq=-3165606676374090683&cid=20&jobAge=36&relb=110&brelb=110&bscr=287.9847&scr=287.9847",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-03",
-    "ref_unique": "ma-a4dd91674d"
   }
 ]
