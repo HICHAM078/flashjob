@@ -1,5 +1,380 @@
 [
   {
+    "id": "jf-ba5ceb26e3",
+    "titre": "Paid Media Specialist",
+    "entreprise": "Noventra Group Europe",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing",
+      "ads",
+      "facebook ads",
+      "google ads"
+    ],
+    "resume_neutre": "Paid Media Specialist chez Noventra Group Europe, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-ba5ceb26e3"
+  },
+  {
+    "id": "jf-c8d524494a",
+    "titre": "Senior Sales Analyst",
+    "entreprise": "DeepHealth",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Sales Analyst chez DeepHealth, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-c8d524494a"
+  },
+  {
+    "id": "jf-29d74778d7",
+    "titre": "Production Manager (English Speaking)",
+    "entreprise": "ElevenLabs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Production Manager (English Speaking) chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-29d74778d7"
+  },
+  {
+    "id": "jf-973aae3e1e",
+    "titre": "Player Experience Coordinator",
+    "entreprise": "TransPerfect",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Player Experience Coordinator chez TransPerfect, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-973aae3e1e"
+  },
+  {
+    "id": "jf-db38987370",
+    "titre": "Account Manager, Local Lead Generation",
+    "entreprise": "BAD Marketing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Account Manager, Local Lead Generation chez BAD Marketing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-db38987370"
+  },
+  {
+    "id": "jf-cf9730bd10",
+    "titre": "Telugu Localization Translator (Localization)",
+    "entreprise": "Duolingo",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Telugu Localization Translator (Localization) chez Duolingo, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-cf9730bd10"
+  },
+  {
+    "id": "jf-40cf20939d",
+    "titre": "FX Artist",
+    "entreprise": "Pitch Black Creative",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "FX Artist chez Pitch Black Creative, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-40cf20939d"
+  },
+  {
+    "id": "jf-16c8bbc70a",
+    "titre": "Associate Director of Clinical Product Strategy",
+    "entreprise": "Ro",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "design",
+      "education",
+      "technical",
+      "customer support"
+    ],
+    "resume_neutre": "Associate Director of Clinical Product Strategy chez Ro, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-16c8bbc70a"
+  },
+  {
+    "id": "jf-e5a985322b",
+    "titre": "Entry Level Market Specialist ( Full Training Provide",
+    "entreprise": "HILLSIDE ASSETS LIMITED",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other",
+      "crypto",
+      "finance",
+      "remote",
+      "remote work"
+    ],
+    "resume_neutre": "Entry Level Market Specialist ( Full Training Provide chez HILLSIDE ASSETS LIMITED, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-e5a985322b"
+  },
+  {
+    "id": "jf-20b05a2c21",
+    "titre": "Content Operations - Audiobooks",
+    "entreprise": "ElevenLabs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Content Operations - Audiobooks chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-20b05a2c21"
+  },
+  {
+    "id": "jf-8adaa3edb0",
+    "titre": "Marketing Demand Generation Manager, Europe",
+    "entreprise": "Loadsmart",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Marketing Demand Generation Manager, Europe chez Loadsmart, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-8adaa3edb0"
+  },
+  {
+    "id": "jf-29e05c79fa",
+    "titre": "Product Manager, Healthcare Platforms & Integrations",
+    "entreprise": "Experian",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Product Manager, Healthcare Platforms & Integrations chez Experian, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-29e05c79fa"
+  },
+  {
+    "id": "jf-5bd9a8ae2b",
+    "titre": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+    "entreprise": "M-Files",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred) chez M-Files, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-5bd9a8ae2b"
+  },
+  {
+    "id": "jf-c5435cbec7",
+    "titre": "Platform Software Engineer - Staff/Principal",
+    "entreprise": "Seeq",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Platform Software Engineer - Staff/Principal chez Seeq, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-c5435cbec7"
+  },
+  {
+    "id": "jf-311bdda1d8",
+    "titre": "Sales Executive",
+    "entreprise": "Valsoft Corporation",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sales Executive chez Valsoft Corporation, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-311bdda1d8"
+  },
+  {
+    "id": "jf-2cafbc6508",
+    "titre": "Business Development Manager (Account Executive) - East Coast",
+    "entreprise": "Valsoft Corporation",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Business Development Manager (Account Executive) - East Coast chez Valsoft Corporation, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-business-development-manager-account-executive-east-coast-valsoft-corporation-1138760",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-2cafbc6508"
+  },
+  {
+    "id": "jf-5bb2e541b0",
+    "titre": "DevOps Engineer - Voice",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "DevOps Engineer - Voice chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-5bb2e541b0"
+  },
+  {
+    "id": "jf-cc649fa6f8",
+    "titre": "Team Lead, DevOps Engineer (Unite Services)",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Team Lead, DevOps Engineer (Unite Services) chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-cc649fa6f8"
+  },
+  {
+    "id": "jf-fb21c2abff",
+    "titre": "Commercial Account Executive",
+    "entreprise": "UiPath",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Infosec",
+    "remote": true,
+    "competences": [
+      "infosec",
+      "dev",
+      "marketing",
+      "c",
+      "legal"
+    ],
+    "resume_neutre": "Commercial Account Executive chez UiPath, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-uipath-1138757",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-fb21c2abff"
+  },
+  {
+    "id": "jf-9a4f031bf7",
+    "titre": "DevOps Engineer (Deployment)",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "DevOps Engineer (Deployment) chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-09",
+    "ref_unique": "jf-9a4f031bf7"
+  },
+  {
     "id": "jf-5b4083e401",
     "titre": "Architect, Software Engineering",
     "entreprise": "Twilio",
@@ -5066,365 +5441,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-05",
     "ref_unique": "ma-6f2b2849e5"
-  },
-  {
-    "id": "ma-9a19d38a85",
-    "titre": "Stagiaire Comptabilité",
-    "entreprise": "Inetum Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire Comptabilité chez Inetum Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6877700106949633160?ckey=comptable&rgn=946&pos=6&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=548&relb=100&brelb=100&bscr=2288.763&scr=2288.763",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-9a19d38a85"
-  },
-  {
-    "id": "ma-19e51b3817",
-    "titre": "Aide Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=7&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=572&relb=100&brelb=100&bscr=2139.9866&scr=2139.9866",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-19e51b3817"
-  },
-  {
-    "id": "ma-76686c57ed",
-    "titre": "Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=8&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=572&relb=100&brelb=100&bscr=2129.655&scr=2129.655",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-76686c57ed"
-  },
-  {
-    "id": "ma-948f59808f",
-    "titre": "Comptable Immobilisation - Mohammedia",
-    "entreprise": "BRIQUETERIE JBEL ANNOUR",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Immobilisation - Mohammedia chez BRIQUETERIE JBEL ANNOUR, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6209413958709230170?ckey=comptable&rgn=946&pos=9&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=596&relb=100&brelb=100&bscr=2123.9526&scr=2123.9526",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-948f59808f"
-  },
-  {
-    "id": "ma-38e45e3aa6",
-    "titre": "Stagiaire en Expertise Comptable",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Expertise Comptable chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6117698938339977073?ckey=comptable&rgn=946&pos=10&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=644&relb=100&brelb=100&bscr=2105.336&scr=2105.336",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-38e45e3aa6"
-  },
-  {
-    "id": "ma-b2477b8d81",
-    "titre": "Comptable Général Expérimenté F/H",
-    "entreprise": "Deloitte Afrique Support Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Général Expérimenté F/H chez Deloitte Afrique Support Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-208731113997077810?ckey=comptable&rgn=946&pos=11&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=644&relb=100&brelb=100&bscr=2100.6738&scr=2100.6738",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-b2477b8d81"
-  },
-  {
-    "id": "ma-52c1cacf87",
-    "titre": "Responsable Comptabilité Exploitation",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité Exploitation chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5457147453883237221?ckey=comptable&rgn=946&pos=12&elckey=5900870099857629777&p=1&aq=-4587163835498130892&cid=20&jobAge=476&relb=100&brelb=100&bscr=2057.976&scr=2057.976",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-52c1cacf87"
-  },
-  {
-    "id": "ma-0b85d4edb0",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=1&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=116&relb=110&brelb=110&bscr=1739.407&scr=1739.407",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-0b85d4edb0"
-  },
-  {
-    "id": "ma-f15a765196",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1942957084589507302?ckey=commercial&rgn=938&pos=2&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=548&relb=110&brelb=110&bscr=1664.2484&scr=1664.2484",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-f15a765196"
-  },
-  {
-    "id": "ma-14ca184b44",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1362822598869419901?ckey=commercial&rgn=938&pos=3&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=572&relb=110&brelb=110&bscr=1641.4617&scr=1641.4617",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-14ca184b44"
-  },
-  {
-    "id": "ma-c87ca89b24",
-    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
-    "entreprise": "NRG Conseils",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=4&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=44&relb=110&brelb=110&bscr=1637.2208&scr=1637.2208",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-c87ca89b24"
-  },
-  {
-    "id": "ma-9c863ca468",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=5&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=428&relb=110&brelb=110&bscr=1625.0997&scr=1625.0997",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-9c863ca468"
-  },
-  {
-    "id": "ma-9822e1472e",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=6&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=68&relb=110&brelb=110&bscr=1611.2174&scr=1611.2174",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-9822e1472e"
-  },
-  {
-    "id": "ma-55352d0875",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=7&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=44&relb=110&brelb=110&bscr=1599.1357&scr=1599.1357",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-55352d0875"
-  },
-  {
-    "id": "ma-9149980470",
-    "titre": "Commercial(e) Junior - Assurance",
-    "entreprise": "Infocea Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial(e) Junior - Assurance chez Infocea Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/211537372718286668?ckey=commercial&rgn=938&pos=8&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=308&relb=110&brelb=110&bscr=1591.7083&scr=1591.7083",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-9149980470"
-  },
-  {
-    "id": "ma-fbc6a49167",
-    "titre": "Commercial en Assurance Emprunteur (H/F) - Rabat",
-    "entreprise": "Net Courtage Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en Assurance Emprunteur (H/F) - Rabat chez Net Courtage Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/643000277355816284?ckey=commercial&rgn=938&pos=9&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=68&relb=110&brelb=110&bscr=1537.6031&scr=1537.6031",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-fbc6a49167"
-  },
-  {
-    "id": "ma-5a5d77d8a0",
-    "titre": "Commerciaux experts en Assurance Automobile à RABAT",
-    "entreprise": "Var Partenaires",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commerciaux experts en Assurance Automobile à RABAT chez Var Partenaires, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1085619072604481280?ckey=commercial&rgn=938&pos=10&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=452&relb=110&brelb=110&bscr=1534.0477&scr=1534.0477",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-5a5d77d8a0"
-  },
-  {
-    "id": "ma-c1af906bc7",
-    "titre": "Conseiller Commercial BtoB en Téléphonie (H/F)",
-    "entreprise": "Marketing Call Center",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial BtoB en Téléphonie (H/F) chez Marketing Call Center, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7959544355821710198?ckey=commercial&rgn=938&pos=11&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=44&relb=110&brelb=110&bscr=1527.9777&scr=1527.9777",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-c1af906bc7"
-  },
-  {
-    "id": "ma-41840193ac",
-    "titre": "Commercial(e) sédentaire expérimenté- Rabat Agdal",
-    "entreprise": "Next CX",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial(e) sédentaire expérimenté- Rabat Agdal chez Next CX, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3322403707830454729?ckey=commercial&rgn=938&pos=12&elckey=2229926456548048960&p=1&aq=2096668877614715497&cid=20&jobAge=44&relb=110&brelb=110&bscr=1517.2195&scr=1517.2195",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-41840193ac"
-  },
-  {
-    "id": "ma-a0d7a4be96",
-    "titre": "TECHNICIEN INFORMATIQUE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN INFORMATIQUE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8684903422855289059?ckey=informatique&rgn=0&pos=1&elckey=-4264338478379318240&p=1&aq=7391793054087152460&cid=20&jobAge=380&relb=100&brelb=100&bscr=3161.0593&scr=3161.0593",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-05",
-    "ref_unique": "ma-a0d7a4be96"
   }
 ]
