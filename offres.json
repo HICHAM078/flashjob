@@ -1,5 +1,377 @@
 [
   {
+    "id": "jf-5076bbe26a",
+    "titre": "AI Research Engineer (Multi-Modal Agents)",
+    "entreprise": "Tether Operations Limited",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "AI Research Engineer (Multi-Modal Agents) chez Tether Operations Limited, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-5076bbe26a"
+  },
+  {
+    "id": "jf-9b93b0a36c",
+    "titre": "Technical Assistant - Food Advisory",
+    "entreprise": "SGS",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Technical Assistant - Food Advisory chez SGS, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-assistant-food-advisory-sgs-1138808",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-9b93b0a36c"
+  },
+  {
+    "id": "jf-07cae8da00",
+    "titre": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+    "entreprise": "Coconut",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Dev",
+    "remote": true,
+    "competences": [
+      "dev",
+      "exec",
+      "technical",
+      "customer support",
+      "testing"
+    ],
+    "resume_neutre": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857 chez Coconut, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-07cae8da00"
+  },
+  {
+    "id": "jf-e5d2db555c",
+    "titre": "Payroll Compliance Coordinator",
+    "entreprise": "Valsoft Corporation",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Payroll Compliance Coordinator chez Valsoft Corporation, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-e5d2db555c"
+  },
+  {
+    "id": "jf-0ac656bd24",
+    "titre": "Senior Accountant",
+    "entreprise": "Valsoft Corporation",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior Accountant chez Valsoft Corporation, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-0ac656bd24"
+  },
+  {
+    "id": "jf-30e56451f7",
+    "titre": "Core Systems Automation Engineer",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Core Systems Automation Engineer chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-30e56451f7"
+  },
+  {
+    "id": "jf-fd57d19f9e",
+    "titre": "Solution Data Architect",
+    "entreprise": "Veriforce",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Solution Data Architect chez Veriforce, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-fd57d19f9e"
+  },
+  {
+    "id": "jf-eb45b240a6",
+    "titre": "Staff Customer Engineer",
+    "entreprise": "Collibra",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Customer Engineer chez Collibra, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-eb45b240a6"
+  },
+  {
+    "id": "jf-0f702b5104",
+    "titre": "Senior Customer Value Architect",
+    "entreprise": "Mixpanel",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Customer Value Architect chez Mixpanel, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-0f702b5104"
+  },
+  {
+    "id": "jf-286743e444",
+    "titre": "System Engineering Manager, Strategics - FSI - UK",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "System Engineering Manager, Strategics - FSI - UK chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-286743e444"
+  },
+  {
+    "id": "jf-d7a3b1d9ba",
+    "titre": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Pre-Sales Systems Engineer, Commercial - Richmond chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-d7a3b1d9ba"
+  },
+  {
+    "id": "jf-df6d736b80",
+    "titre": "Sr. Services Solutions Consultant, Advanced Services",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sr. Services Solutions Consultant, Advanced Services chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-df6d736b80"
+  },
+  {
+    "id": "jf-05756809d3",
+    "titre": "Principal Revenue Enablement Manager",
+    "entreprise": "Salesloft",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Principal Revenue Enablement Manager chez Salesloft, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-05756809d3"
+  },
+  {
+    "id": "jf-a7d50e66d5",
+    "titre": "Marketing Demand Generation Manager, UK/Poland",
+    "entreprise": "Loadsmart",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Marketing Demand Generation Manager, UK/Poland chez Loadsmart, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-a7d50e66d5"
+  },
+  {
+    "id": "jf-e3eea8ab7e",
+    "titre": "Senior Product Marketing Manager",
+    "entreprise": "Revinate",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Senior Product Marketing Manager chez Revinate, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-e3eea8ab7e"
+  },
+  {
+    "id": "jf-6f4ebe5404",
+    "titre": "Transformation Analyst",
+    "entreprise": "Onit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Transformation Analyst chez Onit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-6f4ebe5404"
+  },
+  {
+    "id": "jf-cc6830d85f",
+    "titre": "Director of Partner Engagement",
+    "entreprise": "PeopleGrove",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Director of Partner Engagement chez PeopleGrove, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-cc6830d85f"
+  },
+  {
+    "id": "jf-a3f387d4f3",
+    "titre": "Compliance Analyst Licensing & Records",
+    "entreprise": "Vega",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Analyst",
+    "remote": true,
+    "competences": [
+      "analyst",
+      "marketing",
+      "education",
+      "admin",
+      "exec"
+    ],
+    "resume_neutre": "Compliance Analyst Licensing & Records chez Vega, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-a3f387d4f3"
+  },
+  {
+    "id": "jf-99b444acfc",
+    "titre": "People & Organizational Researcher",
+    "entreprise": "Veeva Systems",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "People & Organizational Researcher chez Veeva Systems, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-99b444acfc"
+  },
+  {
+    "id": "jf-feee79d2f7",
+    "titre": "Partnerships Manager",
+    "entreprise": "Deblock",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "finance",
+      "ruby",
+      "ads",
+      "mobile"
+    ],
+    "resume_neutre": "Partnerships Manager chez Deblock, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-10",
+    "ref_unique": "jf-feee79d2f7"
+  },
+  {
     "id": "ma-f82b7cdfc8",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5077,365 +5449,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-06",
     "ref_unique": "ma-680ca977e6"
-  },
-  {
-    "id": "ma-b81d1a9928",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8359464533294978995?ckey=informatique&rgn=0&pos=1&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=116&relb=110&brelb=110&bscr=311.2336&scr=311.2336",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-b81d1a9928"
-  },
-  {
-    "id": "ma-f10fec2cc0",
-    "titre": "Technicien helpdesk",
-    "entreprise": "Centre de Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5983547897762134739?ckey=informatique&rgn=0&pos=2&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=140&relb=110&brelb=110&bscr=301.77255&scr=301.77255",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-f10fec2cc0"
-  },
-  {
-    "id": "ma-e49daf78fa",
-    "titre": "CONFIRMATEUR /SUPERVISEUR",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONFIRMATEUR /SUPERVISEUR chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7792702399612695526?ckey=informatique&rgn=0&pos=3&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=356&relb=110&brelb=110&bscr=295.215&scr=295.215",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-e49daf78fa"
-  },
-  {
-    "id": "ma-f405898b29",
-    "titre": "Metrology technician",
-    "entreprise": "Total Energies",
-    "ville": "Marrakech",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Metrology technician chez Total Energies, a Marrakech. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8678868684850308221?ckey=informatique&rgn=0&pos=4&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=68&relb=100&brelb=100&bscr=293.67374&scr=293.67374",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-f405898b29"
-  },
-  {
-    "id": "ma-b510cb3316",
-    "titre": "Technicien helpdesk (h/f) - Tanger",
-    "entreprise": "Akkodis Maroc",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk (h/f) - Tanger chez Akkodis Maroc, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9138240919377732806?ckey=informatique&rgn=0&pos=5&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=428&relb=110&brelb=110&bscr=291.81787&scr=291.81787",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-b510cb3316"
-  },
-  {
-    "id": "ma-a8bc31cc60",
-    "titre": "GESTIONNAIRES DE CONTRATS",
-    "entreprise": "Centre de Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "GESTIONNAIRES DE CONTRATS chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/490562854043959908?ckey=informatique&rgn=0&pos=6&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=308&relb=110&brelb=110&bscr=288.77353&scr=288.77353",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-a8bc31cc60"
-  },
-  {
-    "id": "ma-f097196f52",
-    "titre": "Call ma nous recrutons à casablanca !",
-    "entreprise": "Call Ma",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Call ma nous recrutons à casablanca ! chez Call Ma, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6082437462003990062?ckey=informatique&rgn=0&pos=7&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=44&relb=110&brelb=110&bscr=288.77353&scr=288.77353",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-f097196f52"
-  },
-  {
-    "id": "ma-27056e3419",
-    "titre": "Superviseur Senior - H/F",
-    "entreprise": "Tersea",
-    "ville": "Fès Prefecture",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Superviseur Senior - H/F chez Tersea, a Fès Prefecture. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-668196791991973366?ckey=informatique&rgn=0&pos=8&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=68&relb=110&brelb=110&bscr=288.59723&scr=288.59723",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-27056e3419"
-  },
-  {
-    "id": "ma-940e550907",
-    "titre": "TELEVENDEUR(EUSE) F/H",
-    "entreprise": "Konecta Marina",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TELEVENDEUR(EUSE) F/H chez Konecta Marina, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5706260959700817359?ckey=informatique&rgn=0&pos=9&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=44&relb=110&brelb=110&bscr=288.59723&scr=288.59723",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-940e550907"
-  },
-  {
-    "id": "ma-7c069722ff",
-    "titre": "TÉLÉCONSEILLER SUPPORT UTILISATEURS (H/F)",
-    "entreprise": "Ribatis",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TÉLÉCONSEILLER SUPPORT UTILISATEURS (H/F) chez Ribatis, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-189007048692351363?ckey=informatique&rgn=0&pos=10&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=308&relb=110&brelb=110&bscr=288.46033&scr=288.46033",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-7c069722ff"
-  },
-  {
-    "id": "ma-64c97016ff",
-    "titre": "Commercial Académique Francophone Arabophone",
-    "entreprise": "Tech Education And BPO Morocco Prive",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial Académique Francophone Arabophone chez Tech Education And BPO Morocco Prive, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4448580129086597793?ckey=informatique&rgn=0&pos=11&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=68&relb=110&brelb=110&bscr=287.28064&scr=287.28064",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-64c97016ff"
-  },
-  {
-    "id": "ma-919f645365",
-    "titre": "Télévendeurs en FAI - H/F",
-    "entreprise": "Tersea",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Télévendeurs en FAI - H/F chez Tersea, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-903059172308584689?ckey=informatique&rgn=0&pos=12&elckey=-4620092394372104374&p=1&aq=4144178441309744017&cid=20&jobAge=68&relb=110&brelb=110&bscr=287.22995&scr=287.22995",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-06",
-    "ref_unique": "ma-919f645365"
-  },
-  {
-    "id": "jf-7a4f9aeb28",
-    "titre": "Technology Operations Specialist",
-    "entreprise": "How to Manage a Small Law Firm",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Technology Operations Specialist chez How to Manage a Small Law Firm, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-7a4f9aeb28"
-  },
-  {
-    "id": "jf-cb0f0be0c5",
-    "titre": "Product Manager",
-    "entreprise": "EULER",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Product Manager chez EULER, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-cb0f0be0c5"
-  },
-  {
-    "id": "jf-6d86c971ea",
-    "titre": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
-    "entreprise": "Mind Computing",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Training Specialist/Healthcare Education Trainer (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-6d86c971ea"
-  },
-  {
-    "id": "jf-ad2e486b31",
-    "titre": "Technical Project Manager (Agile Delivery)",
-    "entreprise": "Urrly",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Technical Project Manager (Agile Delivery) chez Urrly, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-ad2e486b31"
-  },
-  {
-    "id": "jf-05bbb32c63",
-    "titre": "Forward Deployed Engineer (Brisbane)",
-    "entreprise": "Assignar",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Forward Deployed Engineer (Brisbane) chez Assignar, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-05bbb32c63"
-  },
-  {
-    "id": "jf-9bc355219c",
-    "titre": "SaaS Onboarding Coordinator, North America",
-    "entreprise": "Machinio",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "SaaS Onboarding Coordinator, North America chez Machinio, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-9bc355219c"
-  },
-  {
-    "id": "jf-639794ad80",
-    "titre": "LATAM - Jr Solutions Developer",
-    "entreprise": "Ruvixx",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "LATAM - Jr Solutions Developer chez Ruvixx, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-639794ad80"
-  },
-  {
-    "id": "jf-6037050d40",
-    "titre": "Amazon PPC & Brand Manager",
-    "entreprise": "GNO Partners",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Amazon PPC & Brand Manager chez GNO Partners, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-06",
-    "ref_unique": "jf-6037050d40"
   }
 ]
