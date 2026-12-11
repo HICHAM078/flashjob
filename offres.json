@@ -1,5 +1,388 @@
 [
   {
+    "id": "jf-0d443aebc2",
+    "titre": "Business Operations & Admin Coordinator",
+    "entreprise": "D2B",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Hr",
+    "remote": true,
+    "competences": [
+      "hr",
+      "coordinator",
+      "customer support",
+      "marketing",
+      "accounting"
+    ],
+    "resume_neutre": "Business Operations & Admin Coordinator chez D2B, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-0d443aebc2"
+  },
+  {
+    "id": "jf-af895c5205",
+    "titre": "Financial Analyst",
+    "entreprise": "Transfr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Analyst",
+    "remote": true,
+    "competences": [
+      "analyst",
+      "saas",
+      "salesforce",
+      "education",
+      "customer support"
+    ],
+    "resume_neutre": "Financial Analyst chez Transfr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-af895c5205"
+  },
+  {
+    "id": "jf-78a6911192",
+    "titre": "Real Estate & Property Law Specialist",
+    "entreprise": "Turing Enterprise Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Education",
+    "remote": true,
+    "competences": [
+      "education",
+      "finance",
+      "legal",
+      "non tech"
+    ],
+    "resume_neutre": "Real Estate & Property Law Specialist chez Turing Enterprise Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-78a6911192"
+  },
+  {
+    "id": "jf-ee5f0f138d",
+    "titre": "Senior Security AI Solutions Engineer",
+    "entreprise": "The Nielsen Company",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Security AI Solutions Engineer chez The Nielsen Company, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-ee5f0f138d"
+  },
+  {
+    "id": "jf-9618a71f20",
+    "titre": "Sr. Financial Analyst",
+    "entreprise": "EVERSANA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Sr. Financial Analyst chez EVERSANA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-9618a71f20"
+  },
+  {
+    "id": "jf-7b6c2d4217",
+    "titre": "Staff Software Engineer - Data Platform & Entity Resolution",
+    "entreprise": "6sense",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Software Engineer - Data Platform & Entity Resolution chez 6sense, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-7b6c2d4217"
+  },
+  {
+    "id": "jf-66b0305249",
+    "titre": "Enterprise Sales Engineer",
+    "entreprise": "Rubrik Job Board",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Sales Engineer chez Rubrik Job Board, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-66b0305249"
+  },
+  {
+    "id": "jf-d4f4e1f1dd",
+    "titre": "Sales Development Representative | NYC or Boston | Remote",
+    "entreprise": "Grafana Labs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sales Development Representative | NYC or Boston | Remote chez Grafana Labs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-d4f4e1f1dd"
+  },
+  {
+    "id": "jf-ea0bbc7b35",
+    "titre": "Enterprise Architect - Cloud Solutions",
+    "entreprise": "Coalfire",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Enterprise Architect - Cloud Solutions chez Coalfire, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-ea0bbc7b35"
+  },
+  {
+    "id": "jf-3b64451c8e",
+    "titre": "Virtual Care Advocate, Tier 1 (February Cohort)",
+    "entreprise": "Included Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Virtual Care Advocate, Tier 1 (February Cohort) chez Included Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-virtual-care-advocate-tier-1-february-cohort-included-health-1138830",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-3b64451c8e"
+  },
+  {
+    "id": "jf-29b8b3ed53",
+    "titre": "Technical Support Engineer Contract",
+    "entreprise": "CertifyOS",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support",
+      "jira",
+      "saas",
+      "sys admin",
+      "python"
+    ],
+    "resume_neutre": "Technical Support Engineer Contract chez CertifyOS, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-29b8b3ed53"
+  },
+  {
+    "id": "jf-639209c2b3",
+    "titre": "Marketing Lead - US",
+    "entreprise": "Airalo",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Marketing Lead - US chez Airalo, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-639209c2b3"
+  },
+  {
+    "id": "jf-eeee5fedcb",
+    "titre": "Amazon Marketplace Manager",
+    "entreprise": "Hadley Designs",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Amazon",
+    "remote": true,
+    "competences": [
+      "amazon",
+      "exec",
+      "marketing",
+      "virtual assistant",
+      "sales"
+    ],
+    "resume_neutre": "Amazon Marketplace Manager chez Hadley Designs, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-eeee5fedcb"
+  },
+  {
+    "id": "jf-4feaeaa0e1",
+    "titre": "Forward Deployed Product Manager New Verticals",
+    "entreprise": "Midstream Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product Manager",
+    "remote": true,
+    "competences": [
+      "product manager",
+      "exec",
+      "sys admin",
+      "dev",
+      "travel"
+    ],
+    "resume_neutre": "Forward Deployed Product Manager New Verticals chez Midstream Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-4feaeaa0e1"
+  },
+  {
+    "id": "jf-038f7bd303",
+    "titre": "Product Solutions Engineer",
+    "entreprise": "Oscilar",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Product Solutions Engineer chez Oscilar, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-038f7bd303"
+  },
+  {
+    "id": "jf-d776217d99",
+    "titre": "Business Development Representative (Remote, United States EST/CST)",
+    "entreprise": "M-Files",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Business Development Representative (Remote, United States EST/CST) chez M-Files, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-d776217d99"
+  },
+  {
+    "id": "jf-5c9cc5c5cc",
+    "titre": "Senior Platform Engineer, Postgres Branching",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Platform Engineer, Postgres Branching chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-5c9cc5c5cc"
+  },
+  {
+    "id": "jf-21e3bec1a5",
+    "titre": "Senior Detection Engineer",
+    "entreprise": "Graylog",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Detection Engineer chez Graylog, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-21e3bec1a5"
+  },
+  {
+    "id": "jf-b9db14d370",
+    "titre": "Senior Product Engineer",
+    "entreprise": "Shortcut",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Product Engineer chez Shortcut, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-b9db14d370"
+  },
+  {
+    "id": "jf-d387a6bdd2",
+    "titre": "SEO Content Manager (Contract)",
+    "entreprise": "Healthy Gamer",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "SEO Content Manager (Contract) chez Healthy Gamer, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-11",
+    "ref_unique": "jf-d387a6bdd2"
+  },
+  {
     "id": "ma-fdadb92e98",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5085,365 +5468,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-07",
     "ref_unique": "ma-d6eff18ea6"
-  },
-  {
-    "id": "ma-b5042a2ff1",
-    "titre": "Télévendeur Tourisme",
-    "entreprise": "Intelcia",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Télévendeur Tourisme chez Intelcia, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3072951701128670778?ckey=informatique&rgn=0&pos=3&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=24&relb=110&brelb=110&bscr=315.94006&scr=315.94006",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-b5042a2ff1"
-  },
-  {
-    "id": "ma-abcb3a3652",
-    "titre": "Technicien helpdesk (h/f) - Tanger",
-    "entreprise": "Akkodis Maroc",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk (h/f) - Tanger chez Akkodis Maroc, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9138240919377732806?ckey=informatique&rgn=0&pos=4&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=456&relb=110&brelb=110&bscr=297.97015&scr=297.97015000000005",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-abcb3a3652"
-  },
-  {
-    "id": "ma-3c22b87c5c",
-    "titre": "Technicien helpdesk",
-    "entreprise": "Centre de Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5983547897762134739?ckey=informatique&rgn=0&pos=5&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=168&relb=110&brelb=110&bscr=297.9237&scr=297.92369999999994",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-3c22b87c5c"
-  },
-  {
-    "id": "ma-f540a6ead7",
-    "titre": "Acheteur",
-    "entreprise": "Total Energies",
-    "ville": "Marrakech",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Acheteur chez Total Energies, a Marrakech. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6648592903269697070?ckey=informatique&rgn=0&pos=6&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=168&relb=100&brelb=100&bscr=294.65067&scr=294.65067",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-f540a6ead7"
-  },
-  {
-    "id": "ma-a1af803f15",
-    "titre": "Commercial Académique Francophone Arabophone",
-    "entreprise": "Tech Education And BPO Morocco Prive",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial Académique Francophone Arabophone chez Tech Education And BPO Morocco Prive, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4448580129086597793?ckey=informatique&rgn=0&pos=7&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=24&relb=110&brelb=110&bscr=294.02002&scr=294.02002",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-a1af803f15"
-  },
-  {
-    "id": "ma-a66e088faf",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=informatique&rgn=0&pos=8&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=120&relb=110&brelb=110&bscr=291.06802&scr=291.06802",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-a66e088faf"
-  },
-  {
-    "id": "ma-e61e3fa52d",
-    "titre": "CONFIRMATEUR /SUPERVISEUR",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONFIRMATEUR /SUPERVISEUR chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7792702399612695526?ckey=informatique&rgn=0&pos=9&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=384&relb=110&brelb=110&bscr=288.96063&scr=288.96063",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-e61e3fa52d"
-  },
-  {
-    "id": "ma-2dc0c55116",
-    "titre": "Agent bilingue Italophone - H/F",
-    "entreprise": "Tersea",
-    "ville": "Fès Prefecture",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Agent bilingue Italophone - H/F chez Tersea, a Fès Prefecture. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/2363658928593685584?ckey=informatique&rgn=0&pos=10&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=24&relb=110&brelb=110&bscr=287.19406&scr=287.19406",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-2dc0c55116"
-  },
-  {
-    "id": "ma-6d61aed2b0",
-    "titre": "GESTIONNAIRES DE CONTRATS",
-    "entreprise": "Centre de Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "GESTIONNAIRES DE CONTRATS chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/490562854043959908?ckey=informatique&rgn=0&pos=11&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=336&relb=110&brelb=110&bscr=284.1667&scr=284.1667",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-6d61aed2b0"
-  },
-  {
-    "id": "ma-c457d0855c",
-    "titre": "Call ma nous recrutons à casablanca !",
-    "entreprise": "Call Ma",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Call ma nous recrutons à casablanca ! chez Call Ma, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6082437462003990062?ckey=informatique&rgn=0&pos=12&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=24&relb=110&brelb=110&bscr=284.1667&scr=284.1667",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-c457d0855c"
-  },
-  {
-    "id": "jf-bb2a37a6da",
-    "titre": "Senior Power Delivery Project Manager",
-    "entreprise": "AECOM",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Senior Power Delivery Project Manager chez AECOM, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-bb2a37a6da"
-  },
-  {
-    "id": "jf-d83be90e5d",
-    "titre": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
-    "entreprise": "ElevenLabs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Deployment Strategist, Public Sector (Federal & SLED) - North America chez ElevenLabs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-deployment-strategist-public-sector-federal-sled-north-america-elevenlabs-1138648",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-d83be90e5d"
-  },
-  {
-    "id": "jf-2ba249c22b",
-    "titre": "Solutions Architect, Onchain Compliance - EMEA",
-    "entreprise": "TRM Labs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Solutions Architect, Onchain Compliance - EMEA chez TRM Labs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-2ba249c22b"
-  },
-  {
-    "id": "jf-492e9e4f7c",
-    "titre": "Staff Accountant",
-    "entreprise": "Juniper Square",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Finance",
-    "remote": true,
-    "competences": [
-      "finance"
-    ],
-    "resume_neutre": "Staff Accountant chez Juniper Square, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-492e9e4f7c"
-  },
-  {
-    "id": "jf-0dd8696e26",
-    "titre": "Country Manager, Brazil",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Country Manager, Brazil chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-0dd8696e26"
-  },
-  {
-    "id": "jf-9c938af9a6",
-    "titre": "Regional Vice President, Spanish-Speaking Latin America",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Regional Vice President, Spanish-Speaking Latin America chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-9c938af9a6"
-  },
-  {
-    "id": "jf-e458b5f866",
-    "titre": "Senior GTM Recruiter, APJ",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Senior GTM Recruiter, APJ chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-e458b5f866"
-  },
-  {
-    "id": "jf-dce91988d5",
-    "titre": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Staff SRE, Architecture Engineering: Hosted Runners chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-dce91988d5"
-  },
-  {
-    "id": "jf-232cb617a0",
-    "titre": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff) chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-232cb617a0"
-  },
-  {
-    "id": "jf-8c6dcfbcaf",
-    "titre": "Staff Product Designer, Equities & Options",
-    "entreprise": "Coinbase",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Design",
-    "remote": true,
-    "competences": [
-      "design"
-    ],
-    "resume_neutre": "Staff Product Designer, Equities & Options chez Coinbase, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-equities-options-coinbase-1138640",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-07",
-    "ref_unique": "jf-8c6dcfbcaf"
   }
 ]
