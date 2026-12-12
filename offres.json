@@ -1,5 +1,275 @@
 [
   {
+    "id": "jf-6b1dd324fc",
+    "titre": "Account Executive, Gig Economy",
+    "entreprise": "SentiLink",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, Gig Economy chez SentiLink, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-6b1dd324fc"
+  },
+  {
+    "id": "jf-99f107e96e",
+    "titre": "Account Executive, Retail",
+    "entreprise": "SentiLink",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, Retail chez SentiLink, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-99f107e96e"
+  },
+  {
+    "id": "jf-8582958279",
+    "titre": "Account Executive, Insurance",
+    "entreprise": "SentiLink",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, Insurance chez SentiLink, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-8582958279"
+  },
+  {
+    "id": "jf-0d06096ec6",
+    "titre": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
+    "entreprise": "Protective Life",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Internal Wholesaler- Protection & Retirement (Remote) chez Protective Life, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-0d06096ec6"
+  },
+  {
+    "id": "jf-7e9e827ae7",
+    "titre": "Director, Production Engineering",
+    "entreprise": "Tailscale",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Director, Production Engineering chez Tailscale, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-7e9e827ae7"
+  },
+  {
+    "id": "jf-a13650a9ea",
+    "titre": "Partner Solutions Architect, Public Sector",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Partner Solutions Architect, Public Sector chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-a13650a9ea"
+  },
+  {
+    "id": "jf-a02577690c",
+    "titre": "Director, Customer Services",
+    "entreprise": "Elation Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Director, Customer Services chez Elation Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-a02577690c"
+  },
+  {
+    "id": "jf-80523b8807",
+    "titre": "Senior Creative Director",
+    "entreprise": "Vonage",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Senior Creative Director chez Vonage, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-80523b8807"
+  },
+  {
+    "id": "jf-ba9bf8fb5d",
+    "titre": "Copywriter",
+    "entreprise": "Gravity Global",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Copywriter chez Gravity Global, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-copywriter-gravity-global-1138856",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-ba9bf8fb5d"
+  },
+  {
+    "id": "jf-c45ee660e4",
+    "titre": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
+    "entreprise": "Ergomed",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe chez Ergomed, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-c45ee660e4"
+  },
+  {
+    "id": "jf-79cdb9c46c",
+    "titre": "Senior Product Marketing Manager",
+    "entreprise": "Coder Technologies Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Senior Product Marketing Manager chez Coder Technologies Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-79cdb9c46c"
+  },
+  {
+    "id": "jf-9ad7548e02",
+    "titre": "Enterprise Account Executive - Midwest",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Account Executive - Midwest chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-midwest-clickhouse-1138852",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-9ad7548e02"
+  },
+  {
+    "id": "jf-d96bee40bb",
+    "titre": "Senior Design Engineer",
+    "entreprise": "Coder Technologies Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design"
+    ],
+    "resume_neutre": "Senior Design Engineer chez Coder Technologies Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-d96bee40bb"
+  },
+  {
+    "id": "jf-6a7370a257",
+    "titre": "Senior Enterprise Account Executive, UK",
+    "entreprise": "Chaos",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Enterprise Account Executive, UK chez Chaos, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-6a7370a257"
+  },
+  {
+    "id": "jf-fd345d0656",
+    "titre": "Manager Study Start Up and Regulatory Affairs",
+    "entreprise": "Ergomed",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Manager Study Start Up and Regulatory Affairs chez Ergomed, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-fd345d0656"
+  },
+  {
     "id": "ma-0c433b9feb",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5186,283 +5456,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-08",
     "ref_unique": "jf-526e29fbba"
-  },
-  {
-    "id": "jf-7796e847e9",
-    "titre": "Sr Counsel",
-    "entreprise": "AECOM",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Sr Counsel chez AECOM, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-7796e847e9"
-  },
-  {
-    "id": "jf-29739cb91f",
-    "titre": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-    "entreprise": "Grafana Labs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Software Engineer - Databases SRE | Gemany | Remote chez Grafana Labs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-29739cb91f"
-  },
-  {
-    "id": "jf-f0e6d68c30",
-    "titre": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-    "entreprise": "Grafana Labs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Software Engineer - Databases SRE | Sweden | Remote chez Grafana Labs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-f0e6d68c30"
-  },
-  {
-    "id": "jf-aaf750b2fe",
-    "titre": "Professional Services Technical Architect, EMEA",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Professional Services Technical Architect, EMEA chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-aaf750b2fe"
-  },
-  {
-    "id": "jf-5ebff15791",
-    "titre": "Specialist, Customer Experience",
-    "entreprise": "Zocdoc",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Specialist, Customer Experience chez Zocdoc, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-5ebff15791"
-  },
-  {
-    "id": "jf-5472cfd6d0",
-    "titre": "Staff Integration Engineer",
-    "entreprise": "ÅURA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Staff Integration Engineer chez ÅURA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-5472cfd6d0"
-  },
-  {
-    "id": "jf-9e573de32f",
-    "titre": "Senior Integration Engineer",
-    "entreprise": "ÅURA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Integration Engineer chez ÅURA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-9e573de32f"
-  },
-  {
-    "id": "jf-96dd8b0cc8",
-    "titre": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
-    "entreprise": "Grafana Labs",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote chez Grafana Labs, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-96dd8b0cc8"
-  },
-  {
-    "id": "jf-355ca02838",
-    "titre": "Senior Security Engineer AI and Cloud",
-    "entreprise": "SimSpace Corporation",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Infosec",
-    "remote": true,
-    "competences": [
-      "infosec",
-      "design",
-      "sys admin",
-      "technical",
-      "customer support"
-    ],
-    "resume_neutre": "Senior Security Engineer AI and Cloud chez SimSpace Corporation, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-355ca02838"
-  },
-  {
-    "id": "jf-be6a47b4eb",
-    "titre": "Software Engineer",
-    "entreprise": "BHG Financial",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Dev",
-    "remote": true,
-    "competences": [
-      "dev",
-      "design",
-      "c sharp",
-      "react",
-      "redis"
-    ],
-    "resume_neutre": "Software Engineer chez BHG Financial, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-be6a47b4eb"
-  },
-  {
-    "id": "jf-5160c7c280",
-    "titre": "Quality Assurance Engineer (Enterprise Solutions)",
-    "entreprise": "CFRA Research",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Quality Assurance Engineer (Enterprise Solutions) chez CFRA Research, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-5160c7c280"
-  },
-  {
-    "id": "jf-2365be4561",
-    "titre": "Sr. Product Designer",
-    "entreprise": "Tithely",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Design",
-    "remote": true,
-    "competences": [
-      "design"
-    ],
-    "resume_neutre": "Sr. Product Designer chez Tithely, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-2365be4561"
-  },
-  {
-    "id": "jf-789107128d",
-    "titre": "Data Scientist, Equity Research",
-    "entreprise": "CFRA Research",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Data Scientist, Equity Research chez CFRA Research, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-789107128d"
-  },
-  {
-    "id": "jf-f3bd9ec7e7",
-    "titre": "Staff DevOps Engineer",
-    "entreprise": "ProphetX",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Staff DevOps Engineer chez ProphetX, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-f3bd9ec7e7"
-  },
-  {
-    "id": "jf-436a5dc7e1",
-    "titre": "Account Director",
-    "entreprise": "Gravity Global",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Account Director chez Gravity Global, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-436a5dc7e1"
   }
 ]
