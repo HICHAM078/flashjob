@@ -1,5 +1,869 @@
 [
   {
+    "id": "ma-0c433b9feb",
+    "titre": "TINGIS : bien plus qu’un emploi",
+    "entreprise": "TINGIS FAMILY",
+    "ville": "Tanger",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "TINGIS : bien plus qu’un emploi chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-1013671774933026023?ckey=emploi&rgn=0&pos=1&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=76&relb=110&brelb=110&bscr=2885.187&scr=2885.187",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-0c433b9feb"
+  },
+  {
+    "id": "ma-2fe4d90836",
+    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
+    "entreprise": "Elypse Services",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=2&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=172&relb=110&brelb=110&bscr=2655.2832&scr=2655.2832",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-2fe4d90836"
+  },
+  {
+    "id": "ma-e982e50ecf",
+    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
+    "entreprise": "Alphonica",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=3&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=388&relb=110&brelb=110&bscr=2637.4458&scr=2637.4458",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-e982e50ecf"
+  },
+  {
+    "id": "ma-019789c3d0",
+    "titre": "Votre prochain emploi commence chez TINGIS !!",
+    "entreprise": "TINGIS FAMILY",
+    "ville": "Tanger",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=4&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=220&relb=110&brelb=110&bscr=2519.9497&scr=2519.9497",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-019789c3d0"
+  },
+  {
+    "id": "ma-4f41a46e2c",
+    "titre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL",
+    "entreprise": "3'ks",
+    "ville": "Tanger",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL chez 3'ks, a Tanger. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/5222246690722553613?ckey=emploi&rgn=0&pos=5&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=28&relb=110&brelb=110&bscr=2462.104&scr=2462.104",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-4f41a46e2c"
+  },
+  {
+    "id": "ma-5d28f43c63",
+    "titre": "Offre d'emploi - comptable cdi",
+    "entreprise": "EIDS Maroc",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Offre d'emploi - comptable cdi chez EIDS Maroc, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-6034468852964358448?ckey=emploi&rgn=0&pos=6&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=748&relb=110&brelb=110&bscr=2457.6018&scr=2457.6018",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-5d28f43c63"
+  },
+  {
+    "id": "ma-2a47e2e87b",
+    "titre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F)",
+    "entreprise": "Alphonica",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-7394294878262696859?ckey=emploi&rgn=0&pos=7&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=28&relb=110&brelb=110&bscr=2437.2266&scr=2437.2266",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-2a47e2e87b"
+  },
+  {
+    "id": "ma-ff40083e16",
+    "titre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS",
+    "entreprise": "3'ks",
+    "ville": "Tanger",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS chez 3'ks, a Tanger. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-6685925946806781313?ckey=emploi&rgn=0&pos=8&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=28&relb=110&brelb=110&bscr=2415.0547&scr=2415.0547",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-ff40083e16"
+  },
+  {
+    "id": "ma-c73c1b438a",
+    "titre": "Et si votre prochain emploi était le début d’une belle réussite ?",
+    "entreprise": "CALL GAE",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Et si votre prochain emploi était le début d’une belle réussite ? chez CALL GAE, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6285556378679247027?ckey=emploi&rgn=0&pos=9&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=412&relb=110&brelb=110&bscr=2352.1025&scr=2352.1025",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-c73c1b438a"
+  },
+  {
+    "id": "ma-07188633ed",
+    "titre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca",
+    "entreprise": "Menosys",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca chez Menosys, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-8900797986380047309?ckey=emploi&rgn=0&pos=10&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=76&relb=110&brelb=110&bscr=2206.3196&scr=2206.3196",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-07188633ed"
+  },
+  {
+    "id": "ma-bb25bb0aa8",
+    "titre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables",
+    "entreprise": "TMA CALLING",
+    "ville": "Agadir",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables chez TMA CALLING, a Agadir. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-6308838414923135051?ckey=emploi&rgn=0&pos=11&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=28&relb=110&brelb=110&bscr=2202.2424&scr=2202.2424",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-bb25bb0aa8"
+  },
+  {
+    "id": "ma-1d0df837c7",
+    "titre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE",
+    "entreprise": "CMS",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE chez CMS, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/9091617022641861651?ckey=emploi&rgn=0&pos=12&elckey=2708191771614952915&p=1&aq=9185902570141910875&cid=20&jobAge=748&relb=110&brelb=110&bscr=2184.5352&scr=2184.5352",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-1d0df837c7"
+  },
+  {
+    "id": "ma-69f8fcb1a8",
+    "titre": "Stagiaire en Comptabilité F/H",
+    "entreprise": "Voir l'offre sur la source",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Stagiaire en Comptabilité F/H a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-1292401850016403636?ckey=comptable&rgn=946&pos=1&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=76&relb=100&brelb=100&bscr=2427.977&scr=2427.977",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-69f8fcb1a8"
+  },
+  {
+    "id": "ma-a63abe50c1",
+    "titre": "COMPTABLE",
+    "entreprise": "Dama",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "COMPTABLE chez Dama, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/7149205611519043059?ckey=comptable&rgn=946&pos=2&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=532&relb=100&brelb=100&bscr=2389.1794&scr=2389.1794",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-a63abe50c1"
+  },
+  {
+    "id": "ma-f1211b6833",
+    "titre": "Chef Comptable (H/F)",
+    "entreprise": "SVC - Skills and Values Consulting",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=3&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=388&relb=100&brelb=100&bscr=2372.8174&scr=2372.8174",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-f1211b6833"
+  },
+  {
+    "id": "ma-7110419eb4",
+    "titre": "Auditeur Comptable - Casablanca",
+    "entreprise": "PROFILS RECRUTEMENT",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=4&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=724&relb=100&brelb=100&bscr=2346.5737&scr=2346.5737",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-7110419eb4"
+  },
+  {
+    "id": "ma-5ab7ee8142",
+    "titre": "Stagiaire Comptabilité",
+    "entreprise": "Inetum Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Stagiaire Comptabilité chez Inetum Maroc, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6877700106949633160?ckey=comptable&rgn=946&pos=5&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=700&relb=100&brelb=100&bscr=2325.5625&scr=2325.5625",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-5ab7ee8142"
+  },
+  {
+    "id": "ma-aa24ae8c7d",
+    "titre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -...",
+    "entreprise": "Groupe BBL",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-486948470510187764?ckey=comptable&rgn=946&pos=6&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=75&relb=100&brelb=100&bscr=2286.3271&scr=2286.3271",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-aa24ae8c7d"
+  },
+  {
+    "id": "ma-98938e8c72",
+    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
+    "entreprise": "Interface RH",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=7&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=292&relb=100&brelb=100&bscr=2250.0054&scr=2250.0054",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-98938e8c72"
+  },
+  {
+    "id": "ma-586b72d3ef",
+    "titre": "Comptable Financier",
+    "entreprise": "Dama",
+    "ville": "Nouaceur",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Comptable Financier chez Dama, a Nouaceur. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-1982706601483956363?ckey=comptable&rgn=946&pos=8&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=1468&relb=100&brelb=100&bscr=2179.1995&scr=2179.1995",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-586b72d3ef"
+  },
+  {
+    "id": "ma-a4254ae637",
+    "titre": "Comptable - Casablanca",
+    "entreprise": "PROFILS RECRUTEMENT",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=9&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=724&relb=100&brelb=100&bscr=2108.0117&scr=2108.0117",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-a4254ae637"
+  },
+  {
+    "id": "ma-c306e3e4d4",
+    "titre": "Aide Comptable - Casablanca",
+    "entreprise": "PROFILS RECRUTEMENT",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=10&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=724&relb=100&brelb=100&bscr=2091.8687&scr=2091.8687",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-c306e3e4d4"
+  },
+  {
+    "id": "ma-478de425cd",
+    "titre": "Stagiaire en Expertise Comptable",
+    "entreprise": "PwC Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Stagiaire en Expertise Comptable chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6117698938339977073?ckey=comptable&rgn=946&pos=11&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=796&relb=100&brelb=100&bscr=2052.5835&scr=2052.5835",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-478de425cd"
+  },
+  {
+    "id": "ma-dd3fb578f9",
+    "titre": "CHEF COMPTABLE / RESPONSABLE ADMINISTRATIF ET FINANCIER (H/F)",
+    "entreprise": "HOTIN",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "CHEF COMPTABLE / RESPONSABLE ADMINISTRATIF ET FINANCIER (H/F) chez HOTIN, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-2602228568409935240?ckey=comptable&rgn=946&pos=12&elckey=6588405811508166294&p=1&aq=-2451761225721914294&cid=20&jobAge=220&relb=100&brelb=100&bscr=2049.3376&scr=2049.3376",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-dd3fb578f9"
+  },
+  {
+    "id": "ma-8b2817f6f7",
+    "titre": "Chargé commercial",
+    "entreprise": "ALTEN",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Chargé commercial chez ALTEN, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/1058372990842878434?ckey=commercial&rgn=938&pos=1&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=52&relb=100&brelb=100&bscr=1719.8376&scr=1719.8376",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-8b2817f6f7"
+  },
+  {
+    "id": "ma-dadf969524",
+    "titre": "Conseiller Commercial",
+    "entreprise": "Intelcia",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=2&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=268&relb=110&brelb=110&bscr=1677.7474&scr=1677.7474",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-dadf969524"
+  },
+  {
+    "id": "ma-704d87c98b",
+    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
+    "entreprise": "PHENIX ASSURANCES",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/1362822598869419901?ckey=commercial&rgn=938&pos=3&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=724&relb=110&brelb=110&bscr=1623.0465&scr=1623.0465",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-704d87c98b"
+  },
+  {
+    "id": "ma-545f86ffb4",
+    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
+    "entreprise": "PHENIX ASSURANCES",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/1942957084589507302?ckey=commercial&rgn=938&pos=4&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=700&relb=110&brelb=110&bscr=1615.1318&scr=1615.1318",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-545f86ffb4"
+  },
+  {
+    "id": "ma-a2ab50f9f8",
+    "titre": "Conseiller Commercial",
+    "entreprise": "AXA Services Maroc",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=5&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=220&relb=110&brelb=110&bscr=1612.6543&scr=1612.6543",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-a2ab50f9f8"
+  },
+  {
+    "id": "ma-8e13a8934a",
+    "titre": "Conseillers commerciaux FR - rabat",
+    "entreprise": "Cnexia",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=6&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=28&relb=110&brelb=110&bscr=1583.1123&scr=1583.1123",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-8e13a8934a"
+  },
+  {
+    "id": "ma-ae08d115a6",
+    "titre": "Conseiller Commercial en Rétention | Rabat",
+    "entreprise": "Cnexia",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseiller Commercial en Rétention | Rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/3710499263553284049?ckey=commercial&rgn=938&pos=7&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=124&relb=110&brelb=110&bscr=1556.0323&scr=1556.0323",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-ae08d115a6"
+  },
+  {
+    "id": "ma-b4f096e2b8",
+    "titre": "Commercial en Assurance Emprunteur (H/F) - Rabat",
+    "entreprise": "Net Courtage Assurances",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Commercial en Assurance Emprunteur (H/F) - Rabat chez Net Courtage Assurances, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/643000277355816284?ckey=commercial&rgn=938&pos=8&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=28&relb=110&brelb=110&bscr=1555.3485&scr=1555.3485000000003",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-b4f096e2b8"
+  },
+  {
+    "id": "ma-d44b3c6b65",
+    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
+    "entreprise": "NRG Conseils",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=9&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=28&relb=110&brelb=110&bscr=1554.9977&scr=1554.9976999999997",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-d44b3c6b65"
+  },
+  {
+    "id": "ma-2960d064b4",
+    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
+    "entreprise": "PHENIX ASSURANCES",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=10&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=580&relb=110&brelb=110&bscr=1550.8505&scr=1550.8505",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-2960d064b4"
+  },
+  {
+    "id": "ma-c5a103a646",
+    "titre": "Conseiller commercial expert en assurance santé",
+    "entreprise": "Les Mandarins Maroc",
+    "ville": "Temara",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseiller commercial expert en assurance santé chez Les Mandarins Maroc, a Temara. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/141976923636910209?ckey=commercial&rgn=938&pos=11&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=28&relb=110&brelb=110&bscr=1511.9252&scr=1511.9252",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-c5a103a646"
+  },
+  {
+    "id": "ma-9b6417e68c",
+    "titre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE",
+    "entreprise": "Méléine Succursale",
+    "ville": "Rabat",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE chez Méléine Succursale, a Rabat. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-1017572454462944339?ckey=commercial&rgn=938&pos=12&elckey=2917462168198585477&p=1&aq=-1812336414863302084&cid=20&jobAge=100&relb=110&brelb=110&bscr=1494.6595&scr=1494.6594999999998",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-9b6417e68c"
+  },
+  {
+    "id": "ma-d3c57f616a",
+    "titre": "TECHNICIEN EN INFORMATIQUE",
+    "entreprise": "ECG Pereire Assurances - CASABLANCA",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "TECHNICIEN EN INFORMATIQUE chez ECG Pereire Assurances - CASABLANCA, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/3003132509009532074?ckey=informatique&rgn=0&pos=1&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=76&relb=110&brelb=110&bscr=3392.8857&scr=3392.8857",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-d3c57f616a"
+  },
+  {
+    "id": "ma-ae9df51c65",
+    "titre": "TECHNICIEN INFORMATIQUE",
+    "entreprise": "Dama",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "TECHNICIEN INFORMATIQUE chez Dama, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/8684903422855289059?ckey=informatique&rgn=0&pos=2&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=532&relb=100&brelb=100&bscr=2883.3962&scr=2883.3962",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-ae9df51c65"
+  },
+  {
+    "id": "ma-32796ae8d7",
+    "titre": "Conseiller Commercial",
+    "entreprise": "Intelcia",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Conseiller Commercial chez Intelcia, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-8359464533294978995?ckey=informatique&rgn=0&pos=3&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=244&relb=110&brelb=110&bscr=300.02524&scr=300.02524",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-32796ae8d7"
+  },
+  {
+    "id": "ma-7e623a030f",
+    "titre": "Technico-commercial",
+    "entreprise": "Medica Ligne",
+    "ville": "Marrakech",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Technico-commercial chez Medica Ligne, a Marrakech. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-5752190462308066465?ckey=informatique&rgn=0&pos=4&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=28&relb=110&brelb=110&bscr=299.3021&scr=299.3021",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-7e623a030f"
+  },
+  {
+    "id": "ma-349a962003",
+    "titre": "Télévendeurs en FAI - H/F",
+    "entreprise": "Tersea",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Télévendeurs en FAI - H/F chez Tersea, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-903059172308584689?ckey=informatique&rgn=0&pos=5&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=28&relb=110&brelb=110&bscr=297.9099&scr=297.9099",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-349a962003"
+  },
+  {
+    "id": "ma-50c877969a",
+    "titre": "Technicien helpdesk",
+    "entreprise": "Centre de Services",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Technicien helpdesk chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-5983547897762134739?ckey=informatique&rgn=0&pos=6&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=268&relb=110&brelb=110&bscr=293.52515&scr=293.52515",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-50c877969a"
+  },
+  {
+    "id": "ma-8cd0f1e488",
+    "titre": "Magasinier",
+    "entreprise": "Nestlé",
+    "ville": "El Jadida",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Magasinier chez Nestlé, a El Jadida. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/5491969503630707627?ckey=informatique&rgn=0&pos=7&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=43&relb=100&brelb=100&bscr=292.5427&scr=292.5427",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-8cd0f1e488"
+  },
+  {
+    "id": "ma-ed4877eacf",
+    "titre": "Agent Administratif (H/F)",
+    "entreprise": "Total Energies",
+    "ville": "Marrakech",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Agent Administratif (H/F) chez Total Energies, a Marrakech. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-2246339636854705680?ckey=informatique&rgn=0&pos=8&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=76&relb=100&brelb=100&bscr=290.98877&scr=290.98877",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-ed4877eacf"
+  },
+  {
+    "id": "ma-4be2f29662",
+    "titre": "Acheteur",
+    "entreprise": "Total Energies",
+    "ville": "Assahrij",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Acheteur chez Total Energies, a Assahrij. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-7065753835730074739?ckey=informatique&rgn=0&pos=9&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=268&relb=100&brelb=100&bscr=290.43457&scr=290.43457",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-4be2f29662"
+  },
+  {
+    "id": "ma-dff657e383",
+    "titre": "Téléconseiller support utilisateurs (h/f)",
+    "entreprise": "Ribatis",
+    "ville": "Casablanca",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Téléconseiller support utilisateurs (h/f) chez Ribatis, a Casablanca. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/-4515144662139357116?ckey=informatique&rgn=0&pos=10&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=76&relb=110&brelb=110&bscr=289.32202&scr=289.32202",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-dff657e383"
+  },
+  {
+    "id": "ma-25b2070c6f",
+    "titre": "Agent bilingue Italophone - H/F",
+    "entreprise": "Tersea",
+    "ville": "Fès Prefecture",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Agent bilingue Italophone - H/F chez Tersea, a Fès Prefecture. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/2363658928593685584?ckey=informatique&rgn=0&pos=11&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=52&relb=110&brelb=110&bscr=287.83484&scr=287.83484",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-25b2070c6f"
+  },
+  {
+    "id": "ma-aa2b3c5d3a",
+    "titre": "Technicien helpdesk (h/f) - Tanger",
+    "entreprise": "Akkodis Maroc",
+    "ville": "Maroc",
+    "pays": "Maroc",
+    "type_contrat": "Non precise",
+    "secteur": "Divers",
+    "remote": false,
+    "competences": [
+      "Voir le detail sur la source"
+    ],
+    "resume_neutre": "Technicien helpdesk (h/f) - Tanger chez Akkodis Maroc, a Maroc. Details et candidature sur le site source.",
+    "url_source": "https://ma.jooble.org/desc/9138240919377732806?ckey=informatique&rgn=0&pos=12&elckey=-3576802766728781723&p=1&aq=-7714125639188621832&cid=20&jobAge=556&relb=110&brelb=110&bscr=282.0408&scr=282.0408",
+    "source_nom": "Jooble",
+    "date_pub": "2026-12-12",
+    "ref_unique": "ma-aa2b3c5d3a"
+  },
+  {
     "id": "jf-0d443aebc2",
     "titre": "Business Operations & Admin Coordinator",
     "entreprise": "D2B",
@@ -4600,873 +5464,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-08",
     "ref_unique": "jf-436a5dc7e1"
-  },
-  {
-    "id": "jf-42b57be164",
-    "titre": "Implementation Engineer - Contract",
-    "entreprise": "Intermedia",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Implementation Engineer - Contract chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-42b57be164"
-  },
-  {
-    "id": "jf-fdc4757244",
-    "titre": "Associate Attorney",
-    "entreprise": "Meltzer Hellrung LLC",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Associate Attorney chez Meltzer Hellrung LLC, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-fdc4757244"
-  },
-  {
-    "id": "jf-657d83f581",
-    "titre": "Billing Specialist",
-    "entreprise": "Meltzer Hellrung LLC",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Billing Specialist chez Meltzer Hellrung LLC, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-657d83f581"
-  },
-  {
-    "id": "jf-f3db95f0de",
-    "titre": "Full-Cycle Marketing Recruiter (Agency | Remote)",
-    "entreprise": "ProperExpression",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Full-Cycle Marketing Recruiter (Agency | Remote) chez ProperExpression, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-f3db95f0de"
-  },
-  {
-    "id": "jf-14f3cb6ff1",
-    "titre": "Director - Product Management",
-    "entreprise": "WNS Global Services",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Director - Product Management chez WNS Global Services, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-14f3cb6ff1"
-  },
-  {
-    "id": "jf-423331d1fe",
-    "titre": "Staff Software Engineer",
-    "entreprise": "AECOM",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Staff Software Engineer chez AECOM, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-423331d1fe"
-  },
-  {
-    "id": "jf-b22fbce991",
-    "titre": "VP of Business Development and Admissions",
-    "entreprise": "MeBe",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec",
-      "customer support",
-      "marketing",
-      "speech",
-      "education"
-    ],
-    "resume_neutre": "VP of Business Development and Admissions chez MeBe, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-b22fbce991"
-  },
-  {
-    "id": "jf-a4133006a3",
-    "titre": "Director, Credit Service Operations",
-    "entreprise": "Altisource",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Director, Credit Service Operations chez Altisource, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-a4133006a3"
-  },
-  {
-    "id": "jf-ec1eabefce",
-    "titre": "Specifications Writer - EV Construction (Anticipated Opening)",
-    "entreprise": "Turner & Townsend",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Specifications Writer - EV Construction (Anticipated Opening) chez Turner & Townsend, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-ec1eabefce"
-  },
-  {
-    "id": "jf-033aff0a08",
-    "titre": "Manager / Senior Manager - Advisory Services - Government Pricing",
-    "entreprise": "IntegriChain",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Manager / Senior Manager - Advisory Services - Government Pricing chez IntegriChain, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-033aff0a08"
-  },
-  {
-    "id": "ma-f3690272e7",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=1&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=72&relb=110&brelb=110&bscr=2760.2742&scr=2760.2742000000003",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-f3690272e7"
-  },
-  {
-    "id": "ma-be0564d489",
-    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=2&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=288&relb=110&brelb=110&bscr=2619.3376&scr=2619.3376",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-be0564d489"
-  },
-  {
-    "id": "ma-b7f1a8a104",
-    "titre": "Votre prochain emploi commence chez TINGIS !!",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=3&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=120&relb=110&brelb=110&bscr=2618.6082&scr=2618.6082",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-b7f1a8a104"
-  },
-  {
-    "id": "ma-7820bf343f",
-    "titre": "Offre d'emploi - comptable cdi",
-    "entreprise": "EIDS Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - comptable cdi chez EIDS Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6034468852964358448?ckey=emploi&rgn=0&pos=4&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=648&relb=110&brelb=110&bscr=2578.069&scr=2578.0689999999995",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-7820bf343f"
-  },
-  {
-    "id": "ma-46d222883b",
-    "titre": "Et si votre prochain emploi était le début d’une belle réussite ?",
-    "entreprise": "CALL GAE",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Et si votre prochain emploi était le début d’une belle réussite ? chez CALL GAE, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6285556378679247027?ckey=emploi&rgn=0&pos=5&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=312&relb=110&brelb=110&bscr=2447.2996&scr=2447.2996",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-46d222883b"
-  },
-  {
-    "id": "ma-c3f28b3025",
-    "titre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE",
-    "entreprise": "CMS",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - TEAM LEADER / CHEF D’ÉQUIPE chez CMS, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9091617022641861651?ckey=emploi&rgn=0&pos=6&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=648&relb=110&brelb=110&bscr=2291.6167&scr=2291.6167",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-c3f28b3025"
-  },
-  {
-    "id": "ma-a6a0e24630",
-    "titre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous !",
-    "entreprise": "SM Call",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous ! chez SM Call, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7679521825581648728?ckey=emploi&rgn=0&pos=7&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=24&relb=110&brelb=110&bscr=2221.1836&scr=2221.1836",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-a6a0e24630"
-  },
-  {
-    "id": "ma-b58801dd36",
-    "titre": "Offre d’emploi - agents de sécurité (h/f)",
-    "entreprise": "RH",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - agents de sécurité (h/f) chez RH, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8219309359824569764?ckey=emploi&rgn=0&pos=8&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=1080&relb=100&brelb=100&bscr=2165.4358&scr=2165.4358",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-b58801dd36"
-  },
-  {
-    "id": "ma-84b4850b8a",
-    "titre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca",
-    "entreprise": "Menosys",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca chez Menosys, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2769189275810596654?ckey=emploi&rgn=0&pos=9&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=144&relb=110&brelb=110&bscr=2127.6733&scr=2127.6733",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-84b4850b8a"
-  },
-  {
-    "id": "ma-515a7e273a",
-    "titre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000)",
-    "entreprise": "Offshore Valley",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000) chez Offshore Valley, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1214338516639147469?ckey=emploi&rgn=0&pos=10&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=24&relb=110&brelb=110&bscr=1971.148&scr=1971.148",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-515a7e273a"
-  },
-  {
-    "id": "ma-54b918c40a",
-    "titre": "OFFRE D’EMPLOI - SECTEUR DES ASSURANCES Villes : Casablanca, Mohammedia, Kénitra",
-    "entreprise": "PS Courtage",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - SECTEUR DES ASSURANCES Villes : Casablanca, Mohammedia, Kénitra chez PS Courtage, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-9082322786414643908?ckey=emploi&rgn=0&pos=11&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=24&relb=110&brelb=110&bscr=1951.0206&scr=1951.0206",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-54b918c40a"
-  },
-  {
-    "id": "ma-125e17e133",
-    "titre": "OPPORTUNITÉ D’EMPLOI À CASABLANCA - GAE RECRUTE DES TÉLÉCONSEILLERS",
-    "entreprise": "CALL GAE",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OPPORTUNITÉ D’EMPLOI À CASABLANCA - GAE RECRUTE DES TÉLÉCONSEILLERS chez CALL GAE, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6802498364778363035?ckey=emploi&rgn=0&pos=12&elckey=7066412622600477890&p=1&aq=-6396693972446711719&cid=20&jobAge=600&relb=110&brelb=110&bscr=1928.4181&scr=1928.4181",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-125e17e133"
-  },
-  {
-    "id": "ma-5bf5e1f7e3",
-    "titre": "COMPTABLE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "COMPTABLE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7149205611519043059?ckey=comptable&rgn=946&pos=1&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=432&relb=100&brelb=100&bscr=2402.456&scr=2402.456",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-5bf5e1f7e3"
-  },
-  {
-    "id": "ma-6e2c3c8d94",
-    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
-    "entreprise": "Interface RH",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=2&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=192&relb=100&brelb=100&bscr=2365.2798&scr=2365.2798",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-6e2c3c8d94"
-  },
-  {
-    "id": "ma-ab17d76c89",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "SVC - Skills and Values Consulting",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=3&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=288&relb=100&brelb=100&bscr=2357.55&scr=2357.55",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-ab17d76c89"
-  },
-  {
-    "id": "ma-8d5baf0c68",
-    "titre": "Stagiaire Comptabilité",
-    "entreprise": "Inetum Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire Comptabilité chez Inetum Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6877700106949633160?ckey=comptable&rgn=946&pos=4&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=600&relb=100&brelb=100&bscr=2348.1824&scr=2348.1824",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-8d5baf0c68"
-  },
-  {
-    "id": "ma-31a02c92fe",
-    "titre": "Auditeur Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=5&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=624&relb=100&brelb=100&bscr=2337.4578&scr=2337.4578",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-31a02c92fe"
-  },
-  {
-    "id": "ma-61eb8f66f0",
-    "titre": "Comptable Financier",
-    "entreprise": "Dama",
-    "ville": "Nouaceur",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Financier chez Dama, a Nouaceur. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1982706601483956363?ckey=comptable&rgn=946&pos=6&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=1368&relb=100&brelb=100&bscr=2244.0044&scr=2244.0044",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-61eb8f66f0"
-  },
-  {
-    "id": "ma-f68d36fe73",
-    "titre": "Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=7&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=624&relb=100&brelb=100&bscr=2163.8608&scr=2163.8608",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-f68d36fe73"
-  },
-  {
-    "id": "ma-ad16cb5b4c",
-    "titre": "Aide Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=8&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=624&relb=100&brelb=100&bscr=2095.5913&scr=2095.5913",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-ad16cb5b4c"
-  },
-  {
-    "id": "ma-88402e501a",
-    "titre": "Responsable Comptabilité Exploitation",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité Exploitation chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5457147453883237221?ckey=comptable&rgn=946&pos=9&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=528&relb=100&brelb=100&bscr=2093.5625&scr=2093.5625",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-88402e501a"
-  },
-  {
-    "id": "ma-a59a16e1c8",
-    "titre": "Comptable Immobilisation - Mohammedia",
-    "entreprise": "BRIQUETERIE JBEL ANNOUR",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Immobilisation - Mohammedia chez BRIQUETERIE JBEL ANNOUR, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6209413958709230170?ckey=comptable&rgn=946&pos=10&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=648&relb=100&brelb=100&bscr=2066.1184&scr=2066.1184",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-a59a16e1c8"
-  },
-  {
-    "id": "ma-268b511356",
-    "titre": "Stagiaire en Expertise Comptable",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Expertise Comptable chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6117698938339977073?ckey=comptable&rgn=946&pos=11&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=696&relb=100&brelb=100&bscr=2059.7986&scr=2059.7986",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-268b511356"
-  },
-  {
-    "id": "ma-1457739709",
-    "titre": "Consultant Comptable Junior (H/F)",
-    "entreprise": "Baker Tilly",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Consultant Comptable Junior (H/F) chez Baker Tilly, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5274901956918600803?ckey=comptable&rgn=946&pos=12&elckey=-7500117411215860347&p=1&aq=9000829819432201922&cid=20&jobAge=696&relb=100&brelb=100&bscr=2059.7986&scr=2059.7986",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-1457739709"
-  },
-  {
-    "id": "ma-b3a815973a",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=1&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=168&relb=110&brelb=110&bscr=1673.6095&scr=1673.6095",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-b3a815973a"
-  },
-  {
-    "id": "ma-987596f5ea",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=2&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=120&relb=110&brelb=110&bscr=1656.748&scr=1656.748",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-987596f5ea"
-  },
-  {
-    "id": "ma-10988865df",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=3&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=480&relb=110&brelb=110&bscr=1614.2283&scr=1614.2283000000002",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-10988865df"
-  },
-  {
-    "id": "ma-0a62899886",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1362822598869419901?ckey=commercial&rgn=938&pos=4&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=624&relb=110&brelb=110&bscr=1610.4233&scr=1610.4233",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-0a62899886"
-  },
-  {
-    "id": "ma-da0e304fad",
-    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
-    "entreprise": "NRG Conseils",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=5&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=24&relb=110&brelb=110&bscr=1599.7017&scr=1599.7017",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-da0e304fad"
-  },
-  {
-    "id": "ma-06861a6097",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1942957084589507302?ckey=commercial&rgn=938&pos=6&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=600&relb=110&brelb=110&bscr=1594.8041&scr=1594.8041",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-06861a6097"
-  },
-  {
-    "id": "ma-0f004d1a64",
-    "titre": "Commercial en Assurance Emprunteur (H/F) - Rabat",
-    "entreprise": "Net Courtage Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en Assurance Emprunteur (H/F) - Rabat chez Net Courtage Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/643000277355816284?ckey=commercial&rgn=938&pos=7&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=24&relb=110&brelb=110&bscr=1586.8107&scr=1586.8107",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-0f004d1a64"
-  },
-  {
-    "id": "ma-c5a77fe561",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=8&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=24&relb=110&brelb=110&bscr=1543.5498&scr=1543.5498",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-c5a77fe561"
-  },
-  {
-    "id": "ma-26a8d8f6d4",
-    "titre": "Conseiller Commercial en Rétention | Rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial en Rétention | Rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3710499263553284049?ckey=commercial&rgn=938&pos=9&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=24&relb=110&brelb=110&bscr=1538.266&scr=1538.266",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-26a8d8f6d4"
-  },
-  {
-    "id": "ma-6973c1f6e5",
-    "titre": "Commercial(e) Junior - Assurance",
-    "entreprise": "Infocea Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial(e) Junior - Assurance chez Infocea Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7727832512474278814?ckey=commercial&rgn=938&pos=10&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=192&relb=110&brelb=110&bscr=1517.2874&scr=1517.2874",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-6973c1f6e5"
-  },
-  {
-    "id": "ma-72e48b0f8b",
-    "titre": "Conseiller Commercial BtoB en Téléphonie (H/F)",
-    "entreprise": "Marketing Call Center",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial BtoB en Téléphonie (H/F) chez Marketing Call Center, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7959544355821710198?ckey=commercial&rgn=938&pos=11&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=24&relb=110&brelb=110&bscr=1517.2874&scr=1517.2874",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-72e48b0f8b"
-  },
-  {
-    "id": "ma-a389f086da",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE AUTO / MOTO/ DC",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE AUTO / MOTO/ DC chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186755641409244845?ckey=commercial&rgn=938&pos=12&elckey=7275683019184110452&p=1&aq=4545534879224171361&cid=20&jobAge=456&relb=110&brelb=110&bscr=1504.4697&scr=1504.4697",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-a389f086da"
-  },
-  {
-    "id": "ma-9657e2e616",
-    "titre": "TECHNICIEN EN INFORMATIQUE",
-    "entreprise": "ECG Pereire Assurances - CASABLANCA",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN EN INFORMATIQUE chez ECG Pereire Assurances - CASABLANCA, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3003132509009532074?ckey=informatique&rgn=0&pos=1&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=24&relb=110&brelb=110&bscr=3387.9658&scr=3387.9658",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-9657e2e616"
-  },
-  {
-    "id": "ma-d6eff18ea6",
-    "titre": "TECHNICIEN INFORMATIQUE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN INFORMATIQUE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8684903422855289059?ckey=informatique&rgn=0&pos=2&elckey=781418084256743252&p=1&aq=1254240855071214382&cid=20&jobAge=432&relb=100&brelb=100&bscr=2927.52&scr=2927.52",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-07",
-    "ref_unique": "ma-d6eff18ea6"
   }
 ]
