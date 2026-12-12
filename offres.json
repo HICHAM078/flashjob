@@ -1,5 +1,247 @@
 [
   {
+    "id": "jf-bc24abea8a",
+    "titre": "Executive Business Partner (Executive Assistant)",
+    "entreprise": "The Nielsen Company",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Executive Business Partner (Executive Assistant) chez The Nielsen Company, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-bc24abea8a"
+  },
+  {
+    "id": "jf-0f4fa4cb33",
+    "titre": "Advertising Content Intern",
+    "entreprise": "Benzinga",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Advertising Content Intern chez Benzinga, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-0f4fa4cb33"
+  },
+  {
+    "id": "jf-c8c77331f6",
+    "titre": "Staff Engineer - Contact Center Call Routing Engineer",
+    "entreprise": "BETSOL",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Engineer - Contact Center Call Routing Engineer chez BETSOL, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-c8c77331f6"
+  },
+  {
+    "id": "jf-cd485eb596",
+    "titre": "Senior Software Engineer (Backend, C#/.NET)",
+    "entreprise": "Climavision",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Software Engineer (Backend, C#/.NET) chez Climavision, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-cd485eb596"
+  },
+  {
+    "id": "jf-bdef769ff7",
+    "titre": "Revenue Operations Analyst",
+    "entreprise": "QAD, Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Revenue Operations Analyst chez QAD, Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-bdef769ff7"
+  },
+  {
+    "id": "jf-d2b49d43e8",
+    "titre": "Account Manager",
+    "entreprise": "M-Files",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Manager chez M-Files, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-manager-m-files-1138878",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-d2b49d43e8"
+  },
+  {
+    "id": "jf-2141bb0b6e",
+    "titre": "Enterprise Account Executive - US",
+    "entreprise": "AppZen",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Account Executive - US chez AppZen, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-us-appzen-1138877",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-2141bb0b6e"
+  },
+  {
+    "id": "jf-5ea7bdf981",
+    "titre": "Client Success Engineer",
+    "entreprise": "Lucidworks",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Client Success Engineer chez Lucidworks, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-5ea7bdf981"
+  },
+  {
+    "id": "jf-1e1ef074e9",
+    "titre": "Shipping Receiving and Inventory Clerks",
+    "entreprise": "Turing Enterprise Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design",
+      "education",
+      "coordinator",
+      "testing",
+      "web dev"
+    ],
+    "resume_neutre": "Shipping Receiving and Inventory Clerks chez Turing Enterprise Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-1e1ef074e9"
+  },
+  {
+    "id": "jf-e5863c1660",
+    "titre": "Senior Accounting Manager",
+    "entreprise": "Metabase",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Senior Accounting Manager chez Metabase, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-e5863c1660"
+  },
+  {
+    "id": "jf-816c71fdb7",
+    "titre": "Sales Manager (Account Executives) - 100% Remote - North America",
+    "entreprise": "Hostaway",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sales Manager (Account Executives) - 100% Remote - North America chez Hostaway, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-816c71fdb7"
+  },
+  {
+    "id": "jf-6bcb56fdad",
+    "titre": "Senior Brand Manager",
+    "entreprise": "Ergomed",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Senior Brand Manager chez Ergomed, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-brand-manager-ergomed-1138870",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-6bcb56fdad"
+  },
+  {
+    "id": "jf-ff91bb8de4",
+    "titre": "Content Marketer",
+    "entreprise": "Pave Bank",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design",
+      "technical",
+      "marketing",
+      "web dev",
+      "speech"
+    ],
+    "resume_neutre": "Content Marketer chez Pave Bank, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-12",
+    "ref_unique": "jf-ff91bb8de4"
+  },
+  {
     "id": "jf-6b1dd324fc",
     "titre": "Account Executive, Gig Economy",
     "entreprise": "SentiLink",
@@ -5218,243 +5460,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-08",
     "ref_unique": "jf-053127436d"
-  },
-  {
-    "id": "jf-b32ff10d07",
-    "titre": "AI Incubation & Platform Specialist",
-    "entreprise": "Snowflake",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "AI Incubation & Platform Specialist chez Snowflake, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-b32ff10d07"
-  },
-  {
-    "id": "jf-be9784ac29",
-    "titre": "Early Years Product Specialist",
-    "entreprise": "NECSWS",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Early Years Product Specialist chez NECSWS, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-be9784ac29"
-  },
-  {
-    "id": "jf-707625d199",
-    "titre": "Client Executive",
-    "entreprise": "Clarium",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Saas",
-    "remote": true,
-    "competences": [
-      "saas",
-      "sys admin",
-      "consulting",
-      "exec",
-      "customer support"
-    ],
-    "resume_neutre": "Client Executive chez Clarium, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-707625d199"
-  },
-  {
-    "id": "jf-0debe5f1f9",
-    "titre": "Equity Research Analyst, Industrials & Materials",
-    "entreprise": "CFRA Research",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Equity Research Analyst, Industrials & Materials chez CFRA Research, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-0debe5f1f9"
-  },
-  {
-    "id": "jf-79e64354bb",
-    "titre": "Project Manager, Curriculum Adoption",
-    "entreprise": "CommonLit",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Project Manager, Curriculum Adoption chez CommonLit, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-79e64354bb"
-  },
-  {
-    "id": "jf-0e17bd18f7",
-    "titre": "Junior Analytics Specialist",
-    "entreprise": "Spiralyze",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Junior Analytics Specialist chez Spiralyze, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-0e17bd18f7"
-  },
-  {
-    "id": "jf-2b81dfc545",
-    "titre": "Junior Talent Recruiter",
-    "entreprise": "Spiralyze",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Junior Talent Recruiter chez Spiralyze, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-2b81dfc545"
-  },
-  {
-    "id": "jf-dfabbbd3ff",
-    "titre": "Head of Product",
-    "entreprise": "Impruvon",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Head of Product chez Impruvon, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-dfabbbd3ff"
-  },
-  {
-    "id": "jf-1e318e4149",
-    "titre": "Product Designer - Integrations & Flow Studios",
-    "entreprise": "Intermedia",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Product Designer - Integrations & Flow Studios chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-1e318e4149"
-  },
-  {
-    "id": "jf-1ccfb10939",
-    "titre": "Senior Product Manager",
-    "entreprise": "Intermedia",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Product Manager chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-1ccfb10939"
-  },
-  {
-    "id": "jf-1702ccf8f3",
-    "titre": "Sr. Product Manager - AI Builder",
-    "entreprise": "Intermedia",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sr. Product Manager - AI Builder chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-1702ccf8f3"
-  },
-  {
-    "id": "jf-3c95582ef8",
-    "titre": "Mineral Economist",
-    "entreprise": "AECOM",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Mineral Economist chez AECOM, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-3c95582ef8"
-  },
-  {
-    "id": "jf-526e29fbba",
-    "titre": "Senior Consultant - Enterprise Consulting",
-    "entreprise": "Informa Group Plc.",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Consultant - Enterprise Consulting chez Informa Group Plc., poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-08",
-    "ref_unique": "jf-526e29fbba"
   }
 ]
