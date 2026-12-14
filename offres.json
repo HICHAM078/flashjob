@@ -1,5 +1,149 @@
 [
   {
+    "id": "jf-111f96af20",
+    "titre": "Staff Backend Engineer, Unified Search and Query API",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Backend Engineer, Unified Search and Query API chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-111f96af20"
+  },
+  {
+    "id": "jf-4716d4db58",
+    "titre": "Associate Mainframe Systems Programmer - Network",
+    "entreprise": "Ensono",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Associate Mainframe Systems Programmer - Network chez Ensono, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-4716d4db58"
+  },
+  {
+    "id": "jf-99c5efa2d3",
+    "titre": "Senior Backend Engineer, GitLab Orbit",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Backend Engineer, GitLab Orbit chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-99c5efa2d3"
+  },
+  {
+    "id": "jf-e623f9c159",
+    "titre": "Senior IT Systems Engineer",
+    "entreprise": "Pantheon Systems, Inc",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior IT Systems Engineer chez Pantheon Systems, Inc, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-e623f9c159"
+  },
+  {
+    "id": "jf-b36916e537",
+    "titre": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+    "entreprise": "Coinbase",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Technical Program Manager, CDP & Coinbase for Agents chez Coinbase, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-1138903",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-b36916e537"
+  },
+  {
+    "id": "jf-bb3adc1f38",
+    "titre": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+    "entreprise": "Coinbase",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Technical Program Manager, Onboarding, Growth & Yield chez Coinbase, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-onboarding-growth-yield-coinbase-1138902",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-bb3adc1f38"
+  },
+  {
+    "id": "jf-5208fc1e7e",
+    "titre": "Technical Account Manager - Trackman Range",
+    "entreprise": "Trackman A/S",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Technical Account Manager - Trackman Range chez Trackman A/S, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-5208fc1e7e"
+  },
+  {
+    "id": "jf-4b1825fb84",
+    "titre": "Greater Chicago Sales Representative",
+    "entreprise": "Trackman A/S",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Greater Chicago Sales Representative chez Trackman A/S, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-14",
+    "ref_unique": "jf-4b1825fb84"
+  },
+  {
     "id": "ma-c54eef7869",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5297,149 +5441,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-09",
     "ref_unique": "ma-def0c9ab3e"
-  },
-  {
-    "id": "ma-16eea17db1",
-    "titre": "Stagiaire Comptabilité",
-    "entreprise": "Inetum Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire Comptabilité chez Inetum Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6877700106949633160?ckey=comptable&rgn=946&pos=5&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=650&relb=100&brelb=100&bscr=2349.5085&scr=2349.5085",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-16eea17db1"
-  },
-  {
-    "id": "ma-f0da08dc0d",
-    "titre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-486948470510187764?ckey=comptable&rgn=946&pos=6&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=25&relb=100&brelb=100&bscr=2307.1196&scr=2307.1196",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-f0da08dc0d"
-  },
-  {
-    "id": "ma-5468e285b1",
-    "titre": "Comptable Financier",
-    "entreprise": "Dama",
-    "ville": "Nouaceur",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Financier chez Dama, a Nouaceur. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1982706601483956363?ckey=comptable&rgn=946&pos=7&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=1418&relb=100&brelb=100&bscr=2192.8604&scr=2192.8604",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-5468e285b1"
-  },
-  {
-    "id": "ma-d0a0c9a34e",
-    "titre": "Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=8&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=674&relb=100&brelb=100&bscr=2173.804&scr=2173.804",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-d0a0c9a34e"
-  },
-  {
-    "id": "ma-c78114b7f1",
-    "titre": "Aide Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=9&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=674&relb=100&brelb=100&bscr=2118.07&scr=2118.07",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-c78114b7f1"
-  },
-  {
-    "id": "ma-dcca9852fb",
-    "titre": "Responsable Comptabilité Exploitation",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité Exploitation chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5457147453883237221?ckey=comptable&rgn=946&pos=10&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=578&relb=100&brelb=100&bscr=2105.58&scr=2105.58",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-dcca9852fb"
-  },
-  {
-    "id": "ma-2a9ac141af",
-    "titre": "Comptable Immobilisation - Mohammedia",
-    "entreprise": "BRIQUETERIE JBEL ANNOUR",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Immobilisation - Mohammedia chez BRIQUETERIE JBEL ANNOUR, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6209413958709230170?ckey=comptable&rgn=946&pos=11&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=698&relb=100&brelb=100&bscr=2087.0652&scr=2087.0652",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-2a9ac141af"
-  },
-  {
-    "id": "ma-21eb6a2724",
-    "titre": "Stagiaire en Expertise Comptable",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Expertise Comptable chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6117698938339977073?ckey=comptable&rgn=946&pos=12&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=746&relb=100&brelb=100&bscr=2080.1086&scr=2080.1086",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-21eb6a2724"
   }
 ]
