@@ -1,5 +1,59 @@
 [
   {
+    "id": "jf-4a17d1d335",
+    "titre": "AI Software Engineer",
+    "entreprise": "Ensono",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "AI Software Engineer chez Ensono, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-15",
+    "ref_unique": "jf-4a17d1d335"
+  },
+  {
+    "id": "jf-c28e7d5857",
+    "titre": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Backend Engineer, SF Extensibility and Ecosystem chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-15",
+    "ref_unique": "jf-c28e7d5857"
+  },
+  {
+    "id": "jf-ca86065a79",
+    "titre": "Regional Sales Director - Commercial, New York",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Regional Sales Director - Commercial, New York chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-15",
+    "ref_unique": "jf-ca86065a79"
+  },
+  {
     "id": "jf-111f96af20",
     "titre": "Staff Backend Engineer, Unified Search and Query API",
     "entreprise": "GitLab",
@@ -5387,59 +5441,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-09",
     "ref_unique": "ma-2e3c06c69d"
-  },
-  {
-    "id": "ma-2a15b38167",
-    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
-    "entreprise": "Interface RH",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=2&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=242&relb=100&brelb=100&bscr=2396.5752&scr=2396.5752",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-2a15b38167"
-  },
-  {
-    "id": "ma-b13b453133",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "SVC - Skills and Values Consulting",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=3&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=338&relb=100&brelb=100&bscr=2392.6948&scr=2392.6948",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-b13b453133"
-  },
-  {
-    "id": "ma-def0c9ab3e",
-    "titre": "Auditeur Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=4&elckey=-2587563122326184542&p=1&aq=960819840255993678&cid=20&jobAge=674&relb=100&brelb=100&bscr=2368.496&scr=2368.496",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-09",
-    "ref_unique": "ma-def0c9ab3e"
   }
 ]
