@@ -1,5 +1,149 @@
 [
   {
+    "id": "jf-b31720ca47",
+    "titre": "Territory Sales Specialist - CNS - San Antonio/Austin",
+    "entreprise": "EVERSANA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Territory Sales Specialist - CNS - San Antonio/Austin chez EVERSANA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-b31720ca47"
+  },
+  {
+    "id": "jf-268bbd798d",
+    "titre": "Senior Sales Engineer - Atlanta, GA",
+    "entreprise": "Saviynt",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Sales Engineer - Atlanta, GA chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-268bbd798d"
+  },
+  {
+    "id": "jf-b996730ff5",
+    "titre": "Product Marketing Manager (B2B)",
+    "entreprise": "Salsify",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Product Marketing Manager (B2B) chez Salsify, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-b996730ff5"
+  },
+  {
+    "id": "jf-1481929367",
+    "titre": "Account Executive,  Executive (San Diego)",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive,  Executive (San Diego) chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-1481929367"
+  },
+  {
+    "id": "jf-5d174669de",
+    "titre": "Senior Sales Engineer - Ohio",
+    "entreprise": "Saviynt",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Sales Engineer - Ohio chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-5d174669de"
+  },
+  {
+    "id": "jf-c8952fa09a",
+    "titre": "Customer Marketing Lead",
+    "entreprise": "Lyra Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Customer Marketing Lead chez Lyra Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-c8952fa09a"
+  },
+  {
+    "id": "jf-dfafa5bbeb",
+    "titre": "Scheduling Coordinator",
+    "entreprise": "Magnals",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Scheduling Coordinator chez Magnals, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-dfafa5bbeb"
+  },
+  {
+    "id": "jf-5bf831b051",
+    "titre": "Referral Operations Representative (Bilingual - Spanish)",
+    "entreprise": "Foodsmart",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Referral Operations Representative (Bilingual - Spanish) chez Foodsmart, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-5bf831b051"
+  },
+  {
     "id": "ma-7c6770e93b",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5266,149 +5410,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-12",
     "ref_unique": "ma-dade6e2cbe"
-  },
-  {
-    "id": "ma-0d0934e2bf",
-    "titre": "Conseiller Commercial en Rétention | Rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial en Rétention | Rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3710499263553284049?ckey=commercial&rgn=938&pos=10&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=146&relb=110&brelb=110&bscr=1540.3741&scr=1540.3741000000002",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-0d0934e2bf"
-  },
-  {
-    "id": "ma-340f04761b",
-    "titre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE",
-    "entreprise": "Méléine Succursale",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE chez Méléine Succursale, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1017572454462944339?ckey=commercial&rgn=938&pos=11&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=122&relb=110&brelb=110&bscr=1516.9337&scr=1516.9337",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-340f04761b"
-  },
-  {
-    "id": "ma-051f435a15",
-    "titre": "Commercial en Assurance Emprunteur (H/F) - Rabat",
-    "entreprise": "Net Courtage Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en Assurance Emprunteur (H/F) - Rabat chez Net Courtage Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/643000277355816284?ckey=commercial&rgn=938&pos=12&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=26&relb=110&brelb=110&bscr=1514.9973&scr=1514.9973",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-051f435a15"
-  },
-  {
-    "id": "ma-8c37d0052c",
-    "titre": "TECHNICIEN EN INFORMATIQUE",
-    "entreprise": "ECG Pereire Assurances - CASABLANCA",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN EN INFORMATIQUE chez ECG Pereire Assurances - CASABLANCA, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3003132509009532074?ckey=informatique&rgn=0&pos=1&elckey=-3451420487328348100&p=1&aq=4537303580437929486&cid=20&jobAge=98&relb=110&brelb=110&bscr=3430.3413&scr=3430.3413",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-8c37d0052c"
-  },
-  {
-    "id": "ma-739456365a",
-    "titre": "TECHNICIEN INFORMATIQUE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN INFORMATIQUE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8684903422855289059?ckey=informatique&rgn=0&pos=2&elckey=-3451420487328348100&p=1&aq=4537303580437929486&cid=20&jobAge=554&relb=100&brelb=100&bscr=2906.3936&scr=2906.3936",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-739456365a"
-  },
-  {
-    "id": "ma-d55279419b",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8359464533294978995?ckey=informatique&rgn=0&pos=3&elckey=-3451420487328348100&p=1&aq=4537303580437929486&cid=20&jobAge=266&relb=110&brelb=110&bscr=303.90405&scr=303.90405000000004",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-d55279419b"
-  },
-  {
-    "id": "ma-8228544d20",
-    "titre": "Technico-commercial",
-    "entreprise": "Medica Ligne",
-    "ville": "Marrakech",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technico-commercial chez Medica Ligne, a Marrakech. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5752190462308066465?ckey=informatique&rgn=0&pos=4&elckey=-3451420487328348100&p=1&aq=4537303580437929486&cid=20&jobAge=50&relb=110&brelb=110&bscr=299.24774&scr=299.24774",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-8228544d20"
-  },
-  {
-    "id": "ma-d4d4a3c2d3",
-    "titre": "Télévendeurs en FAI - H/F",
-    "entreprise": "Tersea",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Télévendeurs en FAI - H/F chez Tersea, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-903059172308584689?ckey=informatique&rgn=0&pos=5&elckey=-3451420487328348100&p=1&aq=4537303580437929486&cid=20&jobAge=26&relb=110&brelb=110&bscr=297.5996&scr=297.5996",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-d4d4a3c2d3"
   }
 ]
