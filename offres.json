@@ -1,5 +1,185 @@
 [
   {
+    "id": "jf-37f6e5522b",
+    "titre": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Manager, Solutions Architecture - FSI Solution Architect Manager chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-37f6e5522b"
+  },
+  {
+    "id": "jf-f7253c2dde",
+    "titre": "Enterprise Account Executive - Israel",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Account Executive - Israel chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-israel-clickhouse-1139051",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-f7253c2dde"
+  },
+  {
+    "id": "jf-1f01f11869",
+    "titre": "Sales Manager, Growth - Corporates SMB",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sales Manager, Growth - Corporates SMB chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-manager-growth-corporates-smb-thomson-reuters-1139045",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-1f01f11869"
+  },
+  {
+    "id": "jf-f50d39a5ed",
+    "titre": "Corporate Account Executive (Remote, NZD)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Corporate Account Executive (Remote, NZD) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-f50d39a5ed"
+  },
+  {
+    "id": "jf-cd1e14d6c4",
+    "titre": "Data Ctr Operations Support",
+    "entreprise": "Unisys",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Data Ctr Operations Support chez Unisys, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-cd1e14d6c4"
+  },
+  {
+    "id": "jf-4fed7537a2",
+    "titre": "Customer Success Manager (E-Invoicing)",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Customer Success Manager (E-Invoicing) chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-4fed7537a2"
+  },
+  {
+    "id": "jf-e911e96fc9",
+    "titre": "Commercial Account Executive (Korea)",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Commercial Account Executive (Korea) chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-e911e96fc9"
+  },
+  {
+    "id": "jf-64fa13bcaf",
+    "titre": "Creative Strategy Manager",
+    "entreprise": "PerformYard",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Creative Strategy Manager chez PerformYard, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-64fa13bcaf"
+  },
+  {
+    "id": "jf-5e198e5900",
+    "titre": "HealthShare Engineer (Remote Opportunity)",
+    "entreprise": "VetsEZ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "HealthShare Engineer (Remote Opportunity) chez VetsEZ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-5e198e5900"
+  },
+  {
+    "id": "jf-1e187383d8",
+    "titre": "Sr. Director, Sales - Retail Analytics",
+    "entreprise": "NielsenIQ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Sr. Director, Sales - Retail Analytics chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-1e187383d8"
+  },
+  {
     "id": "jf-b31720ca47",
     "titre": "Territory Sales Specialist - CNS - San Antonio/Austin",
     "entreprise": "EVERSANA",
@@ -5230,185 +5410,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-12",
     "ref_unique": "ma-2cfdfea3b1"
-  },
-  {
-    "id": "ma-6b981f60a1",
-    "titre": "Comptable (H/F) - Holding /Distribution & Services",
-    "entreprise": "Le Directeur Financier",
-    "ville": "Deroua",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable (H/F) - Holding /Distribution & Services chez Le Directeur Financier, a Deroua. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5346596429271786821?ckey=comptable&rgn=946&pos=12&elckey=6713788090908599917&p=1&aq=6057247092672399858&cid=20&jobAge=1274&relb=100&brelb=100&bscr=1998.8623&scr=1998.8623",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-6b981f60a1"
-  },
-  {
-    "id": "ma-ecfd4ded66",
-    "titre": "Chargé commercial",
-    "entreprise": "ALTEN",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chargé commercial chez ALTEN, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1058372990842878434?ckey=commercial&rgn=938&pos=1&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=74&relb=100&brelb=100&bscr=1681.4353&scr=1681.4353",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-ecfd4ded66"
-  },
-  {
-    "id": "ma-270c1c16d7",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=2&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=290&relb=110&brelb=110&bscr=1657.9213&scr=1657.9213",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-270c1c16d7"
-  },
-  {
-    "id": "ma-fc3b051d7f",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1362822598869419901?ckey=commercial&rgn=938&pos=3&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=746&relb=110&brelb=110&bscr=1646.1573&scr=1646.1573",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-fc3b051d7f"
-  },
-  {
-    "id": "ma-5cabb08158",
-    "titre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "NOUS RECRUTONS DES COMMERCIAUX EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1942957084589507302?ckey=commercial&rgn=938&pos=4&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=722&relb=110&brelb=110&bscr=1583.8046&scr=1583.8046",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-5cabb08158"
-  },
-  {
-    "id": "ma-0f9a17e993",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=5&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=242&relb=110&brelb=110&bscr=1568.306&scr=1568.306",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-0f9a17e993"
-  },
-  {
-    "id": "ma-4f8fcf9b8c",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=6&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=602&relb=110&brelb=110&bscr=1564.4097&scr=1564.4097",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-4f8fcf9b8c"
-  },
-  {
-    "id": "ma-e7f1b4179f",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=7&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=50&relb=110&brelb=110&bscr=1556.6929&scr=1556.6929",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-e7f1b4179f"
-  },
-  {
-    "id": "ma-e95808621a",
-    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
-    "entreprise": "NRG Conseils",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=8&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=50&relb=110&brelb=110&bscr=1545.667&scr=1545.667",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-e95808621a"
-  },
-  {
-    "id": "ma-dade6e2cbe",
-    "titre": "Conseiller commercial expert en assurance santé",
-    "entreprise": "Les Mandarins Maroc",
-    "ville": "Temara",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller commercial expert en assurance santé chez Les Mandarins Maroc, a Temara. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7753870011921135316?ckey=commercial&rgn=938&pos=9&elckey=3042844447599019100&p=1&aq=-6459937265754207414&cid=20&jobAge=26&relb=110&brelb=110&bscr=1540.3993&scr=1540.3993",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-12",
-    "ref_unique": "ma-dade6e2cbe"
   }
 ]
