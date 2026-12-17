@@ -1,5 +1,77 @@
 [
   {
+    "id": "jf-5be88fc767",
+    "titre": "Principal Technical Support Engineer",
+    "entreprise": "Red Hat",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Principal Technical Support Engineer chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-5be88fc767"
+  },
+  {
+    "id": "jf-d42beb0f3f",
+    "titre": "Senior Business Development Manager - DSX",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Business Development Manager - DSX chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-d42beb0f3f"
+  },
+  {
+    "id": "jf-6a19bf8a83",
+    "titre": "Lead Sales Operations Specialist",
+    "entreprise": "CDW",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Lead Sales Operations Specialist chez CDW, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-6a19bf8a83"
+  },
+  {
+    "id": "jf-308697b9b4",
+    "titre": "Sales Executive",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sales Executive chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-17",
+    "ref_unique": "jf-308697b9b4"
+  },
+  {
     "id": "ma-f948b0ad8a",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5338,77 +5410,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-13",
     "ref_unique": "ma-89451938f7"
-  },
-  {
-    "id": "ma-6908c1af12",
-    "titre": "Commercial en Assurance Emprunteur (H/F) - Rabat",
-    "entreprise": "Net Courtage Assurances",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en Assurance Emprunteur (H/F) - Rabat chez Net Courtage Assurances, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/643000277355816284?ckey=commercial&rgn=938&pos=12&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=26&relb=110&brelb=110&bscr=1509.9578&scr=1509.9578",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-6908c1af12"
-  },
-  {
-    "id": "ma-e09345929b",
-    "titre": "TECHNICIEN EN INFORMATIQUE",
-    "entreprise": "ECG Pereire Assurances - CASABLANCA",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN EN INFORMATIQUE chez ECG Pereire Assurances - CASABLANCA, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/3003132509009532074?ckey=informatique&rgn=0&pos=1&elckey=-6097656252037868340&p=1&aq=4981330143203337511&cid=20&jobAge=122&relb=110&brelb=110&bscr=3451.8152&scr=3451.8152",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-e09345929b"
-  },
-  {
-    "id": "ma-68d4fe7a99",
-    "titre": "TECHNICIEN INFORMATIQUE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TECHNICIEN INFORMATIQUE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8684903422855289059?ckey=informatique&rgn=0&pos=2&elckey=-6097656252037868340&p=1&aq=4981330143203337511&cid=20&jobAge=578&relb=100&brelb=100&bscr=2915.6536&scr=2915.6535999999996",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-68d4fe7a99"
-  },
-  {
-    "id": "ma-14abae6109",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8359464533294978995?ckey=informatique&rgn=0&pos=3&elckey=-6097656252037868340&p=1&aq=4981330143203337511&cid=20&jobAge=290&relb=110&brelb=110&bscr=308.47665&scr=308.47665",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-14abae6109"
   }
 ]
