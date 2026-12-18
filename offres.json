@@ -1,5 +1,99 @@
 [
   {
+    "id": "jf-015a167c1d",
+    "titre": "Head of Marketing & Communications",
+    "entreprise": "garden3d",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Senior",
+    "remote": true,
+    "competences": [
+      "senior",
+      "marketing",
+      "design",
+      "full time",
+      "content writing"
+    ],
+    "resume_neutre": "Head of Marketing & Communications chez garden3d, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-015a167c1d"
+  },
+  {
+    "id": "jf-2c75b9baa1",
+    "titre": "Senior Product Manager - AI Services",
+    "entreprise": "CDW",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager - AI Services chez CDW, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-2c75b9baa1"
+  },
+  {
+    "id": "jf-3ea64e4881",
+    "titre": "Applied Protocol Cryptographer (100% remote)",
+    "entreprise": "Tether Operations Limited",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Applied Protocol Cryptographer (100% remote) chez Tether Operations Limited, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-3ea64e4881"
+  },
+  {
+    "id": "jf-9d23c945b7",
+    "titre": "OpenShift Sales Specialist",
+    "entreprise": "Red Hat",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "OpenShift Sales Specialist chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-9d23c945b7"
+  },
+  {
+    "id": "jf-581821b918",
+    "titre": "Strategic Accounts Manager 3",
+    "entreprise": "Red Hat",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Strategic Accounts Manager 3 chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-581821b918"
+  },
+  {
     "id": "ma-84591429d8",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5320,95 +5414,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-15",
     "ref_unique": "ma-991c2a6b07"
-  },
-  {
-    "id": "ma-201ac600c4",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=2&elckey=-1765328504759439885&p=1&aq=7580211257676434328&cid=20&jobAge=343&relb=110&brelb=110&bscr=1665.1057&scr=1665.1057",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-201ac600c4"
-  },
-  {
-    "id": "ma-28d43bfc88",
-    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
-    "entreprise": "NRG Conseils",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=3&elckey=-1765328504759439885&p=1&aq=7580211257676434328&cid=20&jobAge=103&relb=110&brelb=110&bscr=1592.8226&scr=1592.8226",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-28d43bfc88"
-  },
-  {
-    "id": "ma-cf25a0a235",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=4&elckey=-1765328504759439885&p=1&aq=7580211257676434328&cid=20&jobAge=655&relb=110&brelb=110&bscr=1590.8118&scr=1590.8117999999997",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-cf25a0a235"
-  },
-  {
-    "id": "ma-f5c52b0747",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=5&elckey=-1765328504759439885&p=1&aq=7580211257676434328&cid=20&jobAge=295&relb=110&brelb=110&bscr=1558.4064&scr=1558.4064",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-f5c52b0747"
-  },
-  {
-    "id": "ma-1a68feb164",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=6&elckey=-1765328504759439885&p=1&aq=7580211257676434328&cid=20&jobAge=31&relb=110&brelb=110&bscr=1554.8967&scr=1554.8966999999998",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-1a68feb164"
   }
 ]
