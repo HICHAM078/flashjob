@@ -1,5 +1,95 @@
 [
   {
+    "id": "jf-4f98197cbd",
+    "titre": "Senior Deal Desk Manager",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Deal Desk Manager chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-4f98197cbd"
+  },
+  {
+    "id": "jf-0cbd7957fc",
+    "titre": "Strategic Account Executive, France",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Strategic Account Executive, France chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-0cbd7957fc"
+  },
+  {
+    "id": "jf-1b3bcc913a",
+    "titre": "Strategic Account Executive (Hunter)",
+    "entreprise": "Salsify",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Strategic Account Executive (Hunter) chez Salsify, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-1b3bcc913a"
+  },
+  {
+    "id": "jf-cc7ffb5afb",
+    "titre": "Agentic Growth & Conversion Specialist (Remote)",
+    "entreprise": "Decile Group",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Agentic Growth & Conversion Specialist (Remote) chez Decile Group, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-cc7ffb5afb"
+  },
+  {
+    "id": "jf-0b193f1c4c",
+    "titre": "Territory Account Executive - Indianapolis, Ohio Valley",
+    "entreprise": "Saviynt",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Territory Account Executive - Indianapolis, Ohio Valley chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-18",
+    "ref_unique": "jf-0b193f1c4c"
+  },
+  {
     "id": "jf-5be88fc767",
     "titre": "Principal Technical Support Engineer",
     "entreprise": "Red Hat",
@@ -5320,95 +5410,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-13",
     "ref_unique": "ma-21ed818643"
-  },
-  {
-    "id": "ma-3e2f344f44",
-    "titre": "CONSEILLER COMMERCIAL EN ASSURANCE",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "CONSEILLER COMMERCIAL EN ASSURANCE chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8054030515971148992?ckey=commercial&rgn=938&pos=7&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=626&relb=110&brelb=110&bscr=1533.5974&scr=1533.5974",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-3e2f344f44"
-  },
-  {
-    "id": "ma-5e1ac53a36",
-    "titre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE",
-    "entreprise": "Méléine Succursale",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "RECRUTEMENT : COMMERCIAUX EN ASSURANCE DÉCENNALE chez Méléine Succursale, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1017572454462944339?ckey=commercial&rgn=938&pos=8&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=146&relb=110&brelb=110&bscr=1522.5885&scr=1522.5885",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-5e1ac53a36"
-  },
-  {
-    "id": "ma-d7b539f0b9",
-    "titre": "Conseillers commerciaux FR - rabat",
-    "entreprise": "Cnexia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseillers commerciaux FR - rabat chez Cnexia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4929156994614123326?ckey=commercial&rgn=938&pos=9&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=74&relb=110&brelb=110&bscr=1515.1415&scr=1515.1415",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-d7b539f0b9"
-  },
-  {
-    "id": "ma-5ce4be5d76",
-    "titre": "Nous recrutons des Commerciaux Francophones en Assurance Santé !",
-    "entreprise": "NRG Conseils",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Nous recrutons des Commerciaux Francophones en Assurance Santé ! chez NRG Conseils, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4973365332728350123?ckey=commercial&rgn=938&pos=10&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=74&relb=110&brelb=110&bscr=1514.2782&scr=1514.2782",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-5ce4be5d76"
-  },
-  {
-    "id": "ma-89451938f7",
-    "titre": "Conseiller commercial expert en assurance santé",
-    "entreprise": "Les Mandarins Maroc",
-    "ville": "Temara",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller commercial expert en assurance santé chez Les Mandarins Maroc, a Temara. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7753870011921135316?ckey=commercial&rgn=938&pos=11&elckey=396608682889498860&p=1&aq=4112160628712094938&cid=20&jobAge=26&relb=110&brelb=110&bscr=1512.6102&scr=1512.6102",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-13",
-    "ref_unique": "ma-89451938f7"
   }
 ]
