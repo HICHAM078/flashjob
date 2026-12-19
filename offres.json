@@ -1,5 +1,243 @@
 [
   {
+    "id": "jf-659d1e7d6e",
+    "titre": "Team Coach (Project Management)",
+    "entreprise": "sa.global",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Team Coach (Project Management) chez sa.global, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-team-coach-project-management-sa-global-1139226",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-659d1e7d6e"
+  },
+  {
+    "id": "jf-b186ecbffa",
+    "titre": "ReQlogic Program Coordinator",
+    "entreprise": "sa.global",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "ReQlogic Program Coordinator chez sa.global, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-b186ecbffa"
+  },
+  {
+    "id": "jf-1d90347788",
+    "titre": "Enterprise Account Executive",
+    "entreprise": "Red Hat",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Account Executive chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-1d90347788"
+  },
+  {
+    "id": "jf-3d1f07589a",
+    "titre": "Associate Sales Specialist - MLF Growth Team",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Associate Sales Specialist - MLF Growth Team chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-3d1f07589a"
+  },
+  {
+    "id": "jf-78ccddd7bd",
+    "titre": "Strategic Client Manager, GLLF",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Strategic Client Manager, GLLF chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-78ccddd7bd"
+  },
+  {
+    "id": "jf-c5b969826a",
+    "titre": "Senior Engineering Manager",
+    "entreprise": "Nectar",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "design",
+      "saas",
+      "react",
+      "sys admin"
+    ],
+    "resume_neutre": "Senior Engineering Manager chez Nectar, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-c5b969826a"
+  },
+  {
+    "id": "jf-9d64d45e27",
+    "titre": "Director of AI Operations",
+    "entreprise": "AppGate Cybersecurity, Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Director of AI Operations chez AppGate Cybersecurity, Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-9d64d45e27"
+  },
+  {
+    "id": "jf-a1bc35e7d8",
+    "titre": "Project Manager - Business Strategy (CONTRACT)",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Project Manager - Business Strategy (CONTRACT) chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-a1bc35e7d8"
+  },
+  {
+    "id": "jf-5501efc1a3",
+    "titre": "Licensing Coordinator (Contractor)",
+    "entreprise": "Duolingo",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Licensing Coordinator (Contractor) chez Duolingo, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-5501efc1a3"
+  },
+  {
+    "id": "jf-792f9c7840",
+    "titre": "Senior Manager, AI-Enabled Operations",
+    "entreprise": "Tilt",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Manager, AI-Enabled Operations chez Tilt, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-792f9c7840"
+  },
+  {
+    "id": "jf-5a9d8101ce",
+    "titre": "Solutions Architect - United Kingdom",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Solutions Architect - United Kingdom chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-5a9d8101ce"
+  },
+  {
+    "id": "jf-0b2793377a",
+    "titre": "Commercial Solutions Architect - United Kingdom",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Commercial Solutions Architect - United Kingdom chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-0b2793377a"
+  },
+  {
+    "id": "jf-f4ae59da4a",
+    "titre": "Solutions Architect - Sweden",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Solutions Architect - Sweden chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-f4ae59da4a"
+  },
+  {
     "id": "jf-cac85e12ab",
     "titre": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
     "entreprise": "GitLab",
@@ -5192,239 +5430,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-15",
     "ref_unique": "ma-d8a273d2d6"
-  },
-  {
-    "id": "ma-66a9d110c1",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=2&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=247&relb=110&brelb=110&bscr=2707.569&scr=2707.5689999999995",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-66a9d110c1"
-  },
-  {
-    "id": "ma-e09a7ac444",
-    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=3&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=463&relb=110&brelb=110&bscr=2611.2163&scr=2611.2163",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-e09a7ac444"
-  },
-  {
-    "id": "ma-8c0cf86f86",
-    "titre": "Votre prochain emploi commence chez TINGIS !!",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=4&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=31&relb=110&brelb=110&bscr=2468.2043&scr=2468.2043",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-8c0cf86f86"
-  },
-  {
-    "id": "ma-318c487ca2",
-    "titre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL",
-    "entreprise": "3'ks",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL chez 3'ks, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5222246690722553613?ckey=emploi&rgn=0&pos=5&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=31&relb=110&brelb=110&bscr=2429.4243&scr=2429.4243",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-318c487ca2"
-  },
-  {
-    "id": "ma-0b121fb465",
-    "titre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7394294878262696859?ckey=emploi&rgn=0&pos=6&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=103&relb=110&brelb=110&bscr=2382.3186&scr=2382.3186",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-0b121fb465"
-  },
-  {
-    "id": "ma-259e0d7fcb",
-    "titre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS",
-    "entreprise": "3'ks",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS chez 3'ks, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6685925946806781313?ckey=emploi&rgn=0&pos=7&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=31&relb=110&brelb=110&bscr=2363.8262&scr=2363.8262",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-259e0d7fcb"
-  },
-  {
-    "id": "ma-51365fa2ca",
-    "titre": "Et si votre prochain emploi était le début d’une belle réussite ?",
-    "entreprise": "CALL GAE",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Et si votre prochain emploi était le début d’une belle réussite ? chez CALL GAE, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6285556378679247027?ckey=emploi&rgn=0&pos=8&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=487&relb=110&brelb=110&bscr=2301.73&scr=2301.73",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-51365fa2ca"
-  },
-  {
-    "id": "ma-cd5e7c295b",
-    "titre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca",
-    "entreprise": "Menosys",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca chez Menosys, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8900797986380047309?ckey=emploi&rgn=0&pos=9&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=151&relb=110&brelb=110&bscr=2274.559&scr=2274.559",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-cd5e7c295b"
-  },
-  {
-    "id": "ma-4ed8cfcc37",
-    "titre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables",
-    "entreprise": "TMA CALLING",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables chez TMA CALLING, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6308838414923135051?ckey=emploi&rgn=0&pos=10&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=103&relb=110&brelb=110&bscr=2245.3704&scr=2245.3704",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-4ed8cfcc37"
-  },
-  {
-    "id": "ma-08a217507d",
-    "titre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous !",
-    "entreprise": "SM Call",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous ! chez SM Call, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7679521825581648728?ckey=emploi&rgn=0&pos=11&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=31&relb=110&brelb=110&bscr=2078.684&scr=2078.684",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-08a217507d"
-  },
-  {
-    "id": "ma-7155c38786",
-    "titre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000)",
-    "entreprise": "Offshore Valley",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000) chez Offshore Valley, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1214338516639147469?ckey=emploi&rgn=0&pos=12&elckey=-1974598901343072447&p=1&aq=966072447768962788&cid=20&jobAge=31&relb=110&brelb=110&bscr=1948.8193&scr=1948.8193",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-7155c38786"
-  },
-  {
-    "id": "ma-ceac19cd51",
-    "titre": "Stagiaire en Comptabilité F/H",
-    "entreprise": "Voir l'offre sur la source",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Comptabilité F/H a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1292401850016403636?ckey=comptable&rgn=946&pos=1&elckey=8576285782418176516&p=1&aq=5882998931830110165&cid=20&jobAge=151&relb=100&brelb=100&bscr=2396.0388&scr=2396.0388",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-ceac19cd51"
-  },
-  {
-    "id": "ma-4c6d4248fc",
-    "titre": "Responsable Comptabilité Exploitation",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité Exploitation chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8785180095507682406?ckey=comptable&rgn=946&pos=2&elckey=8576285782418176516&p=1&aq=5882998931830110165&cid=20&jobAge=703&relb=100&brelb=100&bscr=2381.0596&scr=2381.0596",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-15",
-    "ref_unique": "ma-4c6d4248fc"
   }
 ]
