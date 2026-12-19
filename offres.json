@@ -1,5 +1,149 @@
 [
   {
+    "id": "jf-d0a629ac85",
+    "titre": "Enterprise Account Executive",
+    "entreprise": "Zoom",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Enterprise Account Executive chez Zoom, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-d0a629ac85"
+  },
+  {
+    "id": "jf-5bbf1a5311",
+    "titre": "Sr. Corporate Account Executive (Remote, NZD)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Sr. Corporate Account Executive (Remote, NZD) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-5bbf1a5311"
+  },
+  {
+    "id": "jf-2b2ddd6d30",
+    "titre": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Full Stack Engineer III - Infrastructure team (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-2b2ddd6d30"
+  },
+  {
+    "id": "jf-b228029583",
+    "titre": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+    "entreprise": "Motorola Solutions",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Full Stack Software Engineer (C#/.NET and Angular) chez Motorola Solutions, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-b228029583"
+  },
+  {
+    "id": "jf-f2fdd8f14f",
+    "titre": "Strategist, Customer Advocacy Programs",
+    "entreprise": "Zoom",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Strategist, Customer Advocacy Programs chez Zoom, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-f2fdd8f14f"
+  },
+  {
+    "id": "jf-68ea76053e",
+    "titre": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+    "entreprise": "BrowserStack",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales chez BrowserStack, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-68ea76053e"
+  },
+  {
+    "id": "jf-c153b47cb6",
+    "titre": "Developer Relations Manager - WDK",
+    "entreprise": "Tether Operations Limited",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Developer Relations Manager - WDK chez Tether Operations Limited, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-c153b47cb6"
+  },
+  {
+    "id": "jf-35caae3dac",
+    "titre": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+    "entreprise": "CDW",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Engineer - Managed Services - Mainframe z/OS ISV chez CDW, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-19",
+    "ref_unique": "jf-35caae3dac"
+  },
+  {
     "id": "ma-f7ea407d8e",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5278,149 +5422,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-16",
     "ref_unique": "ma-883e6efbc7"
-  },
-  {
-    "id": "ma-e7b6cd610e",
-    "titre": "Assistant(e) comptable et administratif(ve)",
-    "entreprise": "CELO",
-    "ville": "Bouskoura",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Assistant(e) comptable et administratif(ve) chez CELO, a Bouskoura. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9050022766328783553?ckey=comptable&rgn=946&pos=2&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=174&relb=100&brelb=100&bscr=2370.903&scr=2370.903",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-e7b6cd610e"
-  },
-  {
-    "id": "ma-53d07bc2a1",
-    "titre": "Stagiaire en Comptabilité F/H",
-    "entreprise": "Voir l'offre sur la source",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Comptabilité F/H a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1292401850016403636?ckey=comptable&rgn=946&pos=3&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=174&relb=100&brelb=100&bscr=2334.4888&scr=2334.4888",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-53d07bc2a1"
-  },
-  {
-    "id": "ma-94d45f8cad",
-    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
-    "entreprise": "Interface RH",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=4&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=390&relb=100&brelb=100&bscr=2269.695&scr=2269.695",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-94d45f8cad"
-  },
-  {
-    "id": "ma-86c34e28f9",
-    "titre": "COMPTABLE",
-    "entreprise": "Dama",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "COMPTABLE chez Dama, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7149205611519043059?ckey=comptable&rgn=946&pos=5&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=630&relb=100&brelb=100&bscr=2268.5845&scr=2268.5845",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-86c34e28f9"
-  },
-  {
-    "id": "ma-ebd7c16508",
-    "titre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-486948470510187764?ckey=comptable&rgn=946&pos=6&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=174&relb=100&brelb=100&bscr=2241.675&scr=2241.675",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-ebd7c16508"
-  },
-  {
-    "id": "ma-980eeb780b",
-    "titre": "Auditeur Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=7&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=822&relb=100&brelb=100&bscr=2212.0496&scr=2212.0496",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-980eeb780b"
-  },
-  {
-    "id": "ma-fd703a718e",
-    "titre": "Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8605575090104880002?ckey=comptable&rgn=946&pos=8&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=822&relb=100&brelb=100&bscr=2106.1611&scr=2106.1611",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-fd703a718e"
-  },
-  {
-    "id": "ma-45bb57f58c",
-    "titre": "Aide Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Aide Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8828449826193578888?ckey=comptable&rgn=946&pos=9&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=822&relb=100&brelb=100&bscr=2088.5867&scr=2088.5867",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-45bb57f58c"
   }
 ]
