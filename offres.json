@@ -1,5 +1,157 @@
 [
   {
+    "id": "jf-7c4f819b0b",
+    "titre": "Senior Business Engineer - Ads",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Business Engineer - Ads chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-7c4f819b0b"
+  },
+  {
+    "id": "jf-d3d8134d5d",
+    "titre": "Lifecycle Value Manager, Metca",
+    "entreprise": "Everpure",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Lifecycle Value Manager, Metca chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-d3d8134d5d"
+  },
+  {
+    "id": "jf-e0a6fb3686",
+    "titre": "AMER: Senior Analyst Relations Manager",
+    "entreprise": "Algolia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "AMER: Senior Analyst Relations Manager chez Algolia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-e0a6fb3686"
+  },
+  {
+    "id": "jf-4020ad7ea3",
+    "titre": "IT & Compliance Operations Lead",
+    "entreprise": "Ethena",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "IT & Compliance Operations Lead chez Ethena, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-4020ad7ea3"
+  },
+  {
+    "id": "jf-a7f04f3042",
+    "titre": "Senior Accounting Manager",
+    "entreprise": "Lemnis",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Senior Accounting Manager chez Lemnis, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-a7f04f3042"
+  },
+  {
+    "id": "jf-1c2470b919",
+    "titre": "Project Coordinator",
+    "entreprise": "VergeSense",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Project Coordinator chez VergeSense, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-1c2470b919"
+  },
+  {
+    "id": "jf-64d5a4a011",
+    "titre": "Director of M&A Accounting and Integration",
+    "entreprise": "Karman Space & Defense",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "accounting",
+      "design",
+      "sys admin",
+      "finance"
+    ],
+    "resume_neutre": "Director of M&A Accounting and Integration chez Karman Space & Defense, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-64d5a4a011"
+  },
+  {
+    "id": "jf-1ff9f7f473",
+    "titre": "Advanced Support Lead",
+    "entreprise": "Cloudbeds",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Technical",
+    "remote": true,
+    "competences": [
+      "technical",
+      "customer support",
+      "dev",
+      "exec",
+      "ops"
+    ],
+    "resume_neutre": "Advanced Support Lead chez Cloudbeds, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-20",
+    "ref_unique": "jf-1ff9f7f473"
+  },
+  {
     "id": "jf-d0a629ac85",
     "titre": "Enterprise Account Executive",
     "entreprise": "Zoom",
@@ -5278,149 +5430,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-16",
     "ref_unique": "ma-f25a01fa73"
-  },
-  {
-    "id": "ma-36afef2b2d",
-    "titre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7394294878262696859?ckey=emploi&rgn=0&pos=6&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=126&relb=110&brelb=110&bscr=2440.3374&scr=2440.3374",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-36afef2b2d"
-  },
-  {
-    "id": "ma-90fa51d65d",
-    "titre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS",
-    "entreprise": "3'ks",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OPPORTUNITÉ EMPLOI - TÉLÉCONSEILLERS CONFIRMÉS chez 3'ks, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6685925946806781313?ckey=emploi&rgn=0&pos=7&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=30&relb=110&brelb=110&bscr=2359.3765&scr=2359.3765",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-90fa51d65d"
-  },
-  {
-    "id": "ma-be022473cf",
-    "titre": "Et si votre prochain emploi était le début d’une belle réussite ?",
-    "entreprise": "CALL GAE",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Et si votre prochain emploi était le début d’une belle réussite ? chez CALL GAE, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6285556378679247027?ckey=emploi&rgn=0&pos=8&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=510&relb=110&brelb=110&bscr=2336.5146&scr=2336.5146",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-be022473cf"
-  },
-  {
-    "id": "ma-f2684e214b",
-    "titre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables",
-    "entreprise": "TMA CALLING",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Opportunité d'emploi - Prise de rendez vous en Energies Renouvelables chez TMA CALLING, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6308838414923135051?ckey=emploi&rgn=0&pos=9&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=126&relb=110&brelb=110&bscr=2275.0752&scr=2275.0752",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-f2684e214b"
-  },
-  {
-    "id": "ma-cbed02d2ae",
-    "titre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca",
-    "entreprise": "Menosys",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca chez Menosys, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8900797986380047309?ckey=emploi&rgn=0&pos=10&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=174&relb=110&brelb=110&bscr=2217.533&scr=2217.533",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-cbed02d2ae"
-  },
-  {
-    "id": "ma-41ff1ffa4c",
-    "titre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous !",
-    "entreprise": "SM Call",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi pour débutants : Rejoignez notre centre d'appel et grandissez avec nous ! chez SM Call, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/7679521825581648728?ckey=emploi&rgn=0&pos=11&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=54&relb=110&brelb=110&bscr=2096.9329&scr=2096.9329",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-41ff1ffa4c"
-  },
-  {
-    "id": "ma-8085a100bf",
-    "titre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000)",
-    "entreprise": "Offshore Valley",
-    "ville": "Agadir",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - COMMERCIAL SÉDENTAIRE BTOB ( Salaire + Primes 18000) chez Offshore Valley, a Agadir. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1214338516639147469?ckey=emploi&rgn=0&pos=12&elckey=-4983609351529086027&p=1&aq=-2462896552098123665&cid=20&jobAge=54&relb=110&brelb=110&bscr=1965.0304&scr=1965.0304",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-8085a100bf"
-  },
-  {
-    "id": "ma-883e6efbc7",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "SVC - Skills and Values Consulting",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=1&elckey=-1103395311635872648&p=1&aq=8596249824299552010&cid=20&jobAge=486&relb=100&brelb=100&bscr=2388.1323&scr=2388.1323",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-883e6efbc7"
   }
 ]
