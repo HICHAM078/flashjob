@@ -1,5 +1,149 @@
 [
   {
+    "id": "jf-79c0aee205",
+    "titre": "Senior Technical Project Manager, Datacenter",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Technical Project Manager, Datacenter chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-79c0aee205"
+  },
+  {
+    "id": "jf-bf4c69968b",
+    "titre": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Regional Sales Manager - Public Sector, QLD (Remote, AUS) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-bf4c69968b"
+  },
+  {
+    "id": "jf-c40cad9ea8",
+    "titre": "Director, Strategic Planning",
+    "entreprise": "EVERSANA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Director, Strategic Planning chez EVERSANA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-strategic-planning-eversana-1139300",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-c40cad9ea8"
+  },
+  {
+    "id": "jf-5627845018",
+    "titre": "Backend Engineer III, User Safety",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Backend Engineer III, User Safety chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-5627845018"
+  },
+  {
+    "id": "jf-7cfd58848e",
+    "titre": "Engineering Manager - Performance & Reliability",
+    "entreprise": "Feedzai",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Engineering Manager - Performance & Reliability chez Feedzai, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-7cfd58848e"
+  },
+  {
+    "id": "jf-511076e4fe",
+    "titre": "Deal Desk Senior Manager",
+    "entreprise": "Airtable",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Deal Desk Senior Manager chez Airtable, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-511076e4fe"
+  },
+  {
+    "id": "jf-d291a73f60",
+    "titre": "Senior Engineering Manager, GitLab Delivery",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Engineering Manager, GitLab Delivery chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-d291a73f60"
+  },
+  {
+    "id": "jf-389b5f2b38",
+    "titre": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Staff Backend Engineer (Python), AI Platform: Evaluations chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-389b5f2b38"
+  },
+  {
     "id": "jf-c95d0fba58",
     "titre": "Global Business Process Outsourcing (BPO) Program Manager",
     "entreprise": "Zoom",
@@ -5286,149 +5430,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-17",
     "ref_unique": "jf-c8952fa09a"
-  },
-  {
-    "id": "jf-dfafa5bbeb",
-    "titre": "Scheduling Coordinator",
-    "entreprise": "Magnals",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Scheduling Coordinator chez Magnals, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-dfafa5bbeb"
-  },
-  {
-    "id": "jf-5bf831b051",
-    "titre": "Referral Operations Representative (Bilingual - Spanish)",
-    "entreprise": "Foodsmart",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Referral Operations Representative (Bilingual - Spanish) chez Foodsmart, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-5bf831b051"
-  },
-  {
-    "id": "ma-7c6770e93b",
-    "titre": "TINGIS : bien plus qu’un emploi",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TINGIS : bien plus qu’un emploi chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1013671774933026023?ckey=emploi&rgn=0&pos=1&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=189&relb=110&brelb=110&bscr=2908.158&scr=2908.158",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-7c6770e93b"
-  },
-  {
-    "id": "ma-a677c14500",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=2&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=285&relb=110&brelb=110&bscr=2633.2107&scr=2633.2107",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-a677c14500"
-  },
-  {
-    "id": "ma-c7396dcd6a",
-    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=3&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=501&relb=110&brelb=110&bscr=2603.5422&scr=2603.5422",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-c7396dcd6a"
-  },
-  {
-    "id": "ma-6d40491416",
-    "titre": "Votre prochain emploi commence chez TINGIS !!",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=4&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=69&relb=110&brelb=110&bscr=2504.5496&scr=2504.5496",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-6d40491416"
-  },
-  {
-    "id": "ma-8961eacc1c",
-    "titre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL",
-    "entreprise": "3'ks",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D’EMPLOI - CHEF D’ÉQUIPE EN CENTRE D’APPEL chez 3'ks, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5222246690722553613?ckey=emploi&rgn=0&pos=5&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=45&relb=110&brelb=110&bscr=2473.645&scr=2473.645",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-8961eacc1c"
-  },
-  {
-    "id": "ma-18b1579945",
-    "titre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7394294878262696859?ckey=emploi&rgn=0&pos=6&elckey=-5793276975424412767&p=1&aq=-3928062593541635713&cid=20&jobAge=141&relb=110&brelb=110&bscr=2442.1995&scr=2442.1995",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-16",
-    "ref_unique": "ma-18b1579945"
   }
 ]
