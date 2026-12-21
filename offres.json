@@ -1,5 +1,221 @@
 [
   {
+    "id": "jf-296250568e",
+    "titre": "Staff Engineer / Tech Lead- HazardHub",
+    "entreprise": "Guidewire",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Staff Engineer / Tech Lead- HazardHub chez Guidewire, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-296250568e"
+  },
+  {
+    "id": "jf-3cb3ea13b3",
+    "titre": "Senior Manager, Product Design - AI",
+    "entreprise": "Buildertrend",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Manager, Product Design - AI chez Buildertrend, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-3cb3ea13b3"
+  },
+  {
+    "id": "jf-d8003d6469",
+    "titre": "Nexthink Experience Delivery Lead",
+    "entreprise": "Unisys",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Nexthink Experience Delivery Lead chez Unisys, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-d8003d6469"
+  },
+  {
+    "id": "jf-bf455709d9",
+    "titre": "Procurement Excellence and AI Lead",
+    "entreprise": "Zoom",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Procurement Excellence and AI Lead chez Zoom, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-bf455709d9"
+  },
+  {
+    "id": "jf-3a53e8917f",
+    "titre": "Sr. Manager, Transformation",
+    "entreprise": "CDW",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Sr. Manager, Transformation chez CDW, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-3a53e8917f"
+  },
+  {
+    "id": "jf-6ecfaf74f9",
+    "titre": "Associate Director, Systems and Process Excellence",
+    "entreprise": "Gilead",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Associate Director, Systems and Process Excellence chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-6ecfaf74f9"
+  },
+  {
+    "id": "jf-8127842d9d",
+    "titre": "Manager, Quality Assurance",
+    "entreprise": "Gilead",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Manager, Quality Assurance chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-8127842d9d"
+  },
+  {
+    "id": "jf-126d5315db",
+    "titre": "Senior Counsel II â Development Legal Business Partner",
+    "entreprise": "Gilead",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Counsel II â Development Legal Business Partner chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-126d5315db"
+  },
+  {
+    "id": "jf-3cca4198a7",
+    "titre": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups)",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups) chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-3cca4198a7"
+  },
+  {
+    "id": "jf-98ba042fa2",
+    "titre": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Specialist Legal Editor, Corp & M&A (Private Equity) chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-98ba042fa2"
+  },
+  {
+    "id": "jf-97cdf9971b",
+    "titre": "Assistant General Counsel",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Assistant General Counsel chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-97cdf9971b"
+  },
+  {
+    "id": "jf-7d4f445744",
+    "titre": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-21",
+    "ref_unique": "jf-7d4f445744"
+  },
+  {
     "id": "jf-79c0aee205",
     "titre": "Senior Technical Project Manager, Datacenter",
     "entreprise": "NVIDIA",
@@ -5214,221 +5430,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-17",
     "ref_unique": "jf-f50d39a5ed"
-  },
-  {
-    "id": "jf-cd1e14d6c4",
-    "titre": "Data Ctr Operations Support",
-    "entreprise": "Unisys",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Data Ctr Operations Support chez Unisys, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-cd1e14d6c4"
-  },
-  {
-    "id": "jf-4fed7537a2",
-    "titre": "Customer Success Manager (E-Invoicing)",
-    "entreprise": "Thomson Reuters",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Customer Success Manager (E-Invoicing) chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-4fed7537a2"
-  },
-  {
-    "id": "jf-e911e96fc9",
-    "titre": "Commercial Account Executive (Korea)",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Commercial Account Executive (Korea) chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-korea-clickhouse-1139036",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-e911e96fc9"
-  },
-  {
-    "id": "jf-64fa13bcaf",
-    "titre": "Creative Strategy Manager",
-    "entreprise": "PerformYard",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Creative Strategy Manager chez PerformYard, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-64fa13bcaf"
-  },
-  {
-    "id": "jf-5e198e5900",
-    "titre": "HealthShare Engineer (Remote Opportunity)",
-    "entreprise": "VetsEZ",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "HealthShare Engineer (Remote Opportunity) chez VetsEZ, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-5e198e5900"
-  },
-  {
-    "id": "jf-1e187383d8",
-    "titre": "Sr. Director, Sales - Retail Analytics",
-    "entreprise": "NielsenIQ",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sr. Director, Sales - Retail Analytics chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-1e187383d8"
-  },
-  {
-    "id": "jf-b31720ca47",
-    "titre": "Territory Sales Specialist - CNS - San Antonio/Austin",
-    "entreprise": "EVERSANA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Territory Sales Specialist - CNS - San Antonio/Austin chez EVERSANA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-b31720ca47"
-  },
-  {
-    "id": "jf-268bbd798d",
-    "titre": "Senior Sales Engineer - Atlanta, GA",
-    "entreprise": "Saviynt",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Senior Sales Engineer - Atlanta, GA chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-268bbd798d"
-  },
-  {
-    "id": "jf-b996730ff5",
-    "titre": "Product Marketing Manager (B2B)",
-    "entreprise": "Salsify",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Product Marketing Manager (B2B) chez Salsify, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-b996730ff5"
-  },
-  {
-    "id": "jf-1481929367",
-    "titre": "Account Executive,  Executive (San Diego)",
-    "entreprise": "Everpure",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Account Executive,  Executive (San Diego) chez Everpure, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-1481929367"
-  },
-  {
-    "id": "jf-5d174669de",
-    "titre": "Senior Sales Engineer - Ohio",
-    "entreprise": "Saviynt",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Senior Sales Engineer - Ohio chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-5d174669de"
-  },
-  {
-    "id": "jf-c8952fa09a",
-    "titre": "Customer Marketing Lead",
-    "entreprise": "Lyra Health",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Customer Marketing Lead chez Lyra Health, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-c8952fa09a"
   }
 ]
