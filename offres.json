@@ -1,5 +1,117 @@
 [
   {
+    "id": "jf-c82ecad803",
+    "titre": "Senior Manager, Software Engineering",
+    "entreprise": "Freenome",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Manager, Software Engineering chez Freenome, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-c82ecad803"
+  },
+  {
+    "id": "jf-9629ed0ac8",
+    "titre": "Senior Account Manager",
+    "entreprise": "RevX",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "design",
+      "marketing",
+      "mobile",
+      "senior"
+    ],
+    "resume_neutre": "Senior Account Manager chez RevX, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-9629ed0ac8"
+  },
+  {
+    "id": "jf-356defa9f3",
+    "titre": "Senior Product Manager - Financials",
+    "entreprise": "Buildertrend",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager - Financials chez Buildertrend, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-356defa9f3"
+  },
+  {
+    "id": "jf-da2d1a5f16",
+    "titre": "CMC Product Lead (Regulatory Consultant in Argentina)",
+    "entreprise": "Syneos Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "CMC Product Lead (Regulatory Consultant in Argentina) chez Syneos Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-da2d1a5f16"
+  },
+  {
+    "id": "jf-e4e5d71322",
+    "titre": "Recruiter",
+    "entreprise": "BrowserStack",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Recruiter chez BrowserStack, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-e4e5d71322"
+  },
+  {
+    "id": "jf-46dd390768",
+    "titre": "Customer Engineering Manager",
+    "entreprise": "BrowserStack",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Customer Engineering Manager chez BrowserStack, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-46dd390768"
+  },
+  {
     "id": "ma-1dfed617fe",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5322,113 +5434,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-17",
     "ref_unique": "jf-d42beb0f3f"
-  },
-  {
-    "id": "jf-6a19bf8a83",
-    "titre": "Lead Sales Operations Specialist",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Lead Sales Operations Specialist chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-lead-sales-operations-specialist-cdw-1139058",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-6a19bf8a83"
-  },
-  {
-    "id": "jf-308697b9b4",
-    "titre": "Sales Executive",
-    "entreprise": "Thomson Reuters",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Sales Executive chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-executive-thomson-reuters-1139056",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-308697b9b4"
-  },
-  {
-    "id": "ma-f948b0ad8a",
-    "titre": "TINGIS : bien plus qu’un emploi",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TINGIS : bien plus qu’un emploi chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1013671774933026023?ckey=emploi&rgn=0&pos=1&elckey=6134012682412148592&p=1&aq=4226478168828672358&cid=20&jobAge=210&relb=110&brelb=110&bscr=2949.548&scr=2949.548",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-17",
-    "ref_unique": "ma-f948b0ad8a"
-  },
-  {
-    "id": "ma-4e0314e3a5",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=2&elckey=6134012682412148592&p=1&aq=4226478168828672358&cid=20&jobAge=306&relb=110&brelb=110&bscr=2663.4036&scr=2663.4036",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-17",
-    "ref_unique": "ma-4e0314e3a5"
-  },
-  {
-    "id": "ma-67c0ff4da2",
-    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=3&elckey=6134012682412148592&p=1&aq=4226478168828672358&cid=20&jobAge=522&relb=110&brelb=110&bscr=2653.666&scr=2653.666",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-17",
-    "ref_unique": "ma-67c0ff4da2"
-  },
-  {
-    "id": "ma-7242b9e705",
-    "titre": "Votre prochain emploi commence chez TINGIS !!",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=4&elckey=6134012682412148592&p=1&aq=4226478168828672358&cid=20&jobAge=90&relb=110&brelb=110&bscr=2469.6492&scr=2469.6492000000003",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-17",
-    "ref_unique": "ma-7242b9e705"
   }
 ]
