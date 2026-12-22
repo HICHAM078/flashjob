@@ -1,5 +1,261 @@
 [
   {
+    "id": "jf-0a1e7f5490",
+    "titre": "DevOps Engineer (Remote Opportunity)",
+    "entreprise": "Mind Computing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "DevOps Engineer (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-0a1e7f5490"
+  },
+  {
+    "id": "jf-48e197929d",
+    "titre": "AWS Developer (Remote Opportunity)",
+    "entreprise": "Mind Computing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "AWS Developer (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-48e197929d"
+  },
+  {
+    "id": "jf-e7abfa8932",
+    "titre": "Pega Developer  (Remote Opportunity)",
+    "entreprise": "Mind Computing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Pega Developer  (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-e7abfa8932"
+  },
+  {
+    "id": "jf-873b4e81ff",
+    "titre": "Principal Analyst, Actuarial Services",
+    "entreprise": "Reveleer",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Principal Analyst, Actuarial Services chez Reveleer, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-873b4e81ff"
+  },
+  {
+    "id": "jf-9b201fc24a",
+    "titre": "Quality Engineer II",
+    "entreprise": "AllTrails",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Quality Engineer II chez AllTrails, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-9b201fc24a"
+  },
+  {
+    "id": "jf-ec996cafa5",
+    "titre": "Software Delivery Manager",
+    "entreprise": "Think Ahead",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Software Delivery Manager chez Think Ahead, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-ec996cafa5"
+  },
+  {
+    "id": "jf-8cc2977da2",
+    "titre": "Associate Client Manager",
+    "entreprise": "NielsenIQ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Associate Client Manager chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-8cc2977da2"
+  },
+  {
+    "id": "jf-2f8c23a771",
+    "titre": "GTM Data Lead",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "GTM Data Lead chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-2f8c23a771"
+  },
+  {
+    "id": "jf-fba0078427",
+    "titre": "Marketing Data Lead",
+    "entreprise": "ClickHouse",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Marketing Data Lead chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-fba0078427"
+  },
+  {
+    "id": "jf-4dc26a1c95",
+    "titre": "Senior Product Manager, Integrations",
+    "entreprise": "AppGate Cybersecurity, Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Integrations chez AppGate Cybersecurity, Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-4dc26a1c95"
+  },
+  {
+    "id": "jf-a1fb7a3c1b",
+    "titre": "Frontend Engineer",
+    "entreprise": "Airalo",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Frontend Engineer chez Airalo, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-a1fb7a3c1b"
+  },
+  {
+    "id": "jf-692c4bd8c9",
+    "titre": "Incident Response Analyst",
+    "entreprise": "UV Cyber",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Incident Response Analyst chez UV Cyber, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-692c4bd8c9"
+  },
+  {
+    "id": "jf-17ab52c687",
+    "titre": "Loan Coordinator",
+    "entreprise": "Pavago",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Salesforce",
+    "remote": true,
+    "competences": [
+      "salesforce",
+      "recruiter",
+      "coordinator",
+      "video",
+      "finance"
+    ],
+    "resume_neutre": "Loan Coordinator chez Pavago, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-17ab52c687"
+  },
+  {
+    "id": "jf-26de1f66a3",
+    "titre": "Associate Account Executive",
+    "entreprise": "FireMon",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Associate Account Executive chez FireMon, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-26de1f66a3"
+  },
+  {
     "id": "ma-780c722c22",
     "titre": "TINGIS : bien plus qu’un emploi",
     "entreprise": "TINGIS FAMILY",
@@ -5170,273 +5426,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-19",
     "ref_unique": "jf-0aa49db236"
-  },
-  {
-    "id": "jf-9f5387f6ce",
-    "titre": "Controller",
-    "entreprise": "Kaizen",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Controller",
-    "remote": true,
-    "competences": [
-      "controller",
-      "design",
-      "sys admin",
-      "technical",
-      "customer support"
-    ],
-    "resume_neutre": "Controller chez Kaizen, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-9f5387f6ce"
-  },
-  {
-    "id": "jf-7f6e37689a",
-    "titre": "Firearms and Ammunition Specialist",
-    "entreprise": "Prointegrate",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Hr",
-    "remote": true,
-    "competences": [
-      "hr",
-      "education",
-      "technical",
-      "customer support",
-      "testing"
-    ],
-    "resume_neutre": "Firearms and Ammunition Specialist chez Prointegrate, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-7f6e37689a"
-  },
-  {
-    "id": "jf-a24b075d80",
-    "titre": "Senior Software Engineer AI Enablement",
-    "entreprise": "NinjaOne",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Dev",
-    "remote": true,
-    "competences": [
-      "dev",
-      "design",
-      "customer support",
-      "exec",
-      "senior"
-    ],
-    "resume_neutre": "Senior Software Engineer AI Enablement chez NinjaOne, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-a24b075d80"
-  },
-  {
-    "id": "jf-f3610ebaeb",
-    "titre": "Bilingual Contact Center Specialist",
-    "entreprise": "Protective Life",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Bilingual Contact Center Specialist chez Protective Life, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-f3610ebaeb"
-  },
-  {
-    "id": "jf-015a167c1d",
-    "titre": "Head of Marketing & Communications",
-    "entreprise": "garden3d",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Senior",
-    "remote": true,
-    "competences": [
-      "senior",
-      "marketing",
-      "design",
-      "full time",
-      "content writing"
-    ],
-    "resume_neutre": "Head of Marketing & Communications chez garden3d, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-015a167c1d"
-  },
-  {
-    "id": "jf-2c75b9baa1",
-    "titre": "Senior Product Manager - AI Services",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Product Manager - AI Services chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-2c75b9baa1"
-  },
-  {
-    "id": "jf-3ea64e4881",
-    "titre": "Applied Protocol Cryptographer (100% remote)",
-    "entreprise": "Tether Operations Limited",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Applied Protocol Cryptographer (100% remote) chez Tether Operations Limited, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-3ea64e4881"
-  },
-  {
-    "id": "jf-9d23c945b7",
-    "titre": "OpenShift Sales Specialist",
-    "entreprise": "Red Hat",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "OpenShift Sales Specialist chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-9d23c945b7"
-  },
-  {
-    "id": "jf-581821b918",
-    "titre": "Strategic Accounts Manager 3",
-    "entreprise": "Red Hat",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Strategic Accounts Manager 3 chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-581821b918"
-  },
-  {
-    "id": "ma-84591429d8",
-    "titre": "TINGIS : bien plus qu’un emploi",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TINGIS : bien plus qu’un emploi chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1013671774933026023?ckey=emploi&rgn=0&pos=1&elckey=3125002232226135012&p=1&aq=-636158375854476176&cid=20&jobAge=233&relb=110&brelb=110&bscr=2932.4685&scr=2932.4685",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-18",
-    "ref_unique": "ma-84591429d8"
-  },
-  {
-    "id": "ma-6f987d08f8",
-    "titre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION",
-    "entreprise": "Elypse Services",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - AGENT(E) DE CONFIRMATION chez Elypse Services, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8420916780043677987?ckey=emploi&rgn=0&pos=2&elckey=3125002232226135012&p=1&aq=-636158375854476176&cid=20&jobAge=329&relb=110&brelb=110&bscr=2639.6106&scr=2639.6105999999995",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-18",
-    "ref_unique": "ma-6f987d08f8"
-  },
-  {
-    "id": "ma-f21858eca7",
-    "titre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "OFFRE D'EMPLOI - TÉLÉOPÉRATEUR / TÉLÉOPÉRATRICE B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/8321533979133276841?ckey=emploi&rgn=0&pos=3&elckey=3125002232226135012&p=1&aq=-636158375854476176&cid=20&jobAge=545&relb=110&brelb=110&bscr=2554.4678&scr=2554.4678",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-18",
-    "ref_unique": "ma-f21858eca7"
-  },
-  {
-    "id": "ma-d489f2962d",
-    "titre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F)",
-    "entreprise": "Alphonica",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d'emploi - Téléconseillers B2B / Commerciaux B2B (H/F) chez Alphonica, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-7394294878262696859?ckey=emploi&rgn=0&pos=4&elckey=3125002232226135012&p=1&aq=-636158375854476176&cid=20&jobAge=185&relb=110&brelb=110&bscr=2479.8008&scr=2479.8008",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-18",
-    "ref_unique": "ma-d489f2962d"
-  },
-  {
-    "id": "ma-acae9d5549",
-    "titre": "Votre prochain emploi commence chez TINGIS !!",
-    "entreprise": "TINGIS FAMILY",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Votre prochain emploi commence chez TINGIS !! chez TINGIS FAMILY, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6321672900617867779?ckey=emploi&rgn=0&pos=5&elckey=3125002232226135012&p=1&aq=-636158375854476176&cid=20&jobAge=113&relb=110&brelb=110&bscr=2460.6023&scr=2460.6023",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-18",
-    "ref_unique": "ma-acae9d5549"
   }
 ]
