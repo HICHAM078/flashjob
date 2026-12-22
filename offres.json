@@ -1,5 +1,243 @@
 [
   {
+    "id": "jf-c0bfdfad10",
+    "titre": "Senior Product Manager, Workforce Management & Staff Competency",
+    "entreprise": "Hi Rasmus",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Workforce Management & Staff Competency chez Hi Rasmus, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-c0bfdfad10"
+  },
+  {
+    "id": "jf-e67390eb44",
+    "titre": "Regional HR Manager",
+    "entreprise": "Act",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Hr",
+    "remote": true,
+    "competences": [
+      "hr",
+      "exec",
+      "sys admin",
+      "customer support",
+      "payroll"
+    ],
+    "resume_neutre": "Regional HR Manager chez Act, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-e67390eb44"
+  },
+  {
+    "id": "jf-154300be30",
+    "titre": "Sr. Automation QA Engineer",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Sr. Automation QA Engineer chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-154300be30"
+  },
+  {
+    "id": "jf-7533ea5529",
+    "titre": "Cloud Incident Response Sr. Consultant (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Cloud Incident Response Sr. Consultant (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-7533ea5529"
+  },
+  {
+    "id": "jf-96ab572019",
+    "titre": "Sales Product Specialist",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Sales Product Specialist chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-96ab572019"
+  },
+  {
+    "id": "jf-19f4716fba",
+    "titre": "Senior Cybersecurity Engineer, Incident Commander",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Cybersecurity Engineer, Incident Commander chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-19f4716fba"
+  },
+  {
+    "id": "jf-ef2508a416",
+    "titre": "Account Manager, Healthcare - MedTech",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Account Manager, Healthcare - MedTech chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-ef2508a416"
+  },
+  {
+    "id": "jf-4c6bf85e7e",
+    "titre": "Sr. Director, Technical Program Management - AI Systems (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Sr. Director, Technical Program Management - AI Systems (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-4c6bf85e7e"
+  },
+  {
+    "id": "jf-8aa1ab76cf",
+    "titre": "Product Specialist",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Product Specialist chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-8aa1ab76cf"
+  },
+  {
+    "id": "jf-60dd401fde",
+    "titre": "Full Stack Engineer II - Infrastructure Team (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Full Stack Engineer II - Infrastructure Team (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-60dd401fde"
+  },
+  {
+    "id": "jf-2a3014ccd8",
+    "titre": "Senior UX Designer, Marketing",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design"
+    ],
+    "resume_neutre": "Senior UX Designer, Marketing chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-2a3014ccd8"
+  },
+  {
+    "id": "jf-081cd86eef",
+    "titre": "Manager/Senior Manager, Forward Deployed Engineering",
+    "entreprise": "Databricks",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Manager/Senior Manager, Forward Deployed Engineering chez Databricks, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-081cd86eef"
+  },
+  {
+    "id": "jf-be6695bd90",
+    "titre": "Sr. Machine Learning Scientist (R14403)",
+    "entreprise": "Oportun",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Sr. Machine Learning Scientist (R14403) chez Oportun, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-22",
+    "ref_unique": "jf-be6695bd90"
+  },
+  {
     "id": "jf-c82ecad803",
     "titre": "Senior Manager, Software Engineering",
     "entreprise": "Freenome",
@@ -5200,239 +5438,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-18",
     "ref_unique": "jf-e8e28ddebc"
-  },
-  {
-    "id": "jf-b5893df666",
-    "titre": "Staff Software Engineer, Full Stack",
-    "entreprise": "NVIDIA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Staff Software Engineer, Full Stack chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-b5893df666"
-  },
-  {
-    "id": "jf-7e3749940f",
-    "titre": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
-    "entreprise": "Syneos Health",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "RA Regulatory Lead (Regulatory Consultant in Argentina) chez Syneos Health, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-7e3749940f"
-  },
-  {
-    "id": "jf-41241bff6d",
-    "titre": "SDE II Frontend (Contract)",
-    "entreprise": "Netomi",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "SDE II Frontend (Contract) chez Netomi, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-41241bff6d"
-  },
-  {
-    "id": "jf-eb3e2c67f8",
-    "titre": "Service Operations Lead",
-    "entreprise": "Valsoft Corporation",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Service Operations Lead chez Valsoft Corporation, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-eb3e2c67f8"
-  },
-  {
-    "id": "jf-c1067ba29a",
-    "titre": "Senior Software Engineer (UI/UX)",
-    "entreprise": "FinStrat Management",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Design",
-    "remote": true,
-    "competences": [
-      "design"
-    ],
-    "resume_neutre": "Senior Software Engineer (UI/UX) chez FinStrat Management, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-c1067ba29a"
-  },
-  {
-    "id": "jf-1633d52659",
-    "titre": "Senior Frontend Engineer (React",
-    "entreprise": "FinStrat Management",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Senior Frontend Engineer (React chez FinStrat Management, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-1633d52659"
-  },
-  {
-    "id": "jf-4f98197cbd",
-    "titre": "Senior Deal Desk Manager",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Senior Deal Desk Manager chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-4f98197cbd"
-  },
-  {
-    "id": "jf-0cbd7957fc",
-    "titre": "Strategic Account Executive, France",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Strategic Account Executive, France chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-0cbd7957fc"
-  },
-  {
-    "id": "jf-1b3bcc913a",
-    "titre": "Strategic Account Executive (Hunter)",
-    "entreprise": "Salsify",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Strategic Account Executive (Hunter) chez Salsify, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-hunter-salsify-1139068",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-1b3bcc913a"
-  },
-  {
-    "id": "jf-cc7ffb5afb",
-    "titre": "Agentic Growth & Conversion Specialist (Remote)",
-    "entreprise": "Decile Group",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Agentic Growth & Conversion Specialist (Remote) chez Decile Group, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-cc7ffb5afb"
-  },
-  {
-    "id": "jf-0b193f1c4c",
-    "titre": "Territory Account Executive - Indianapolis, Ohio Valley",
-    "entreprise": "Saviynt",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Territory Account Executive - Indianapolis, Ohio Valley chez Saviynt, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-18",
-    "ref_unique": "jf-0b193f1c4c"
-  },
-  {
-    "id": "jf-5be88fc767",
-    "titre": "Principal Technical Support Engineer",
-    "entreprise": "Red Hat",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Principal Technical Support Engineer chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-5be88fc767"
-  },
-  {
-    "id": "jf-d42beb0f3f",
-    "titre": "Senior Business Development Manager - DSX",
-    "entreprise": "NVIDIA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Senior Business Development Manager - DSX chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-17",
-    "ref_unique": "jf-d42beb0f3f"
   }
 ]
