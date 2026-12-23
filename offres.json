@@ -1,5 +1,27 @@
 [
   {
+    "id": "jf-828f1ebb2d",
+    "titre": "Business Finance Manager",
+    "entreprise": "Lyzr Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec",
+      "design",
+      "saas",
+      "infosec",
+      "full stack"
+    ],
+    "resume_neutre": "Business Finance Manager chez Lyzr Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-828f1ebb2d"
+  },
+  {
     "id": "jf-3d1e839b8d",
     "titre": "Principal Product Manager, AI Systems (Remote)",
     "entreprise": "CrowdStrike",
@@ -5416,23 +5438,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-19",
     "ref_unique": "jf-3d1f07589a"
-  },
-  {
-    "id": "jf-78ccddd7bd",
-    "titre": "Strategic Client Manager, GLLF",
-    "entreprise": "Thomson Reuters",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Strategic Client Manager, GLLF chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-78ccddd7bd"
   }
 ]
