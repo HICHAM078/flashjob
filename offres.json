@@ -1,5 +1,287 @@
 [
   {
+    "id": "jf-3d1e839b8d",
+    "titre": "Principal Product Manager, AI Systems (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Principal Product Manager, AI Systems (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-3d1e839b8d"
+  },
+  {
+    "id": "jf-90d8d4f08c",
+    "titre": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Sr. Data Scientist II, Applied AI/ML (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-90d8d4f08c"
+  },
+  {
+    "id": "jf-cb83c1a02d",
+    "titre": "Senior Software Platform Safety Architect - Autonomous Vehicles",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Software Platform Safety Architect - Autonomous Vehicles chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-cb83c1a02d"
+  },
+  {
+    "id": "jf-526accd41e",
+    "titre": "Senior Product Manager, Ads Ranking",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Ads Ranking chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-526accd41e"
+  },
+  {
+    "id": "jf-27c79f3f8d",
+    "titre": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+    "entreprise": "Reddit",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE) chez Reddit, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-27c79f3f8d"
+  },
+  {
+    "id": "jf-d70066bb5b",
+    "titre": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Staff Software Engineer (Go), Security Platform: Secrets Manager chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-d70066bb5b"
+  },
+  {
+    "id": "jf-5587242df0",
+    "titre": "Staff Software Engineer - Procurement Integrations",
+    "entreprise": "agiloft",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Staff Software Engineer - Procurement Integrations chez agiloft, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-5587242df0"
+  },
+  {
+    "id": "jf-e0aa56444c",
+    "titre": "Product Solutions Architect - Events Management",
+    "entreprise": "Veeva Systems",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Product Solutions Architect - Events Management chez Veeva Systems, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-e0aa56444c"
+  },
+  {
+    "id": "jf-c6d5b788fb",
+    "titre": "Incident and Security Operations Lead",
+    "entreprise": "Xsolla",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Incident and Security Operations Lead chez Xsolla, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-c6d5b788fb"
+  },
+  {
+    "id": "jf-021eb9d782",
+    "titre": "Account Executive",
+    "entreprise": "-ASG-",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Saas",
+    "remote": true,
+    "competences": [
+      "saas",
+      "marketing",
+      "finance",
+      "exec",
+      "ops"
+    ],
+    "resume_neutre": "Account Executive chez -ASG-, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-asg-1139388",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-021eb9d782"
+  },
+  {
+    "id": "jf-7f77c66045",
+    "titre": "Senior UX Researcher",
+    "entreprise": "Blink UX",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design",
+      "amazon",
+      "embedded",
+      "consulting",
+      "customer support"
+    ],
+    "resume_neutre": "Senior UX Researcher chez Blink UX, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-7f77c66045"
+  },
+  {
+    "id": "jf-226ee78aba",
+    "titre": "Salesforce Administrator",
+    "entreprise": "Absorb",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Salesforce",
+    "remote": true,
+    "competences": [
+      "salesforce",
+      "design",
+      "embedded",
+      "infosec",
+      "technical"
+    ],
+    "resume_neutre": "Salesforce Administrator chez Absorb, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-226ee78aba"
+  },
+  {
+    "id": "jf-f6334dadfd",
+    "titre": "Senior Account Executive - Higher Education",
+    "entreprise": "Everbridge",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Account Executive - Higher Education chez Everbridge, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-higher-education-everbridge-1139385",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-f6334dadfd"
+  },
+  {
+    "id": "jf-e6c14a6df1",
+    "titre": "Expansion Account Executive",
+    "entreprise": "Intermedia",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Expansion Account Executive chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-expansion-account-executive-intermedia-1139384",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-e6c14a6df1"
+  },
+  {
+    "id": "jf-0c240d7302",
+    "titre": "Senior Product Manager, Clinical Quality",
+    "entreprise": "Reveleer",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Product Manager, Clinical Quality chez Reveleer, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-23",
+    "ref_unique": "jf-0c240d7302"
+  },
+  {
     "id": "jf-0a1e7f5490",
     "titre": "DevOps Engineer (Remote Opportunity)",
     "entreprise": "Mind Computing",
@@ -5152,279 +5434,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-19",
     "ref_unique": "jf-78ccddd7bd"
-  },
-  {
-    "id": "jf-c5b969826a",
-    "titre": "Senior Engineering Manager",
-    "entreprise": "Nectar",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec",
-      "design",
-      "saas",
-      "react",
-      "sys admin"
-    ],
-    "resume_neutre": "Senior Engineering Manager chez Nectar, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-c5b969826a"
-  },
-  {
-    "id": "jf-9d64d45e27",
-    "titre": "Director of AI Operations",
-    "entreprise": "AppGate Cybersecurity, Inc.",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Director of AI Operations chez AppGate Cybersecurity, Inc., poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-9d64d45e27"
-  },
-  {
-    "id": "jf-a1bc35e7d8",
-    "titre": "Project Manager - Business Strategy (CONTRACT)",
-    "entreprise": "Intermedia",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Project Manager - Business Strategy (CONTRACT) chez Intermedia, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-a1bc35e7d8"
-  },
-  {
-    "id": "jf-5501efc1a3",
-    "titre": "Licensing Coordinator (Contractor)",
-    "entreprise": "Duolingo",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Licensing Coordinator (Contractor) chez Duolingo, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-5501efc1a3"
-  },
-  {
-    "id": "jf-792f9c7840",
-    "titre": "Senior Manager, AI-Enabled Operations",
-    "entreprise": "Tilt",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Senior Manager, AI-Enabled Operations chez Tilt, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-792f9c7840"
-  },
-  {
-    "id": "jf-5a9d8101ce",
-    "titre": "Solutions Architect - United Kingdom",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Solutions Architect - United Kingdom chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-5a9d8101ce"
-  },
-  {
-    "id": "jf-0b2793377a",
-    "titre": "Commercial Solutions Architect - United Kingdom",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Commercial Solutions Architect - United Kingdom chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-0b2793377a"
-  },
-  {
-    "id": "jf-f4ae59da4a",
-    "titre": "Solutions Architect - Sweden",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Solutions Architect - Sweden chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-f4ae59da4a"
-  },
-  {
-    "id": "jf-cac85e12ab",
-    "titre": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Senior Backend Engineer (Python), AI Platform: AI Model Services chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-cac85e12ab"
-  },
-  {
-    "id": "jf-45dd43ad8a",
-    "titre": "Engineering Manager, Architecture Engineering",
-    "entreprise": "GitLab",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Engineering Manager, Architecture Engineering chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-45dd43ad8a"
-  },
-  {
-    "id": "jf-fd9d1903d8",
-    "titre": "Director, Data Science",
-    "entreprise": "Calm.com",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Director, Data Science chez Calm.com, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-fd9d1903d8"
-  },
-  {
-    "id": "jf-429ba9f5ca",
-    "titre": "Creator & Social Marketing Manager",
-    "entreprise": "Duolingo",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Creator & Social Marketing Manager chez Duolingo, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-429ba9f5ca"
-  },
-  {
-    "id": "jf-f72ce24400",
-    "titre": "Senior Manager of NBX Decisioning Strategy",
-    "entreprise": "Bounteous",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Manager of NBX Decisioning Strategy chez Bounteous, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-f72ce24400"
-  },
-  {
-    "id": "jf-ea062f1566",
-    "titre": "IT Procurement Specialist",
-    "entreprise": "Xsolla",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "IT Procurement Specialist chez Xsolla, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-ea062f1566"
-  },
-  {
-    "id": "jf-0aa49db236",
-    "titre": "Account Executive, Ad Sales",
-    "entreprise": "Z1 Tech",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Account Executive, Ad Sales chez Z1 Tech, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-19",
-    "ref_unique": "jf-0aa49db236"
   }
 ]
