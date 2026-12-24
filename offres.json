@@ -1,5 +1,77 @@
 [
   {
+    "id": "jf-faac87ffa7",
+    "titre": "Coordinator - Casino Lifecycle, CRM",
+    "entreprise": "Hard Rock Digital",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Coordinator - Casino Lifecycle, CRM chez Hard Rock Digital, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-24",
+    "ref_unique": "jf-faac87ffa7"
+  },
+  {
+    "id": "jf-be2ca3f7a3",
+    "titre": "System Software Integration and CI Engineer",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "System Software Integration and CI Engineer chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-24",
+    "ref_unique": "jf-be2ca3f7a3"
+  },
+  {
+    "id": "jf-d9765ca457",
+    "titre": "Senior Contract Lifecycle Management Administrator",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Contract Lifecycle Management Administrator chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-24",
+    "ref_unique": "jf-d9765ca457"
+  },
+  {
+    "id": "jf-058d4adfa3",
+    "titre": "VP, AI Safety",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "VP, AI Safety chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-24",
+    "ref_unique": "jf-058d4adfa3"
+  },
+  {
     "id": "jf-7df7170a18",
     "titre": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
     "entreprise": "CrowdStrike",
@@ -5357,77 +5429,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-20",
     "ref_unique": "jf-ee74f8bf45"
-  },
-  {
-    "id": "jf-5d89737ce4",
-    "titre": "Onboarding Engineer - MEXICO",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Onboarding Engineer - MEXICO chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-20",
-    "ref_unique": "jf-5d89737ce4"
-  },
-  {
-    "id": "jf-7840c3b5f5",
-    "titre": "Software Engineer III - AI SDLC Engineer (Remote)",
-    "entreprise": "CrowdStrike",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Software Engineer III - AI SDLC Engineer (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-20",
-    "ref_unique": "jf-7840c3b5f5"
-  },
-  {
-    "id": "jf-3661e7abb3",
-    "titre": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-    "entreprise": "CrowdStrike",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sr. Product Operations Manager, Falcon Complete (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-20",
-    "ref_unique": "jf-3661e7abb3"
-  },
-  {
-    "id": "jf-b7fb6e9b5e",
-    "titre": "People Operations Lead",
-    "entreprise": "HighLevel",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "People Operations Lead chez HighLevel, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-20",
-    "ref_unique": "jf-b7fb6e9b5e"
   }
 ]
