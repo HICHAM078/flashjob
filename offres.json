@@ -1,5 +1,167 @@
 [
   {
+    "id": "jf-3861ebd8ff",
+    "titre": "Manager - Conversion Rate Optimization",
+    "entreprise": "Hard Rock Digital",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Manager - Conversion Rate Optimization chez Hard Rock Digital, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-3861ebd8ff"
+  },
+  {
+    "id": "jf-e10cfed62e",
+    "titre": "Manager - Casino Brand Marketing",
+    "entreprise": "Hard Rock Digital",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Manager - Casino Brand Marketing chez Hard Rock Digital, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-e10cfed62e"
+  },
+  {
+    "id": "jf-0328ca7e36",
+    "titre": "Program Manager, Shop Builder",
+    "entreprise": "Xsolla",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Program Manager, Shop Builder chez Xsolla, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-program-manager-shop-builder-xsolla-1139509",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-0328ca7e36"
+  },
+  {
+    "id": "jf-58f337b1bc",
+    "titre": "AI/ML Engineer",
+    "entreprise": "Solvative",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "AI/ML Engineer chez Solvative, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-58f337b1bc"
+  },
+  {
+    "id": "jf-e798adf987",
+    "titre": "CUDA Python Technical Product Manager",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "CUDA Python Technical Product Manager chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-e798adf987"
+  },
+  {
+    "id": "jf-1369e28ae2",
+    "titre": "Senior Incident Response Technical Program Manager",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Incident Response Technical Program Manager chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-1369e28ae2"
+  },
+  {
+    "id": "jf-59bd1d51f1",
+    "titre": "Associate General Counsel, Global Trade",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Associate General Counsel, Global Trade chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-59bd1d51f1"
+  },
+  {
+    "id": "jf-c2cc7a28d6",
+    "titre": "Security Advisor II, Falcon Complete (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Security Advisor II, Falcon Complete (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-c2cc7a28d6"
+  },
+  {
+    "id": "jf-6c887ba09f",
+    "titre": "Sr. Intel Public Relations Specialist (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Sr. Intel Public Relations Specialist (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-6c887ba09f"
+  },
+  {
     "id": "jf-68ee8dc23f",
     "titre": "Order Operations Analyst",
     "entreprise": "Juniper Square",
@@ -5277,167 +5439,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-21",
     "ref_unique": "ma-29423a6808"
-  },
-  {
-    "id": "ma-dfaff9e4d8",
-    "titre": "Stagiaire Genie Industriel/ Informatique",
-    "entreprise": "Renault Tanger Exploit",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire Genie Industriel/ Informatique chez Renault Tanger Exploit, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6345174181165105684?ckey=informatique&rgn=0&pos=1&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=164&relb=100&brelb=100&bscr=2859.6123&scr=2859.6123",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-dfaff9e4d8"
-  },
-  {
-    "id": "ma-895b44385c",
-    "titre": "Stagiaire / Alternant Informatique",
-    "entreprise": "Colas",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire / Alternant Informatique chez Colas, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6080834282586658638?ckey=informatique&rgn=0&pos=2&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=5&relb=100&brelb=100&bscr=2365.9756&scr=2365.9756",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-895b44385c"
-  },
-  {
-    "id": "ma-407b1a1e21",
-    "titre": "Charge de clientèle",
-    "entreprise": "Barea Group",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Charge de clientèle chez Barea Group, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4065618878247720544?ckey=informatique&rgn=0&pos=3&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=68&relb=110&brelb=110&bscr=309.84488&scr=309.84488",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-407b1a1e21"
-  },
-  {
-    "id": "ma-56131c8581",
-    "titre": "TELEVENDEUR RABAT",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "TELEVENDEUR RABAT chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/4193878326524225458?ckey=informatique&rgn=0&pos=4&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=116&relb=110&brelb=110&bscr=305.67694&scr=305.67694",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-56131c8581"
-  },
-  {
-    "id": "ma-120cf5b264",
-    "titre": "Technico-commercial",
-    "entreprise": "Medica Ligne",
-    "ville": "Marrakech",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technico-commercial chez Medica Ligne, a Marrakech. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5752190462308066465?ckey=informatique&rgn=0&pos=5&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=260&relb=110&brelb=110&bscr=298.08405&scr=298.08405",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-120cf5b264"
-  },
-  {
-    "id": "ma-9c90eddc80",
-    "titre": "Télévendeurs en FAI - H/F",
-    "entreprise": "Tersea",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Télévendeurs en FAI - H/F chez Tersea, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-903059172308584689?ckey=informatique&rgn=0&pos=6&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=92&relb=110&brelb=110&bscr=294.90878&scr=294.90878",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-9c90eddc80"
-  },
-  {
-    "id": "ma-04355ad234",
-    "titre": "Chargé de coordination opérationnelle",
-    "entreprise": "Barea Group",
-    "ville": "Maroc",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chargé de coordination opérationnelle chez Barea Group, a Maroc. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2324010954491158548?ckey=informatique&rgn=0&pos=7&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=68&relb=110&brelb=110&bscr=291.87195&scr=291.87195",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-04355ad234"
-  },
-  {
-    "id": "ma-911388ab62",
-    "titre": "Technicien helpdesk",
-    "entreprise": "Centre de Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Technicien helpdesk chez Centre de Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-5983547897762134739?ckey=informatique&rgn=0&pos=8&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=500&relb=110&brelb=110&bscr=290.0408&scr=290.0408",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-911388ab62"
-  },
-  {
-    "id": "ma-5e53fd73e5",
-    "titre": "Magasinier",
-    "entreprise": "Nestlé",
-    "ville": "El Jadida",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Magasinier chez Nestlé, a El Jadida. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5491969503630707627?ckey=informatique&rgn=0&pos=9&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=275&relb=100&brelb=100&bscr=287.80273&scr=287.80273",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-5e53fd73e5"
   }
 ]
