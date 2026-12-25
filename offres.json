@@ -1,5 +1,59 @@
 [
   {
+    "id": "jf-21a6343e86",
+    "titre": "Director, Account Management - Digital Partnerships & Fintech",
+    "entreprise": "Mastercard",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Director, Account Management - Digital Partnerships & Fintech chez Mastercard, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-21a6343e86"
+  },
+  {
+    "id": "jf-b8afe748e4",
+    "titre": "Principal Biostatistician - Biomarker - Anywhere in Europe",
+    "entreprise": "Syneos Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Principal Biostatistician - Biomarker - Anywhere in Europe chez Syneos Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-b8afe748e4"
+  },
+  {
+    "id": "jf-f7647027a0",
+    "titre": "Director - Sportsbook CRM",
+    "entreprise": "Hard Rock Digital",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Director - Sportsbook CRM chez Hard Rock Digital, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-f7647027a0"
+  },
+  {
     "id": "ma-fef5d79e50",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5381,59 +5435,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-22",
     "ref_unique": "jf-7533ea5529"
-  },
-  {
-    "id": "jf-96ab572019",
-    "titre": "Sales Product Specialist",
-    "entreprise": "Thomson Reuters",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sales Product Specialist chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-product-specialist-thomson-reuters-1139355",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-96ab572019"
-  },
-  {
-    "id": "jf-19f4716fba",
-    "titre": "Senior Cybersecurity Engineer, Incident Commander",
-    "entreprise": "NVIDIA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Senior Cybersecurity Engineer, Incident Commander chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-19f4716fba"
-  },
-  {
-    "id": "jf-ef2508a416",
-    "titre": "Account Manager, Healthcare - MedTech",
-    "entreprise": "NVIDIA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Account Manager, Healthcare - MedTech chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-ef2508a416"
   }
 ]
