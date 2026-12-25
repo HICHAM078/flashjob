@@ -1,5 +1,203 @@
 [
   {
+    "id": "jf-68ee8dc23f",
+    "titre": "Order Operations Analyst",
+    "entreprise": "Juniper Square",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Order Operations Analyst chez Juniper Square, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-68ee8dc23f"
+  },
+  {
+    "id": "jf-9500d77e81",
+    "titre": "Customer Reliability Engineer",
+    "entreprise": "Vultr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Customer Reliability Engineer chez Vultr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-9500d77e81"
+  },
+  {
+    "id": "jf-80d377674e",
+    "titre": "Outdoor Data Operations Contractor",
+    "entreprise": "AllTrails",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Outdoor Data Operations Contractor chez AllTrails, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-80d377674e"
+  },
+  {
+    "id": "jf-0fd3573aff",
+    "titre": "Senior Customer Reliability Engineer",
+    "entreprise": "Vultr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Customer Reliability Engineer chez Vultr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-0fd3573aff"
+  },
+  {
+    "id": "jf-0f033b4cca",
+    "titre": "Resident Network Engineer",
+    "entreprise": "Vultr",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Resident Network Engineer chez Vultr, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-0f033b4cca"
+  },
+  {
+    "id": "jf-27964458c0",
+    "titre": "Senior Account Executive",
+    "entreprise": "Mixpanel",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Account Executive chez Mixpanel, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-27964458c0"
+  },
+  {
+    "id": "jf-18956386d9",
+    "titre": "Account Executive",
+    "entreprise": "Mixpanel",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive chez Mixpanel, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-18956386d9"
+  },
+  {
+    "id": "jf-9620b77098",
+    "titre": "Head of Product Marketing",
+    "entreprise": "Lattice",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Head of Product Marketing chez Lattice, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-9620b77098"
+  },
+  {
+    "id": "jf-d363deef0d",
+    "titre": "Creative Director",
+    "entreprise": "Lattice",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Creative Director chez Lattice, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-d363deef0d"
+  },
+  {
+    "id": "jf-84549aaa85",
+    "titre": "Senior Security Engineer",
+    "entreprise": "Think Ahead",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Security Engineer chez Think Ahead, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-84549aaa85"
+  },
+  {
+    "id": "jf-2bbed509d6",
+    "titre": "Solution Architect - US",
+    "entreprise": "Stardog",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Solution Architect - US chez Stardog, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-25",
+    "ref_unique": "jf-2bbed509d6"
+  },
+  {
     "id": "jf-ef9c878b5e",
     "titre": "Order Management Specialist",
     "entreprise": "CDW",
@@ -5241,203 +5439,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-21",
     "ref_unique": "ma-5e53fd73e5"
-  },
-  {
-    "id": "ma-c7af7ec1cb",
-    "titre": "Téléconseiller support utilisateurs (h/f)",
-    "entreprise": "Ribatis",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Téléconseiller support utilisateurs (h/f) chez Ribatis, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4515144662139357116?ckey=informatique&rgn=0&pos=10&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=308&relb=110&brelb=110&bscr=286.08627&scr=286.08627",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-c7af7ec1cb"
-  },
-  {
-    "id": "ma-260d66c8b0",
-    "titre": "Conseiller(ère) en assurance",
-    "entreprise": "Consort Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller(ère) en assurance chez Consort Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5654753591617801476?ckey=informatique&rgn=0&pos=11&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=44&relb=110&brelb=110&bscr=283.8796&scr=283.8796",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-260d66c8b0"
-  },
-  {
-    "id": "ma-09cad8038f",
-    "titre": "Comptable Tiers F/H",
-    "entreprise": "Deloitte Afrique Support Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Tiers F/H chez Deloitte Afrique Support Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2505969937425711316?ckey=informatique&rgn=0&pos=12&elckey=-9198413745310631254&p=1&aq=6998521908813574147&cid=20&jobAge=116&relb=100&brelb=100&bscr=281.10138&scr=281.10138",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-21",
-    "ref_unique": "ma-09cad8038f"
-  },
-  {
-    "id": "jf-296250568e",
-    "titre": "Staff Engineer / Tech Lead- HazardHub",
-    "entreprise": "Guidewire",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Staff Engineer / Tech Lead- HazardHub chez Guidewire, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-296250568e"
-  },
-  {
-    "id": "jf-3cb3ea13b3",
-    "titre": "Senior Manager, Product Design - AI",
-    "entreprise": "Buildertrend",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Manager, Product Design - AI chez Buildertrend, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-3cb3ea13b3"
-  },
-  {
-    "id": "jf-d8003d6469",
-    "titre": "Nexthink Experience Delivery Lead",
-    "entreprise": "Unisys",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Nexthink Experience Delivery Lead chez Unisys, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-d8003d6469"
-  },
-  {
-    "id": "jf-bf455709d9",
-    "titre": "Procurement Excellence and AI Lead",
-    "entreprise": "Zoom",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Procurement Excellence and AI Lead chez Zoom, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-bf455709d9"
-  },
-  {
-    "id": "jf-3a53e8917f",
-    "titre": "Sr. Manager, Transformation",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sr. Manager, Transformation chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-3a53e8917f"
-  },
-  {
-    "id": "jf-6ecfaf74f9",
-    "titre": "Associate Director, Systems and Process Excellence",
-    "entreprise": "Gilead",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Associate Director, Systems and Process Excellence chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-director-systems-and-process-excellence-gilead-1139317",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-6ecfaf74f9"
-  },
-  {
-    "id": "jf-8127842d9d",
-    "titre": "Manager, Quality Assurance",
-    "entreprise": "Gilead",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Exec",
-    "remote": true,
-    "competences": [
-      "exec"
-    ],
-    "resume_neutre": "Manager, Quality Assurance chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-8127842d9d"
-  },
-  {
-    "id": "jf-126d5315db",
-    "titre": "Senior Counsel II â Development Legal Business Partner",
-    "entreprise": "Gilead",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Senior Counsel II â Development Legal Business Partner chez Gilead, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-21",
-    "ref_unique": "jf-126d5315db"
   }
 ]
