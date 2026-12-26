@@ -1,5 +1,41 @@
 [
   {
+    "id": "jf-0f434ef7a7",
+    "titre": "Program Manager, Customer Data & AI Enablement",
+    "entreprise": "Thomson Reuters",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Program Manager, Customer Data & AI Enablement chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-0f434ef7a7"
+  },
+  {
+    "id": "jf-0ef268f720",
+    "titre": "CDA II",
+    "entreprise": "Syneos Health",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "CDA II chez Syneos Health, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-0ef268f720"
+  },
+  {
     "id": "ma-2920859e06",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5391,41 +5427,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-22",
     "ref_unique": "jf-4dc26a1c95"
-  },
-  {
-    "id": "jf-a1fb7a3c1b",
-    "titre": "Frontend Engineer",
-    "entreprise": "Airalo",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Frontend Engineer chez Airalo, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-a1fb7a3c1b"
-  },
-  {
-    "id": "jf-692c4bd8c9",
-    "titre": "Incident Response Analyst",
-    "entreprise": "UV Cyber",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Other",
-    "remote": true,
-    "competences": [
-      "other"
-    ],
-    "resume_neutre": "Incident Response Analyst chez UV Cyber, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-692c4bd8c9"
   }
 ]
