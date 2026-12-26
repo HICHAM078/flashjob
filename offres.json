@@ -1,5 +1,113 @@
 [
   {
+    "id": "jf-c2498d477e",
+    "titre": "Platform Professional Services Architect (Remote, MEX)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Platform Professional Services Architect (Remote, MEX) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-c2498d477e"
+  },
+  {
+    "id": "jf-689e2f08af",
+    "titre": "Subcontractor Manager - Incident Response Services (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Subcontractor Manager - Incident Response Services (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-689e2f08af"
+  },
+  {
+    "id": "jf-4847929941",
+    "titre": "Senior Product Strategist (Freelance | Mat Leave)",
+    "entreprise": "Current",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Product Strategist (Freelance | Mat Leave) chez Current, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-4847929941"
+  },
+  {
+    "id": "jf-00b3372be6",
+    "titre": "Senior Revenue Analytics Analyst",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Senior Revenue Analytics Analyst chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-00b3372be6"
+  },
+  {
+    "id": "jf-3920befb3a",
+    "titre": "Engineering Manager, Trigger and Catalogue",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Engineering Manager, Trigger and Catalogue chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-3920befb3a"
+  },
+  {
+    "id": "jf-10d5102d6f",
+    "titre": "New Business Account Executive - DACH",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "New Business Account Executive - DACH chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-26",
+    "ref_unique": "jf-10d5102d6f"
+  },
+  {
     "id": "jf-21a6343e86",
     "titre": "Director, Account Management - Digital Partnerships & Fintech",
     "entreprise": "Mastercard",
@@ -5323,117 +5431,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-22",
     "ref_unique": "ma-3c5b379371"
-  },
-  {
-    "id": "ma-d83c721612",
-    "titre": "Magasinier",
-    "entreprise": "Nestlé",
-    "ville": "El Jadida",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Magasinier chez Nestlé, a El Jadida. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5491969503630707627?ckey=informatique&rgn=0&pos=11&elckey=-3902684232123457641&p=1&aq=-2359242900847377980&cid=20&jobAge=297&relb=100&brelb=100&bscr=281.19598&scr=281.19598",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-22",
-    "ref_unique": "ma-d83c721612"
-  },
-  {
-    "id": "ma-0ce68199b0",
-    "titre": "Téléconseiller support utilisateurs (h/f)",
-    "entreprise": "Ribatis",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Téléconseiller support utilisateurs (h/f) chez Ribatis, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4515144662139357116?ckey=informatique&rgn=0&pos=12&elckey=-3902684232123457641&p=1&aq=-2359242900847377980&cid=20&jobAge=330&relb=110&brelb=110&bscr=279.44138&scr=279.44138",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-22",
-    "ref_unique": "ma-0ce68199b0"
-  },
-  {
-    "id": "jf-c0bfdfad10",
-    "titre": "Senior Product Manager, Workforce Management & Staff Competency",
-    "entreprise": "Hi Rasmus",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Product Manager, Workforce Management & Staff Competency chez Hi Rasmus, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-c0bfdfad10"
-  },
-  {
-    "id": "jf-e67390eb44",
-    "titre": "Regional HR Manager",
-    "entreprise": "Act",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Hr",
-    "remote": true,
-    "competences": [
-      "hr",
-      "exec",
-      "sys admin",
-      "customer support",
-      "payroll"
-    ],
-    "resume_neutre": "Regional HR Manager chez Act, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-e67390eb44"
-  },
-  {
-    "id": "jf-154300be30",
-    "titre": "Sr. Automation QA Engineer",
-    "entreprise": "Thomson Reuters",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Sr. Automation QA Engineer chez Thomson Reuters, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-154300be30"
-  },
-  {
-    "id": "jf-7533ea5529",
-    "titre": "Cloud Incident Response Sr. Consultant (Remote)",
-    "entreprise": "CrowdStrike",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "Cloud Incident Response Sr. Consultant (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-7533ea5529"
   }
 ]
