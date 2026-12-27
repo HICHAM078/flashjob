@@ -1,5 +1,117 @@
 [
   {
+    "id": "jf-0da305730e",
+    "titre": "Director, Federal PPS & Partner Delivery (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Director, Federal PPS & Partner Delivery (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-0da305730e"
+  },
+  {
+    "id": "jf-0aedf21e63",
+    "titre": "Professional Services Associate Project Manager (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Professional Services Associate Project Manager (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-0aedf21e63"
+  },
+  {
+    "id": "jf-16628accc0",
+    "titre": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Professional Services Technical Operations Engineer- Agentic AI (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-16628accc0"
+  },
+  {
+    "id": "jf-5aeba82b60",
+    "titre": "Senior Marketing Orchestration Manager",
+    "entreprise": "Ping Identity",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Marketing Orchestration Manager chez Ping Identity, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-5aeba82b60"
+  },
+  {
+    "id": "jf-a4ae6a80d4",
+    "titre": "Staff Machine Learning Scientist (R14406)",
+    "entreprise": "Oportun",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Staff Machine Learning Scientist (R14406) chez Oportun, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-a4ae6a80d4"
+  },
+  {
+    "id": "jf-0e8caaab8f",
+    "titre": "Full Stack Software Engineer",
+    "entreprise": "SkyCell AG",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Full Stack",
+    "remote": true,
+    "competences": [
+      "full stack",
+      "dev",
+      "design",
+      "react",
+      "front end"
+    ],
+    "resume_neutre": "Full Stack Software Engineer chez SkyCell AG, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-27",
+    "ref_unique": "jf-0e8caaab8f"
+  },
+  {
     "id": "jf-0f434ef7a7",
     "titre": "Program Manager, Customer Data & AI Enablement",
     "entreprise": "Thomson Reuters",
@@ -5319,113 +5431,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-22",
     "ref_unique": "jf-873b4e81ff"
-  },
-  {
-    "id": "jf-9b201fc24a",
-    "titre": "Quality Engineer II",
-    "entreprise": "AllTrails",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Quality Engineer II chez AllTrails, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-9b201fc24a"
-  },
-  {
-    "id": "jf-ec996cafa5",
-    "titre": "Software Delivery Manager",
-    "entreprise": "Think Ahead",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Software Delivery Manager chez Think Ahead, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-ec996cafa5"
-  },
-  {
-    "id": "jf-8cc2977da2",
-    "titre": "Associate Client Manager",
-    "entreprise": "NielsenIQ",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Customer Support",
-    "remote": true,
-    "competences": [
-      "customer support"
-    ],
-    "resume_neutre": "Associate Client Manager chez NielsenIQ, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-8cc2977da2"
-  },
-  {
-    "id": "jf-2f8c23a771",
-    "titre": "GTM Data Lead",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Finance",
-    "remote": true,
-    "competences": [
-      "finance"
-    ],
-    "resume_neutre": "GTM Data Lead chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-2f8c23a771"
-  },
-  {
-    "id": "jf-fba0078427",
-    "titre": "Marketing Data Lead",
-    "entreprise": "ClickHouse",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Finance",
-    "remote": true,
-    "competences": [
-      "finance"
-    ],
-    "resume_neutre": "Marketing Data Lead chez ClickHouse, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-fba0078427"
-  },
-  {
-    "id": "jf-4dc26a1c95",
-    "titre": "Senior Product Manager, Integrations",
-    "entreprise": "AppGate Cybersecurity, Inc.",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior Product Manager, Integrations chez AppGate Cybersecurity, Inc., poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-22",
-    "ref_unique": "jf-4dc26a1c95"
   }
 ]
