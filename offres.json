@@ -1,5 +1,113 @@
 [
   {
+    "id": "jf-79800e43ac",
+    "titre": "Specialist Adoption Architect",
+    "entreprise": "Red Hat",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Specialist Adoption Architect chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-79800e43ac"
+  },
+  {
+    "id": "jf-7c11aebbc4",
+    "titre": "Cloud Services Software Engineer",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Cloud Services Software Engineer chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-7c11aebbc4"
+  },
+  {
+    "id": "jf-e6bf471794",
+    "titre": "Senior HPC Networking Engineer",
+    "entreprise": "Mirantis",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior HPC Networking Engineer chez Mirantis, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-e6bf471794"
+  },
+  {
+    "id": "jf-c02a72c6dd",
+    "titre": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+    "entreprise": "Zscaler",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors chez Zscaler, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-c02a72c6dd"
+  },
+  {
+    "id": "jf-55a960c5e9",
+    "titre": "Customer Experience Manager",
+    "entreprise": "Protective Life",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Customer Experience Manager chez Protective Life, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-55a960c5e9"
+  },
+  {
+    "id": "jf-c150ec5f89",
+    "titre": "Senior Manager of Public Sector, Professional Services",
+    "entreprise": "GitLab",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior Manager of Public Sector, Professional Services chez GitLab, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-c150ec5f89"
+  },
+  {
     "id": "ma-749353888a",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5298,123 +5406,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-24",
     "ref_unique": "jf-6b627eff25"
-  },
-  {
-    "id": "jf-4a366064fa",
-    "titre": "Sr. Product Marketing Manager",
-    "entreprise": "Zoom",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Sr. Product Marketing Manager chez Zoom, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-zoom-1139471",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-4a366064fa"
-  },
-  {
-    "id": "jf-457945a47e",
-    "titre": "Work from Home CSR Needed Urgently $6k Monthly",
-    "entreprise": "LaBottega USA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales",
-      "customer support",
-      "virtual assistant"
-    ],
-    "resume_neutre": "Work from Home CSR Needed Urgently $6k Monthly chez LaBottega USA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-457945a47e"
-  },
-  {
-    "id": "jf-3d2256258b",
-    "titre": "Trust & Safety Legal Operations Specialist - US Remote",
-    "entreprise": "Hugging Face",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Trust & Safety Legal Operations Specialist - US Remote chez Hugging Face, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-3d2256258b"
-  },
-  {
-    "id": "jf-143a3c5b42",
-    "titre": "IT & Security Lead",
-    "entreprise": "OpsMill",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Infosec",
-    "remote": true,
-    "competences": [
-      "infosec",
-      "design",
-      "saas",
-      "education",
-      "technical"
-    ],
-    "resume_neutre": "IT & Security Lead chez OpsMill, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-143a3c5b42"
-  },
-  {
-    "id": "jf-89c6c6f363",
-    "titre": "Information Technology Services Support Specialist",
-    "entreprise": "PetVet Care Centers",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Hr",
-    "remote": true,
-    "competences": [
-      "hr",
-      "sys admin",
-      "infosec",
-      "education",
-      "technical"
-    ],
-    "resume_neutre": "Information Technology Services Support Specialist chez PetVet Care Centers, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-89c6c6f363"
-  },
-  {
-    "id": "jf-da3b5acb8c",
-    "titre": "Corporate Account Executive",
-    "entreprise": "Red Hat",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Sales",
-    "remote": true,
-    "competences": [
-      "sales"
-    ],
-    "resume_neutre": "Corporate Account Executive chez Red Hat, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-da3b5acb8c"
   }
 ]
