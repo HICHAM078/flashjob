@@ -1,5 +1,59 @@
 [
   {
+    "id": "jf-3d540588dc",
+    "titre": "Senior Director of Engineering, Security Solutions (AI-First)",
+    "entreprise": "PDI Technologies",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Director of Engineering, Security Solutions (AI-First) chez PDI Technologies, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-3d540588dc"
+  },
+  {
+    "id": "jf-fa56ac4f07",
+    "titre": "Senior Technical Support Representative",
+    "entreprise": "Entrata",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior Technical Support Representative chez Entrata, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-fa56ac4f07"
+  },
+  {
+    "id": "jf-7850ce5455",
+    "titre": "Senior Network Success Manager",
+    "entreprise": "Salsify",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Network Success Manager chez Salsify, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-29",
+    "ref_unique": "jf-7850ce5455"
+  },
+  {
     "id": "ma-3960a79ac3",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5362,59 +5416,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-24",
     "ref_unique": "ma-9395ce76f7"
-  },
-  {
-    "id": "ma-4f8742dbc8",
-    "titre": "Conseiller Helpdesk N1 et N2",
-    "entreprise": "Myopla",
-    "ville": "Tanger",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Helpdesk N1 et N2 chez Myopla, a Tanger. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6146789144930768842?ckey=informatique&rgn=0&pos=12&elckey=1173457199670644740&p=1&aq=-4493479837132831944&cid=20&jobAge=42&relb=110&brelb=110&bscr=276.40826&scr=276.40826",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-24",
-    "ref_unique": "ma-4f8742dbc8"
-  },
-  {
-    "id": "jf-faac87ffa7",
-    "titre": "Coordinator - Casino Lifecycle, CRM",
-    "entreprise": "Hard Rock Digital",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Marketing",
-    "remote": true,
-    "competences": [
-      "marketing"
-    ],
-    "resume_neutre": "Coordinator - Casino Lifecycle, CRM chez Hard Rock Digital, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-coordinator-casino-lifecycle-crm-hard-rock-digital-1139459",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-faac87ffa7"
-  },
-  {
-    "id": "jf-be2ca3f7a3",
-    "titre": "System Software Integration and CI Engineer",
-    "entreprise": "NVIDIA",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Devops",
-    "remote": true,
-    "competences": [
-      "devops"
-    ],
-    "resume_neutre": "System Software Integration and CI Engineer chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-be2ca3f7a3"
   }
 ]
