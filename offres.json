@@ -1,5 +1,121 @@
 [
   {
+    "id": "jf-edfbd3c36a",
+    "titre": "Principal Enterprise Strategist - Services Engagement",
+    "entreprise": "CDW",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Principal Enterprise Strategist - Services Engagement chez CDW, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-edfbd3c36a"
+  },
+  {
+    "id": "jf-35727f7e9b",
+    "titre": "Founding Software Engineer",
+    "entreprise": "Neuroscale AI",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Dev",
+    "remote": true,
+    "competences": [
+      "dev",
+      "design",
+      "saas",
+      "react",
+      "redis"
+    ],
+    "resume_neutre": "Founding Software Engineer chez Neuroscale AI, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-35727f7e9b"
+  },
+  {
+    "id": "jf-e0e92bf8ec",
+    "titre": "Staff DevOps Eng",
+    "entreprise": "Ad Hoc",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design",
+      "ansible",
+      "sys admin",
+      "infosec",
+      "technical"
+    ],
+    "resume_neutre": "Staff DevOps Eng chez Ad Hoc, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-e0e92bf8ec"
+  },
+  {
+    "id": "jf-cc0381ba14",
+    "titre": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-cc0381ba14"
+  },
+  {
+    "id": "jf-7b0dcad649",
+    "titre": "Senior Compliance & Risk Advisor, EMEA",
+    "entreprise": "Fiserv",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Senior Compliance & Risk Advisor, EMEA chez Fiserv, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-7b0dcad649"
+  },
+  {
+    "id": "jf-a7c8f2dc4e",
+    "titre": "System Software Engineer",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "System Software Engineer chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-a7c8f2dc4e"
+  },
+  {
     "id": "ma-43702afaa7",
     "titre": "Offre d'emploi Téléconseiller(ère) / Commercial(e)",
     "entreprise": "Landing Pro Site",
@@ -5298,113 +5414,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-25",
     "ref_unique": "ma-8b604cfddb"
-  },
-  {
-    "id": "ma-c435676b36",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "SVC - Skills and Values Consulting",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=11&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=714&relb=100&brelb=100&bscr=2137.2864&scr=2137.2864",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-c435676b36"
-  },
-  {
-    "id": "ma-d6a4320c8a",
-    "titre": "Consultant en Expertise Comptable - Comptabilité Marocaine",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Consultant en Expertise Comptable - Comptabilité Marocaine chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5699581899088368211?ckey=comptable&rgn=946&pos=12&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=114&relb=100&brelb=100&bscr=2126.7786&scr=2126.7786",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-d6a4320c8a"
-  },
-  {
-    "id": "ma-a1459c6030",
-    "titre": "Commercial en assurance décennale _ Rabat",
-    "entreprise": "CPA Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en assurance décennale _ Rabat chez CPA Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3692190522794087310?ckey=commercial&rgn=938&pos=1&elckey=5021486369888491700&p=1&aq=-3317986906289583948&cid=20&jobAge=42&relb=110&brelb=110&bscr=1667.5039&scr=1667.5039",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-a1459c6030"
-  },
-  {
-    "id": "ma-ee0c1a28e4",
-    "titre": "Conseiller Commercial",
-    "entreprise": "Intelcia",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez Intelcia, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6806416617573470398?ckey=commercial&rgn=938&pos=2&elckey=5021486369888491700&p=1&aq=-3317986906289583948&cid=20&jobAge=594&relb=110&brelb=110&bscr=1558.4431&scr=1558.4431000000002",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-ee0c1a28e4"
-  },
-  {
-    "id": "ma-79d3602880",
-    "titre": "Commerciaux en Assurance Auto et Décennale",
-    "entreprise": "PHENIX ASSURANCES",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commerciaux en Assurance Auto et Décennale chez PHENIX ASSURANCES, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/5778537154507315300?ckey=commercial&rgn=938&pos=3&elckey=5021486369888491700&p=1&aq=-3317986906289583948&cid=20&jobAge=258&relb=110&brelb=110&bscr=1525.2804&scr=1525.2804",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-79d3602880"
-  },
-  {
-    "id": "ma-abbd90f820",
-    "titre": "Commercial(e) sédentaire expérimenté- Rabat Agdal",
-    "entreprise": "Next CX",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial(e) sédentaire expérimenté- Rabat Agdal chez Next CX, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1241173849857576529?ckey=commercial&rgn=938&pos=4&elckey=5021486369888491700&p=1&aq=-3317986906289583948&cid=20&jobAge=42&relb=110&brelb=110&bscr=1508.5826&scr=1508.5825999999997",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-abbd90f820"
   }
 ]
