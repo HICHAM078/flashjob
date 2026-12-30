@@ -1,5 +1,77 @@
 [
   {
+    "id": "jf-d7f614e99d",
+    "titre": "Marketing Analytics Manager",
+    "entreprise": "Keeper Security",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Marketing Analytics Manager chez Keeper Security, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-d7f614e99d"
+  },
+  {
+    "id": "jf-ba9662fdc1",
+    "titre": "Analyst Relations Manager",
+    "entreprise": "Rubrik Job Board",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Marketing",
+    "remote": true,
+    "competences": [
+      "marketing"
+    ],
+    "resume_neutre": "Analyst Relations Manager chez Rubrik Job Board, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-ba9662fdc1"
+  },
+  {
+    "id": "jf-a0aeae45f7",
+    "titre": "Product Manager - AI Inference & Model Serving",
+    "entreprise": "Mirantis",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Product Manager - AI Inference & Model Serving chez Mirantis, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-a0aeae45f7"
+  },
+  {
+    "id": "jf-c4659e4b04",
+    "titre": "Product Manager, AI Inference Infrastructure",
+    "entreprise": "Mirantis",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Product",
+    "remote": true,
+    "competences": [
+      "product"
+    ],
+    "resume_neutre": "Product Manager, AI Inference Infrastructure chez Mirantis, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-c4659e4b04"
+  },
+  {
     "id": "jf-79800e43ac",
     "titre": "Specialist Adoption Architect",
     "entreprise": "Red Hat",
@@ -5334,77 +5406,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-24",
     "ref_unique": "jf-affbe7fdd2"
-  },
-  {
-    "id": "jf-06e6865c15",
-    "titre": "Senior People Operations Specialist",
-    "entreprise": "Model N",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Product",
-    "remote": true,
-    "competences": [
-      "product"
-    ],
-    "resume_neutre": "Senior People Operations Specialist chez Model N, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-06e6865c15"
-  },
-  {
-    "id": "jf-b5fc7622bd",
-    "titre": "Sr Payroll Analyst",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Sr Payroll Analyst chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-b5fc7622bd"
-  },
-  {
-    "id": "jf-d500dd9103",
-    "titre": "Sr. Sales Commission Analyst",
-    "entreprise": "SailPoint",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Sr. Sales Commission Analyst chez SailPoint, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-d500dd9103"
-  },
-  {
-    "id": "jf-6b627eff25",
-    "titre": "Market Unit Leader - Insurance",
-    "entreprise": "WNS Global Services",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Market Unit Leader - Insurance chez WNS Global Services, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-6b627eff25"
   }
 ]
