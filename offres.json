@@ -1,5 +1,23 @@
 [
   {
+    "id": "jf-6818ab9755",
+    "titre": "Accountant- Netsuite",
+    "entreprise": "Uvation",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Finance",
+    "remote": true,
+    "competences": [
+      "finance"
+    ],
+    "resume_neutre": "Accountant- Netsuite chez Uvation, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-30",
+    "ref_unique": "jf-6818ab9755"
+  },
+  {
     "id": "jf-d7f614e99d",
     "titre": "Marketing Analytics Manager",
     "entreprise": "Keeper Security",
@@ -5388,23 +5406,5 @@
     "source_nom": "RemoteOK",
     "date_pub": "2026-12-24",
     "ref_unique": "jf-7d72118197"
-  },
-  {
-    "id": "jf-affbe7fdd2",
-    "titre": "Principal Solutions Engineer, Amazon Connect",
-    "entreprise": "CDW",
-    "ville": "Télétravail",
-    "pays": "International",
-    "type_contrat": "Freelance",
-    "secteur": "Programming",
-    "remote": true,
-    "competences": [
-      "programming"
-    ],
-    "resume_neutre": "Principal Solutions Engineer, Amazon Connect chez CDW, poste en télétravail. Détails et candidature sur le site source.",
-    "url_source": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
-    "source_nom": "RemoteOK",
-    "date_pub": "2026-12-24",
-    "ref_unique": "jf-affbe7fdd2"
   }
 ]
