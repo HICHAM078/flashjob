@@ -1,5 +1,63 @@
 [
   {
+    "id": "jf-d600ad99c7",
+    "titre": "Insider Threat Investigator",
+    "entreprise": "Robinhood",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Insider Threat Investigator chez Robinhood, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-insider-threat-investigator-robinhood-1139587",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-d600ad99c7"
+  },
+  {
+    "id": "jf-aa21addb2c",
+    "titre": "Lead Salesforce Developer",
+    "entreprise": "Fundingo",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Salesforce",
+    "remote": true,
+    "competences": [
+      "salesforce",
+      "dev",
+      "design",
+      "infosec",
+      "education"
+    ],
+    "resume_neutre": "Lead Salesforce Developer chez Fundingo, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-aa21addb2c"
+  },
+  {
+    "id": "jf-c3b4deb658",
+    "titre": "Senior Technical Support Lead (6 Month Fixed-Term)",
+    "entreprise": "ÅURA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Senior Technical Support Lead (6 Month Fixed-Term) chez ÅURA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-lead-6-month-fixed-term-oura-1139585",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-c3b4deb658"
+  },
+  {
     "id": "jf-edfbd3c36a",
     "titre": "Principal Enterprise Strategist - Services Engagement",
     "entreprise": "CDW",
@@ -5360,59 +5418,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-25",
     "ref_unique": "ma-5ee5bc9884"
-  },
-  {
-    "id": "ma-6acea3b7aa",
-    "titre": "Auditeur Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=8&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=1050&relb=100&brelb=100&bscr=2184.3591&scr=2184.3591",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-6acea3b7aa"
-  },
-  {
-    "id": "ma-f4ae65c452",
-    "titre": "ASSISTANT(E) COMPTABLE - H/F - CASABLANCA",
-    "entreprise": "L3M Holding",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "ASSISTANT(E) COMPTABLE - H/F - CASABLANCA chez L3M Holding, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4026127089103954575?ckey=comptable&rgn=946&pos=9&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=186&relb=100&brelb=100&bscr=2172.8633&scr=2172.8633",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-f4ae65c452"
-  },
-  {
-    "id": "ma-8b604cfddb",
-    "titre": "Assistant(e) comptable fournisseurs - Factures achats...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Assistant(e) comptable fournisseurs - Factures achats... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6746623168126223733?ckey=comptable&rgn=946&pos=10&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=66&relb=100&brelb=100&bscr=2148.122&scr=2148.122",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-8b604cfddb"
   }
 ]
