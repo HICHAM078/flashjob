@@ -1,5 +1,41 @@
 [
   {
+    "id": "jf-70afcb3ccd",
+    "titre": "Sales Engineering Director - Emerging Markets",
+    "entreprise": "Zscaler",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Sales Engineering Director - Emerging Markets chez Zscaler, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-70afcb3ccd"
+  },
+  {
+    "id": "jf-420c0da935",
+    "titre": "Regional Director Enterprise",
+    "entreprise": "Zscaler",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Regional Director Enterprise chez Zscaler, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-420c0da935"
+  },
+  {
     "id": "jf-d600ad99c7",
     "titre": "Insider Threat Investigator",
     "entreprise": "Robinhood",
@@ -5382,41 +5418,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-25",
     "ref_unique": "ma-aa71b4b109"
-  },
-  {
-    "id": "ma-568714df62",
-    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
-    "entreprise": "Interface RH",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=6&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=618&relb=100&brelb=100&bscr=2277.0327&scr=2277.0327",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-568714df62"
-  },
-  {
-    "id": "ma-5ee5bc9884",
-    "titre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-486948470510187764?ckey=comptable&rgn=946&pos=7&elckey=-7163586424722928835&p=1&aq=-1940337845208341806&cid=20&jobAge=402&relb=100&brelb=100&bscr=2195.2632&scr=2195.2632",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-25",
-    "ref_unique": "ma-5ee5bc9884"
   }
 ]
