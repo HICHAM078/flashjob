@@ -1,5 +1,167 @@
 [
   {
+    "id": "jf-f4b4b2bc7b",
+    "titre": "Senior Technical Recruiter (Remote Opportunity)",
+    "entreprise": "VetsEZ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Senior Technical Recruiter (Remote Opportunity) chez VetsEZ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-f4b4b2bc7b"
+  },
+  {
+    "id": "jf-619a992a89",
+    "titre": "Practice Growth Specialist",
+    "entreprise": "Fullscript",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Customer Support",
+    "remote": true,
+    "competences": [
+      "customer support"
+    ],
+    "resume_neutre": "Practice Growth Specialist chez Fullscript, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-619a992a89"
+  },
+  {
+    "id": "jf-628fc40027",
+    "titre": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Sr. Principal Engineer, Frontier Agentic AI (Remote) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-628fc40027"
+  },
+  {
+    "id": "jf-fe2d6f9ea6",
+    "titre": "DevOps Engineer (US Remote)",
+    "entreprise": "Motorola Solutions",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "DevOps Engineer (US Remote) chez Motorola Solutions, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-fe2d6f9ea6"
+  },
+  {
+    "id": "jf-0dc94f9da4",
+    "titre": "Technical Writer (Remote Opportunity)",
+    "entreprise": "Mind Computing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Other",
+    "remote": true,
+    "competences": [
+      "other"
+    ],
+    "resume_neutre": "Technical Writer (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-0dc94f9da4"
+  },
+  {
+    "id": "jf-fba73913cb",
+    "titre": "UI/UX Designer (Remote Opportunity)",
+    "entreprise": "Mind Computing",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design"
+    ],
+    "resume_neutre": "UI/UX Designer (Remote Opportunity) chez Mind Computing, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-fba73913cb"
+  },
+  {
+    "id": "jf-0f743d570a",
+    "titre": "Senior COBOL Programmer, zOS Mainframe",
+    "entreprise": "Unisys",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior COBOL Programmer, zOS Mainframe chez Unisys, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-0f743d570a"
+  },
+  {
+    "id": "jf-033f107b99",
+    "titre": "Senior Account Executive - Inbound Sales",
+    "entreprise": "BrowserStack",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Account Executive - Inbound Sales chez BrowserStack, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-033f107b99"
+  },
+  {
+    "id": "jf-e5e65ab6cf",
+    "titre": "Regional Sales Manager, Public Sector (Transport)",
+    "entreprise": "CrowdStrike",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Regional Sales Manager, Public Sector (Transport) chez CrowdStrike, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+    "source_nom": "RemoteOK",
+    "date_pub": "2026-12-31",
+    "ref_unique": "jf-e5e65ab6cf"
+  },
+  {
     "id": "ma-e1e59bb5e0",
     "titre": "Offres d'emploi à Nador",
     "entreprise": "PostulerCv · postulercv.ma",
@@ -5256,167 +5418,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-26",
     "ref_unique": "ma-d5797daba8"
-  },
-  {
-    "id": "ma-7dfad64065",
-    "titre": "Consultant en Expertise Comptable - Comptabilité Française",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Consultant en Expertise Comptable - Comptabilité Française chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/2776657973056307238?ckey=comptable&rgn=946&pos=6&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=41&relb=100&brelb=100&bscr=2360.621&scr=2360.621",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-7dfad64065"
-  },
-  {
-    "id": "ma-4d128480d5",
-    "titre": "Assistant(e) comptable et administratif(ve)",
-    "entreprise": "CELO",
-    "ville": "Bouskoura",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Assistant(e) comptable et administratif(ve) chez CELO, a Bouskoura. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/9050022766328783553?ckey=comptable&rgn=946&pos=7&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=425&relb=100&brelb=100&bscr=2332.5981&scr=2332.5981",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-4d128480d5"
-  },
-  {
-    "id": "ma-f0d121e23f",
-    "titre": "Auditeur Comptable - Casablanca",
-    "entreprise": "PROFILS RECRUTEMENT",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Auditeur Comptable - Casablanca chez PROFILS RECRUTEMENT, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6190863717735525240?ckey=comptable&rgn=946&pos=8&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=1073&relb=100&brelb=100&bscr=2298.014&scr=2298.014",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-f0d121e23f"
-  },
-  {
-    "id": "ma-87da257d6c",
-    "titre": "ASSISTANT(E) COMPTABLE - H/F - CASABLANCA",
-    "entreprise": "L3M Holding",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "ASSISTANT(E) COMPTABLE - H/F - CASABLANCA chez L3M Holding, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-4026127089103954575?ckey=comptable&rgn=946&pos=9&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=209&relb=100&brelb=100&bscr=2217.2976&scr=2217.2976",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-87da257d6c"
-  },
-  {
-    "id": "ma-1c42765397",
-    "titre": "Chef Comptable (H/F)",
-    "entreprise": "SVC - Skills and Values Consulting",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef Comptable (H/F) chez SVC - Skills and Values Consulting, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/1129814566062542651?ckey=comptable&rgn=946&pos=10&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=737&relb=100&brelb=100&bscr=2163.629&scr=2163.629",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-1c42765397"
-  },
-  {
-    "id": "ma-602fcf97e0",
-    "titre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Gestionnaire Fiscalité & Comptabilité (anglais courant) -... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-486948470510187764?ckey=comptable&rgn=946&pos=11&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=425&relb=100&brelb=100&bscr=2148.3623&scr=2148.3623",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-602fcf97e0"
-  },
-  {
-    "id": "ma-b51d8b0c1e",
-    "titre": "Assistant(e) comptable fournisseurs - Factures achats...",
-    "entreprise": "Groupe BBL",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Assistant(e) comptable fournisseurs - Factures achats... chez Groupe BBL, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-6746623168126223733?ckey=comptable&rgn=946&pos=12&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=89&relb=100&brelb=100&bscr=2107.5098&scr=2107.5098",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-b51d8b0c1e"
-  },
-  {
-    "id": "ma-099d95d12a",
-    "titre": "Commercial en assurance décennale _ Rabat",
-    "entreprise": "CPA Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Commercial en assurance décennale _ Rabat chez CPA Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3692190522794087310?ckey=commercial&rgn=938&pos=1&elckey=-278005929014255986&p=1&aq=8421244846299212956&cid=20&jobAge=41&relb=110&brelb=110&bscr=1679.2732&scr=1679.2731999999999",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-099d95d12a"
-  },
-  {
-    "id": "ma-966b1372c9",
-    "titre": "Conseiller Commercial",
-    "entreprise": "AXA Services Maroc",
-    "ville": "Rabat",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Conseiller Commercial chez AXA Services Maroc, a Rabat. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-3186460278820311994?ckey=commercial&rgn=938&pos=2&elckey=-278005929014255986&p=1&aq=8421244846299212956&cid=20&jobAge=89&relb=110&brelb=110&bscr=1547.2373&scr=1547.2373",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-966b1372c9"
   }
 ]
