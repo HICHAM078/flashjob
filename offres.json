@@ -1,5 +1,63 @@
 [
   {
+    "id": "jf-5f4b675fb2",
+    "titre": "Enterprise Account Director, Department of Defense",
+    "entreprise": "Yubico Inc.",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Enterprise Account Director, Department of Defense chez Yubico Inc., poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-5f4b675fb2"
+  },
+  {
+    "id": "jf-6669e578fe",
+    "titre": "Senior Advertising Account Executive",
+    "entreprise": "6sense",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Senior Advertising Account Executive chez 6sense, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-6669e578fe"
+  },
+  {
+    "id": "jf-4d4ede5efe",
+    "titre": "Registered Dietitian",
+    "entreprise": "Nabi",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Education",
+    "remote": true,
+    "competences": [
+      "education",
+      "consulting",
+      "customer support",
+      "exec",
+      "medical"
+    ],
+    "resume_neutre": "Registered Dietitian chez Nabi, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-4d4ede5efe"
+  },
+  {
     "id": "jf-f4b4b2bc7b",
     "titre": "Senior Technical Recruiter (Remote Opportunity)",
     "entreprise": "VetsEZ",
@@ -5364,59 +5422,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-26",
     "ref_unique": "ma-c87303035e"
-  },
-  {
-    "id": "ma-40cdc88693",
-    "titre": "Responsable Comptabilité et Fiscalité (H/F)",
-    "entreprise": "Interface RH",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Responsable Comptabilité et Fiscalité (H/F) chez Interface RH, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6720170630204828159?ckey=comptable&rgn=946&pos=3&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=641&relb=100&brelb=100&bscr=2616.4949&scr=2616.4949",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-40cdc88693"
-  },
-  {
-    "id": "ma-2b68cd9280",
-    "titre": "Stagiaire en Comptabilité F/H",
-    "entreprise": "Voir l'offre sur la source",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Comptabilité F/H a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1292401850016403636?ckey=comptable&rgn=946&pos=4&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=425&relb=100&brelb=100&bscr=2396.3638&scr=2396.3638",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-2b68cd9280"
-  },
-  {
-    "id": "ma-d5797daba8",
-    "titre": "Comptable Tiers F/H",
-    "entreprise": "Deloitte Afrique Support Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Tiers F/H chez Deloitte Afrique Support Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2505969937425711316?ckey=comptable&rgn=946&pos=5&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=233&relb=100&brelb=100&bscr=2388.7744&scr=2388.7744",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-d5797daba8"
   }
 ]
