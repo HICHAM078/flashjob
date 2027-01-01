@@ -1,5 +1,59 @@
 [
   {
+    "id": "jf-805a07044a",
+    "titre": "Senior Product Designer",
+    "entreprise": "Super Dispatch",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Design",
+    "remote": true,
+    "competences": [
+      "design"
+    ],
+    "resume_neutre": "Senior Product Designer chez Super Dispatch, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-805a07044a"
+  },
+  {
+    "id": "jf-7539dd73a2",
+    "titre": "Sr. Manager, Core Operations",
+    "entreprise": "Samsara",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Exec",
+    "remote": true,
+    "competences": [
+      "exec"
+    ],
+    "resume_neutre": "Sr. Manager, Core Operations chez Samsara, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-7539dd73a2"
+  },
+  {
+    "id": "jf-4f19e9ecfd",
+    "titre": "Account Executive, Commercial - Private Equity",
+    "entreprise": "Zscaler",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Sales",
+    "remote": true,
+    "competences": [
+      "sales"
+    ],
+    "resume_neutre": "Account Executive, Commercial - Private Equity chez Zscaler, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-4f19e9ecfd"
+  },
+  {
     "id": "jf-5f4b675fb2",
     "titre": "Enterprise Account Director, Department of Defense",
     "entreprise": "Yubico Inc.",
@@ -5368,59 +5422,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-26",
     "ref_unique": "ma-98bdc6b0e6"
-  },
-  {
-    "id": "ma-cc147bf2d0",
-    "titre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca",
-    "entreprise": "Menosys",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Offre d’emploi - chargé(e) de clientèle francophone en réception d’appels - casablanca chez Menosys, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-8900797986380047309?ckey=emploi&rgn=0&pos=12&elckey=-487276325597888548&p=1&aq=-858099869390808105&cid=20&jobAge=425&relb=110&brelb=110&bscr=2126.894&scr=2126.894",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-cc147bf2d0"
-  },
-  {
-    "id": "ma-b2c9a89327",
-    "titre": "Chef comptable (H/F) - Secteur de négoce",
-    "entreprise": "Le Directeur Financier",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Chef comptable (H/F) - Secteur de négoce chez Le Directeur Financier, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/6249735630410191446?ckey=comptable&rgn=946&pos=1&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=233&relb=100&brelb=100&bscr=2650.4143&scr=2650.4143",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-b2c9a89327"
-  },
-  {
-    "id": "ma-c87303035e",
-    "titre": "Comptable général",
-    "entreprise": "Howmet Aerospace",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable général chez Howmet Aerospace, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1397698629576476545?ckey=comptable&rgn=946&pos=2&elckey=1575037658209920839&p=1&aq=2318243668568511797&cid=20&jobAge=209&relb=100&brelb=100&bscr=2636.4214&scr=2636.4214",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-26",
-    "ref_unique": "ma-c87303035e"
   }
 ]
