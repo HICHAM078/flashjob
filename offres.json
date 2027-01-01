@@ -1,5 +1,59 @@
 [
   {
+    "id": "jf-3286da9430",
+    "titre": "Applied AI Solution Architect (Remote Opportunity)",
+    "entreprise": "VetsEZ",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Applied AI Solution Architect (Remote Opportunity) chez VetsEZ, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-3286da9430"
+  },
+  {
+    "id": "jf-e2b3b0d2b1",
+    "titre": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Devops",
+    "remote": true,
+    "competences": [
+      "devops"
+    ],
+    "resume_neutre": "Cybersecurity AI Product Engineer, Software Enterprise Products chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-e2b3b0d2b1"
+  },
+  {
+    "id": "jf-5d3c9ca3a5",
+    "titre": "Senior Perception Software Engineer",
+    "entreprise": "NVIDIA",
+    "ville": "Télétravail",
+    "pays": "International",
+    "type_contrat": "Freelance",
+    "secteur": "Programming",
+    "remote": true,
+    "competences": [
+      "programming"
+    ],
+    "resume_neutre": "Senior Perception Software Engineer chez NVIDIA, poste en télétravail. Détails et candidature sur le site source.",
+    "url_source": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "source_nom": "RemoteOK",
+    "date_pub": "2027-01-01",
+    "ref_unique": "jf-5d3c9ca3a5"
+  },
+  {
     "id": "ma-83809f3c77",
     "titre": "Offres d'emploi à Nador",
     "entreprise": "PostulerCv · postulercv.ma",
@@ -5364,59 +5418,5 @@
     "source_nom": "Jooble",
     "date_pub": "2026-12-27",
     "ref_unique": "ma-97e31e8110"
-  },
-  {
-    "id": "ma-76089860ce",
-    "titre": "Stagiaire en Comptabilité F/H",
-    "entreprise": "Voir l'offre sur la source",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Stagiaire en Comptabilité F/H a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-1292401850016403636?ckey=comptable&rgn=946&pos=5&elckey=-6837283984315798691&p=1&aq=-6973075597552087165&cid=20&jobAge=450&relb=100&brelb=100&bscr=2464.2473&scr=2464.2473",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-27",
-    "ref_unique": "ma-76089860ce"
-  },
-  {
-    "id": "ma-4b2b8ba2c3",
-    "titre": "Consultant en Expertise Comptable - Comptabilité Française",
-    "entreprise": "PwC Maroc",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Consultant en Expertise Comptable - Comptabilité Française chez PwC Maroc, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/2776657973056307238?ckey=comptable&rgn=946&pos=6&elckey=-6837283984315798691&p=1&aq=-6973075597552087165&cid=20&jobAge=66&relb=100&brelb=100&bscr=2429.8916&scr=2429.8916",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-27",
-    "ref_unique": "ma-4b2b8ba2c3"
-  },
-  {
-    "id": "ma-5498239006",
-    "titre": "Comptable Tiers F/H",
-    "entreprise": "Deloitte Afrique Support Services",
-    "ville": "Casablanca",
-    "pays": "Maroc",
-    "type_contrat": "Non precise",
-    "secteur": "Divers",
-    "remote": false,
-    "competences": [
-      "Voir le detail sur la source"
-    ],
-    "resume_neutre": "Comptable Tiers F/H chez Deloitte Afrique Support Services, a Casablanca. Details et candidature sur le site source.",
-    "url_source": "https://ma.jooble.org/desc/-2505969937425711316?ckey=comptable&rgn=946&pos=7&elckey=-6837283984315798691&p=1&aq=-6973075597552087165&cid=20&jobAge=258&relb=100&brelb=100&bscr=2408.763&scr=2408.763",
-    "source_nom": "Jooble",
-    "date_pub": "2026-12-27",
-    "ref_unique": "ma-5498239006"
   }
 ]
